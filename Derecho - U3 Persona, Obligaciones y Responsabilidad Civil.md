@@ -508,7 +508,6 @@ propio?"** → esqueleto de respuesta:
 
 **Misma materia (Derecho)**
 
-- [Materia - Derecho](Materia%20-%20Derecho.md) — índice de la materia; ubica esta unidad dentro del programa.
 - [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
   entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
   preguntas.

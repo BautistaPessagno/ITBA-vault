@@ -657,9 +657,5 @@ Cubrimos los pasos **5 (EDA)**, **6 (Feature selection)**, **8 (Regularización)
 - [ML Clase 2 - Datos, variables, overfitting y métricas](ML%20Clase%202%20-%20Datos,%20variables,%20overfitting%20y%20métricas.md) — clase anterior: de ahí vienen los data splits, el k-fold, el generalization gap y la limpieza de datos que el EDA continúa
 - [ML Clase 1 - Machine Learning Intro](ML%20Clase%201%20-%20Machine%20Learning%20Intro.md) — el encuadre general de supervisado/no supervisado que define qué métricas aplican
 - [Terminologia ML](Terminologia%20ML.md) — parámetros vs. hiperparámetros y qué es el pipeline: λ y k de feature selection son hiperparámetros, se eligen en validación
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia; Feature Projection (PCA) queda para el Módulo 4
 
-**Otras materias**
-
-- **MNA** — [Resumen MNA](Resumen%20MNA.md) — cuadrados mínimos y ecuaciones normales ($A^\top A x = A^\top b$): Ridge (L2) es exactamente ese sistema con $\lambda I$ sumado para estabilizarlo. La SVD de ahí es la base del PCA del Módulo 4
 <!-- notas-relacionadas:fin -->

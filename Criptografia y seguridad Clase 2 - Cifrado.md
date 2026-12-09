@@ -20,7 +20,7 @@ temas:
   - AES
   - Función despreciable
 ---
-floflfl# Cifrado
+# Cifrado
 
 ## Repaso: criptosistema
 
@@ -404,6 +404,95 @@ En particular, RC4 está prohibido en TLS por sus sesgos y ataques prácticos ([
 
 La elección práctica no termina en “AES”: también hay que definir modo, manejo de nonces, autenticación, derivación y rotación de claves, almacenamiento y tratamiento de errores.
 
+
+## Ejercicios de la clase
+
+Las diapositivas plantean tres ejercicios. El primero está resuelto en las propias slides; los otros dos se completaron acá.
+
+### Ejercicio 1: OTP con clave no aleatoria
+
+**Enunciado.** OTP de 2 bits con una clave **sesgada**:
+
+| $k$ | 00 | 01 | 10 | 11 |
+|---|---|---|---|---|
+| $P(K=k)$ | 0,3 | 0,1 | 0,4 | 0,2 |
+
+| $m$ | 00 | 01 | 10 | 11 |
+|---|---|---|---|---|
+| $P(M=m)$ | 0,60 | 0,15 | 0,10 | 0,15 |
+
+Se observa $c=01$. ¿Cuánto vale $P(M=00 \mid C=01)$?
+
+**Resolución.** Por Bayes:
+
+$$P(M=00\mid C=01)=\frac{P(C=01\mid M=00)\,P(M=00)}{P(C=01)}.$$
+
+- $P(C=01\mid M=00)$: si $m=00$, para que salga $c=01$ la clave tiene que ser $k=00\oplus 01=01$. Entonces vale $P(K=01)=0{,}1$.
+- $P(C=01)$: se suma sobre las claves. Para cada $k$, el mensaje tiene que ser $m=01\oplus k$:
+
+$$
+\begin{aligned}
+P(C=01)&=P(M=01)P(K=00)+P(M=00)P(K=01)+P(M=11)P(K=10)+P(M=10)P(K=11)\\
+&=0{,}15\cdot0{,}3+0{,}60\cdot0{,}1+0{,}15\cdot0{,}4+0{,}10\cdot0{,}2\\
+&=0{,}045+0{,}06+0{,}06+0{,}02=0{,}185.
+\end{aligned}
+$$
+
+$$P(M=00\mid C=01)=\frac{0{,}1\cdot0{,}6}{0{,}185}=\frac{0{,}06}{0{,}185}\approx0{,}324.$$
+
+**Conclusión.** A priori $P(M=00)=0{,}6$; después de ver el cifrado bajó a $\approx0{,}32$. Observar $c$ **cambió** la distribución del mensaje, así que no hay secreto perfecto. Es la demostración numérica de que la aleatoriedad uniforme de la clave es parte de la prueba del OTP.
+
+> [!note] Comprobación
+> Las cuentas de la slide se verificaron: $0{,}185$ es correcto y $0{,}06/0{,}185=0{,}3243$, que la slide redondea a $0{,}32$. Con una clave uniforme ($P(K=k)=0{,}25$ para todo $k$) daría $P(C=01)=0{,}25$ y $P(M=00\mid C=01)=0{,}25\cdot0{,}6/0{,}25=0{,}6$, igual al a priori, como corresponde.
+
+### Ejercicio 2: si $G$ se distingue, el cifrado de flujo no pasa EAV
+
+**Enunciado.** Demostrar que si es posible distinguir $G(\cdot)$ de una secuencia aleatoria, el criptosistema de flujo $Enc_k(m)=G(k)\oplus m$ no pasa la prueba EAV.
+
+**Resolución (construcción de un adversario).** Supongamos un distinguidor eficiente $D$ que devuelve 1 cuando cree que su entrada salió de $G$, con ventaja no despreciable:
+
+$$\varepsilon=\Pr[D(G(k))=1]-\Pr[D(r)=1],\qquad r\text{ uniforme}.$$
+
+Con $D$ se arma un adversario $A$ para la prueba EAV:
+
+1. $A$ elige $m_0=0^\ell$ y $m_1=r$, con $r$ uniforme de $\ell$ bits que sortea él mismo.
+2. Recibe $c=G(k)\oplus m_b$.
+3. Devuelve $b'=0$ si $D(c)=1$, y $b'=1$ si $D(c)=0$.
+
+Qué ve $D$ en cada caso:
+
+- Si $b=0$: $c=G(k)\oplus0^\ell=G(k)$, una salida del generador.
+- Si $b=1$: $c=G(k)\oplus r$, que es **uniforme** porque $r$ es uniforme e independiente (el mismo argumento que el OTP).
+
+Entonces:
+
+$$
+\Pr[A\text{ gana}]=\tfrac12\Pr[D(G(k))=1]+\tfrac12\Pr[D(r)=0]
+=\tfrac12+\tfrac12\big(\Pr[D(G(k))=1]-\Pr[D(r)=1]\big)=\tfrac12+\tfrac{\varepsilon}{2}.
+$$
+
+Como $\varepsilon$ no es despreciable, $\varepsilon/2$ tampoco, y $A$ es eficiente porque solo agrega una llamada a $D$. El criptosistema **no** es indistinguible ante escucha pasiva.
+
+Es el contrarrecíproco del teorema de la sección anterior: la seguridad del cifrado de flujo depende exactamente de que $G$ sea pseudoaleatorio.
+
+> [!tip] Por qué $m_1$ aleatorio y no $1^\ell$
+> Con $m_1=1^\ell$, en el caso $b=1$ el distinguidor recibiría $G(k)$ con los bits invertidos, que **no** es una cadena uniforme, y no sabemos cómo se comporta $D$ sobre eso. Eligiendo $m_1$ uniforme, el caso $b=1$ es exactamente "cadena aleatoria", que es lo que $D$ sabe separar de $G(k)$.
+
+### Ejercicio 3: ataque a la prueba MUL
+
+**Enunciado.** Los cifrados de flujo no son seguros ante múltiples cifrados, porque $c_1\oplus c_2=m_1\oplus m_2$. Definir un adversario que gane la prueba MUL.
+
+**Resolución (la de la slide).**
+
+1. $A$ elige las dos secuencias $(m_{0,1},m_{0,2})=(0^\ell,0^\ell)$ y $(m_{1,1},m_{1,2})=(0^\ell,1^\ell)$.
+2. Recibe $c_1,c_2$, cifrados con la **misma** clave.
+3. Calcula $x=c_1\oplus c_2=m_{b,1}\oplus m_{b,2}$.
+4. Si $x=0^\ell$ devuelve $b'=0$; si no, $b'=1$.
+
+Si $b=0$, $x=0^\ell\oplus0^\ell=0^\ell$; si $b=1$, $x=0^\ell\oplus1^\ell=1^\ell$. $A$ acierta **siempre**: $\Pr[A\text{ gana}]=1$.
+
+La slide hace notar que es el mismo problema que reutilizar la clave del OTP. Y el ataque funciona contra cualquier cifrado determinístico: alcanza con pedir el mismo mensaje dos veces en una secuencia y dos distintos en la otra, y comparar si los cifrados son iguales. De ahí la necesidad del cifrado probabilístico.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -413,14 +502,11 @@ La elección práctica no termina en “AES”: también hay que definir modo, m
 **Misma materia (Criptografía y Seguridad)**
 
 - [Criptografia y seguridad intro](Criptografia%20y%20seguridad%20intro.md) — clase anterior: define criptosistema y secreto perfecto, que acá se retoman como repaso
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
-- [Guia 1 - criptografia y seguridad](Guia%201%20-%20criptografia%20y%20seguridad.md) — ejercicios sobre cifrados clásicos, previos al OTP
-- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada
+
+- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — Retoma los ataques de texto plano elegido que la práctica introduce y esta clase formaliza con CPA.
 
 **Otras materias**
 
-- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — SSH negocia justamente estas primitivas (AES-CTR, AES-CBC) y usa el intercambio de claves para acordar la `k`
-- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTPS/TLS es el caso de uso masivo de los criptosistemas de flujo y bloque vistos acá (y donde RC4 quedó deprecado)
-- **TLA** — [TLA -Autómatas Finitos Determinísticos](TLA%20-Autómatas%20Finitos%20Determinísticos.md) — el LFSR de §6.1 es literalmente un autómata finito determinístico: estado = contenido del registro, y su **período** es el largo del ciclo en el grafo de transiciones
+- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — Retoma HTTPS al mencionar las restricciones de uso de cifrados en TLS.
 
 <!-- notas-relacionadas:fin -->

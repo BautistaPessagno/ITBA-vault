@@ -114,8 +114,8 @@ Uso: representar un valor que puede ser de distintos tipos según el contexto.
 
 **Otras materias**
 
-- **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — variables host en SQL embebido
-- **POO**  [POO - Enums](POO%20-%20Enums.md) — enums y tipos con valores fijos
+- **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — Retoma los campos de una estructura C en el manejo de errores mediante SQLCA.
+
 - **Protos**  [10. Protos - Sockets](10.%20Protos%20-%20Sockets.md) — sockaddr y structs de la API
 
 <!-- notas-relacionadas:fin -->

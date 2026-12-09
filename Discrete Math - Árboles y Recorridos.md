@@ -78,8 +78,7 @@ Sea Aᴳ la matriz de adyacencia de G (n×n; Aᴳ[u,v] = número de aristas u-v)
 
 **Otras materias**
 
-- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — árbol generador
-- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — BST, AVL y árboles B
-- **SO**  [File System](File%20System.md) — jerarquía de directorios
+- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — Retoma la matriz de adyacencia y la interpretación de sus potencias como conteo de caminos.
+- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — Continúa con árboles como estructuras de datos, a partir de la definición de árbol.
 
 <!-- notas-relacionadas:fin -->

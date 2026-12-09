@@ -573,15 +573,11 @@ Agrupadas por tema, dedupeadas. Tapá la columna derecha.
 **Misma materia (Derecho)**
 
 - [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — la teoría completa de la unidad; acá está sólo lo que entra en el parcialito.
-- [Parcialito Derecho - Unidad 2 Constitucional](Parcialito%20Derecho%20-%20Unidad%202%20Constitucional.md) — el repaso del parcialito anterior, armado con el mismo método (banco agrupado + trampas verificadas).
+
 - [Intro Derecho](Intro%20Derecho.md) — fuentes del derecho y pirámide de Kelsen: la **lex mercatoria** es el caso testigo de la **costumbre** como fuente, y las monarquías son el momento en que la **ley** la desplaza.
 - [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — la **persona jurídica** que nace en las ciudades italianas para repartir el riesgo es la misma noción vista ahí.
 - [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
   entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
   preguntas.
-
-**Otras materias**
-
-- **Economía** — [Economia Intro](Economia%20Intro.md) — el comercio como **intermediación entre oferta y demanda**: la definición económica que el texto contrasta con la jurídica.
 
 <!-- notas-relacionadas:fin -->

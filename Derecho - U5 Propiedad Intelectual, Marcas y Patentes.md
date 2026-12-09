@@ -621,11 +621,6 @@ con un **certificado de modelo de utilidad**.
 
 **Otras materias**
 
-- **PAW** — [Intro - PAW](Intro%20-%20PAW.md) — el código que se escribe en la cursada es **obra protegida por
-  la ley 11.723** desde que se escribe; y si lo produce un dependiente en el desempeño de sus
-  funciones, el titular es la **empresa** (art. 4 inc. d).
-- **Economía** — [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — la patente es un **monopolio legal
-  temporal** y la marca una **barrera de entrada**: el plazo limitado es el modo en que el
-  derecho equilibra incentivo a innovar contra pérdida de eficiencia del monopolio.
+- **Economía** — [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — Continúa el tema de las patentes como barrera legal de entrada al estudiar el monopolio.
 
 <!-- notas-relacionadas:fin -->

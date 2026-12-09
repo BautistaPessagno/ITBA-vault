@@ -408,13 +408,7 @@ $$
 - [ML Clase 3 - EDA, Feature selection, Regularización y Métricas](ML%20Clase%203%20-%20EDA,%20Feature%20selection,%20Regularización%20y%20Métricas.md) — clase anterior: cierra la etapa de preparación (EDA, feature selection, regularización) y deja planteado el paso de Modelado que arranca acá; además el "overfitting a la validación" es lo que hace que el umbral se elija en dev y no en test
 - [ML Clase 2 - Datos, variables, overfitting y métricas](ML%20Clase%202%20-%20Datos,%20variables,%20overfitting%20y%20métricas.md) — de ahí vienen los data splits y las métricas de **regresión** (RMSE, R²); esta clase es el contraste: cambia el tipo de problema, cambian las métricas
 - [ML Clase 1 - Machine Learning Intro](ML%20Clase%201%20-%20Machine%20Learning%20Intro.md) — encuadre supervisado/no supervisado: la clasificación binaria es aprendizaje supervisado con target categórico
-- [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md) — el TP1 es de regresión; la regresión logística es el modelo que faltaba para atacar un target binario
+
 - [Terminologia ML](Terminologia%20ML.md) — el **umbral** es un hiperparámetro más: se elige en validación, no se aprende en el entrenamiento
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia
-
-**Otras materias**
-
-- **MNA** — [Resumen MNA](Resumen%20MNA.md) — la regresión logística no tiene solución cerrada como cuadrados mínimos: se ajusta con métodos iterativos (gradiente / Newton), que es la otra mitad de los métodos numéricos
-- **Discrete Math** — [Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md) — el umbral de decisión $wx+b=0$ es un hiperplano separador: la misma idea de "partir el espacio en dos" que aparece en coloreo y bipartición
 
 <!-- notas-relacionadas:fin -->

@@ -88,7 +88,6 @@ public int hashCode() {
 
 **Otras materias**
 
-- **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — índices hash
 - **POO**  [POO - Colecciones Java](POO%20-%20Colecciones%20Java.md) — HashMap y HashSet
 - **POO**  [POO - Colecciones Ruby](POO%20-%20Colecciones%20Ruby.md) — Hash en Ruby
 

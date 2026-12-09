@@ -149,8 +149,6 @@ se puede curar a si mismo
 
 **Otras materias**
 
-- **Arqui**  [Clase 4 Intro transmisión Digital](Clase%204%20Intro%20transmisión%20Digital.md) — el sistema de entrada y salida y el bus por donde viaja lo que el FS lee del disco
-- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — el FS es un árbol de directorios
 - **Protos**  [sendfile()](sendfile%28%29.md) — transferencia entre descriptores
 
 <!-- notas-relacionadas:fin -->

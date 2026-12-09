@@ -43,8 +43,4 @@ vamos con TCP
 - [Protos TP](Protos%20TP.md) — el TP que implementa esta spec
 - [5. Protos - Transporte](5.%20Protos%20-%20Transporte.md) — la decisión UDP vs TCP
 
-**Otras materias**
-
-- **TLA**  [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — parsear un protocolo de texto es parsear una gramática
-
 <!-- notas-relacionadas:fin -->

@@ -20,8 +20,4 @@ temas:
 - [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTP corre sobre TCP
 - [QUIC](QUIC.md) — alternativa sobre UDP
 
-**Otras materias**
-
-- **TLA**  [TLA -Autómatas Finitos Determinísticos](TLA%20-Autómatas%20Finitos%20Determinísticos.md) — TCP como máquina de estados
-
 <!-- notas-relacionadas:fin -->

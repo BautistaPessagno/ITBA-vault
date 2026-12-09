@@ -77,12 +77,6 @@ NO hacer el merge entre Feature 1 y Feature 2 !!!!
 
 ## Notas relacionadas
 
-**Misma materia (SO)**
-
-- [Entorno de desarrollo](Entorno%20de%20desarrollo.md) — herramientas de trabajo
-
-**Otras materias**
-
-- **POO**  [POO - Introduccion a Java](POO%20-%20Introduccion%20a%20Java.md) — los tests se escriben en Java
+Sin relaciones verificadas con los criterios actuales.
 
 <!-- notas-relacionadas:fin -->

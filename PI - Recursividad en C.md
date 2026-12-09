@@ -91,7 +91,6 @@ static int potencia_rec(int base, int exp) {
 
 **Otras materias**
 
-- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — stack frames de la recursión
 - **EDA**  [EDA - Stack](EDA%20-%20Stack.md) — la pila de llamadas
 - **EDA**  [EDA - Tipos de Algoritmos y Heurísticas](EDA%20-%20Tipos%20de%20Algoritmos%20y%20Heurísticas.md) — divide y conquista, backtracking
 - **TLA**  [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — descenso recursivo

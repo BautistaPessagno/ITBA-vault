@@ -166,7 +166,7 @@ la realidad es que esto no es mas que una estimacion
 **Otras materias**
 
 - **Arqui**  [Intro Sistemas Operativos(Paginación)](Intro%20Sistemas%20Operativos%28Paginación%29.md) — paginación y MMU en el hardware
-- **Arqui**  [Memoria Cache](Memoria%20Cache.md) — jerarquía de memoria
+- **Arqui**  [Memoria Cache](Memoria%20Cache.md) — Retoma las políticas FIFO y LRU estudiadas para el reemplazo en caché.
 - **PI**  [PI - Punteros en C](PI%20-%20Punteros%20en%20C.md) — qué es realmente una dirección
 
 <!-- notas-relacionadas:fin -->

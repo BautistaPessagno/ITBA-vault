@@ -57,8 +57,10 @@ temas:
 > (`Clase 001` a `Clase 005`), revisadas slide por slide contra los PDF.
 >
 > - Las clases **001 y 002** ya tienen su nota completa → acá van **condensadas** (§1 y §2).
-> - Las clases **003, 004 y 005 no tenían nota** → acá están **desarrolladas enteras** (§3, §4 y §5),
->   con los gráficos de la cátedra.
+> - Las clases **003, 004 y 005** están desarrolladas en §3, §4 y §5, con los gráficos de la cátedra.
+>   También tienen apuntes separados: [producción y costos](Economia%20-%20Micro%20Clase%203%20-%20Producci%C3%B3n%20y%20costos.md),
+>   [competencia perfecta](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md) y
+>   [competencia imperfecta](Economia%20-%20Micro%20Clase%205%20-%20Competencia%20imperfecta.md).
 >
 > Al final: cuadro comparativo de mercados (§6), fórmulas (§7), los errores que tienen las slides (§8) y
 > preguntas de repaso (§9). Para los procedimientos de ejercicios de las guías está
@@ -1132,7 +1134,6 @@ Todos están explicados arriba en su sección; acá juntos para repasar la noche
   inmobiliario y todas las tablas de elasticidad; acá está condensada en §2
 - [Economia - Guía de resolución de Microeconomía](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md) — la contracara práctica: los procedimientos de
   GP1–GP3 (cuña de impuestos, agregación por tramos, IM = CMg, discriminación) sobre esta misma teoría
-- [Materia - Economia](Materia%20-%20Economia.md) — índice de la materia
 
 **Otras materias**
 

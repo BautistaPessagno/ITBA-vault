@@ -94,9 +94,7 @@ Se pueden comparar punteros del mismo tipo con `==`, `!=`, `<`, `>`.
 
 **Otras materias**
 
-- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — punteros a variables locales
 - **Protos**  [10. Protos - Sockets](10.%20Protos%20-%20Sockets.md) — buffers en la API de C
 - **SO**  [Memoria](Memoria.md) — qué es una dirección para el SO
-- **SO**  [Memory Management](Memory%20Management.md) — malloc/free y el heap
 
 <!-- notas-relacionadas:fin -->

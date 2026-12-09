@@ -80,6 +80,5 @@ Memory Allocators
 **Otras materias**
 
 - **Arqui**  [Intro Sistemas Operativos(Paginación)](Intro%20Sistemas%20Operativos%28Paginación%29.md) — paginación
-- **PI**  [PI - Punteros en C](PI%20-%20Punteros%20en%20C.md) — malloc/free desde el lado del programa
 
 <!-- notas-relacionadas:fin -->

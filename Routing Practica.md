@@ -156,8 +156,4 @@ en arping puedo mentir con estos comandos permitiendo sobreescribir
 - [7. Protos - Routing](7.%20Protos%20-%20Routing.md) — teoría de esta práctica
 - [Red Practica](Red%20Practica.md) — tablas de ruteo
 
-**Otras materias**
-
-- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — los algoritmos de camino mínimo que implementa el ruteo
-
 <!-- notas-relacionadas:fin -->

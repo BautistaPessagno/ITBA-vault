@@ -217,6 +217,6 @@ La jerarquía completa que relaciona cada tipo de lenguaje con su autómata y gr
 
 **Otras materias**
 
-- **EDA**  [EDA - Algoritmos y Complejidad](EDA%20-%20Algoritmos%20y%20Complejidad.md) — problemas tratables e intratables
+- **EDA**  [EDA - Algoritmos y Complejidad](EDA%20-%20Algoritmos%20y%20Complejidad.md) — Retoma la complejidad temporal polinomial y exponencial al clasificar problemas.
 
 <!-- notas-relacionadas:fin -->

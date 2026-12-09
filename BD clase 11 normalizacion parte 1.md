@@ -387,7 +387,6 @@ Cuando un esquema tiene **redundancia de datos**, surgen tres tipos de anomalía
 
 **Misma materia (BD)**
 
-- [BD clase 9 SQL avanzado consultas](BD%20clase%209%20SQL%20avanzado%20consultas.md) — clase anterior
 - [BD clase 12 normalizacion parte 2](BD%20clase%2012%20normalizacion%20parte%202.md) — continuación
 - [BD clase 3 modelo relacional](BD%20clase%203%20modelo%20relacional.md) — claves y restricciones
 

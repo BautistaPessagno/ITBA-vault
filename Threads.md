@@ -102,7 +102,6 @@ cuesta mas crear destruir threads, por lo que se suelen reutilizar
 
 **Otras materias**
 
-- **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — concurrencia y aislamiento transaccional
 - **Protos**  [10. Protos - Sockets](10.%20Protos%20-%20Sockets.md) — servidores concurrentes
 
 <!-- notas-relacionadas:fin -->

@@ -20,8 +20,4 @@ El DNS (_Domain Name System_ o Sistema de Nombres de Dominio) es un **sistema je
 - [DNS practica](DNS%20practica.md) — práctica
 - [BIND - Configuracion de Zonas DNS](BIND%20-%20Configuracion%20de%20Zonas%20DNS.md) — configuración de zonas
 
-**Otras materias**
-
-- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — el espacio de nombres es jerárquico
-
 <!-- notas-relacionadas:fin -->

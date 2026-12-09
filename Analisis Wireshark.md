@@ -31,7 +31,6 @@ temas:
 
 - [6. Protos - Red](6.%20Protos%20-%20Red.md) — ICMP y encapsulamiento
 - [DHCP Practica](DHCP%20Practica.md) — el intercambio DHCP capturado
-- [Red Practica](Red%20Practica.md) — ARP en la práctica
-- [Transporte Practica](Transporte%20Practica.md) — capturas de transporte
+- [Red Practica](Red%20Practica.md) — Retoma las capturas de ICMP usadas al probar conectividad en la práctica de red.
 
 <!-- notas-relacionadas:fin -->

@@ -56,8 +56,4 @@ ahora en nuevos procesadores como ARM ya no es necesario ya que esta todo mapead
 - [Clase 4 Intro transmisión Digital](Clase%204%20Intro%20transmisión%20Digital.md) — lógica digital y señales
 - [Resumen Criollo (Memoria, Deco, Perifericos)](Resumen%20Criollo%20%28Memoria,%20Deco,%20Perifericos%29.md) — decodificación de direcciones
 
-**Otras materias**
-
-- **TLA**  [TLA -Autómatas Finitos Determinísticos](TLA%20-Autómatas%20Finitos%20Determinísticos.md) — circuito secuencial = máquina de estados finita
-
 <!-- notas-relacionadas:fin -->

@@ -332,7 +332,6 @@ Hay tres métodos principales:
 
 **Otras materias**
 
-- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — grafo de dependencias y orden topológico
-- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — árbol decorado
+- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — Retoma la definición y representación de grafos dirigidos para el grafo de dependencias.
 
 <!-- notas-relacionadas:fin -->

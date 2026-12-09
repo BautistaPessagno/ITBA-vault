@@ -86,6 +86,5 @@ resolucion de DNS bloqueante y despues bloqueante
 
 - **PI**  [PI - Punteros en C](PI%20-%20Punteros%20en%20C.md) — manejo de buffers en C
 - **SO**  [SysCall](SysCall.md) — select/poll y llamadas al sistema del servidor
-- **SO**  [Threads](Threads.md) — modelo de concurrencia del servidor
 
 <!-- notas-relacionadas:fin -->

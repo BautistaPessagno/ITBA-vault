@@ -83,7 +83,6 @@ Almacena subresultados ya calculados para reutilizarlos en lugar de recalcularlo
 
 **Otras materias**
 
-- **Discrete Math**  [Discrete Math - Coloreo](Discrete%20Math%20-%20Coloreo.md) — coloreo greedy y backtracking
 - **PI**  [PI - Recursividad en C](PI%20-%20Recursividad%20en%20C.md) — backtracking y divide y conquista
 
 <!-- notas-relacionadas:fin -->

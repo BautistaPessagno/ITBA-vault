@@ -283,9 +283,4 @@ Si el procesador, como es el caso de Intel, quiere mantener compatibilidad hacia
 - [Interrupciones](Interrupciones.md) — la otra forma de manejar la E/S de los periféricos
 - [Resumen Criollo (Memoria, Deco, Perifericos)](Resumen%20Criollo%20%28Memoria,%20Deco,%20Perifericos%29.md) — repaso de memoria y periféricos
 
-**Otras materias**
-
-- **Protos**  [8. Protos - Enlace](8.%20Protos%20-%20Enlace.md) — la codificación unipolar de acá es la misma técnica que codifica el frame en el medio físico
-- **Protos**  [Hub](Hub.md) — el hub opera sobre esta señal, sin interpretarla
-
 <!-- notas-relacionadas:fin -->

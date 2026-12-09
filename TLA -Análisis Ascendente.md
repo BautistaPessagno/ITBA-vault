@@ -528,7 +528,7 @@ y los lookaheads $c/d$ y $\$$ se combinan como $c/d/\$$.
 
 - [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — tema anterior
 - [TLA -Análisis Semántico](TLA%20-Análisis%20Semántico.md) — tema siguiente
-- [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — el autómata LR(0)
+- [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — Retoma la pila como memoria auxiliar del analizador por desplazamiento y reducción.
 - [frontend](frontend.md) — Bison genera un parser LALR
 
 <!-- notas-relacionadas:fin -->

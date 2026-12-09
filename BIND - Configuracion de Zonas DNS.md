@@ -296,8 +296,4 @@ dig @localhost mi-zona.com.ar SOA
 - [3. Protos - DNS](3.%20Protos%20-%20DNS.md) — teoría de DNS
 - [DNS practica](DNS%20practica.md) — práctica de resolución
 
-**Otras materias**
-
-- **SO**  [File System](File%20System.md) — los archivos de zona viven en el FS del servidor
-
 <!-- notas-relacionadas:fin -->

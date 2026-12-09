@@ -1454,6 +1454,5 @@ The most important ownership rule is simple: once a semantic action stores a str
 **Otras materias**
 
 - **PI**  [PI - Intro C](PI%20-%20Intro%20C.md) — el frontend está escrito en C
-- **Protos**  [spec](spec.md) — parsear un protocolo es el mismo problema
 
 <!-- notas-relacionadas:fin -->

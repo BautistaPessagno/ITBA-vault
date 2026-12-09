@@ -125,7 +125,7 @@ ej2025: al tener **un solo nivel de indexación**, solo tiene un directorio(sin 
 **Otras materias**
 
 - **SO**  [Memoria](Memoria.md) — gestión de memoria en el SO
-- **SO**  [Memory Management](Memory%20Management.md) — algoritmos de reemplazo
+
 - **SO**  [Procesos](Procesos.md) — espacio de direcciones por proceso
 
 <!-- notas-relacionadas:fin -->

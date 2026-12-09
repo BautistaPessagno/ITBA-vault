@@ -68,7 +68,7 @@ Algoritmo para encontrar el camino de menor peso desde un vértice origen a todo
 
 - **Discrete Math**  [Discrete Math - Caminos y Conexidad](Discrete%20Math%20-%20Caminos%20y%20Conexidad.md) — teoría de caminos
 - **Discrete Math**  [Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md) — definiciones formales
-- **Protos**  [7. Protos - Routing](7.%20Protos%20-%20Routing.md) — Dijkstra en el ruteo real
-- **TLA**  [TLA -Análisis Semántico](TLA%20-Análisis%20Semántico.md) — grafo de dependencias y orden topológico
+- **Protos**  [7. Protos - Routing](7.%20Protos%20-%20Routing.md) — Retoma caminos mínimos en una red de routers y enlaces con costo.
+- **TLA**  [TLA -Análisis Semántico](TLA%20-Análisis%20Semántico.md) — Retoma los grafos dirigidos al representar dependencias entre atributos de una gramática.
 
 <!-- notas-relacionadas:fin -->

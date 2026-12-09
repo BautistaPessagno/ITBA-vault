@@ -171,6 +171,5 @@ no, no es realista
 **Otras materias**
 
 - **Arqui**  [Intro Sistemas Operativos(Paginación)](Intro%20Sistemas%20Operativos%28Paginación%29.md) — paginación del espacio de direcciones
-- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — el stack del proceso en detalle
 
 <!-- notas-relacionadas:fin -->

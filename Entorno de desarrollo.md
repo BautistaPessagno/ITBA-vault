@@ -24,10 +24,5 @@ temas:
 **Misma materia (SO)**
 
 - [PIPELINES](PIPELINES.md) — encadenar comandos
-- [Test Unitario-GitHub Workflow](Test%20Unitario-GitHub%20Workflow.md) — flujo de trabajo y CI
-
-**Otras materias**
-
-- **Protos**  [Introduccion Practica](Introduccion%20Practica.md) — setup de VM y entorno
 
 <!-- notas-relacionadas:fin -->

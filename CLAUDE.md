@@ -155,8 +155,9 @@ Cada nota de contenido termina con un bloque delimitado por marcadores:
 
 Reglas:
 
-- **Todo link lleva una razón.** Un link sin justificación no aporta; el valor está en
-  nombrar *qué* comparten las dos notas.
+- **Todo link lleva una razón verificable.** Indicá si es clase pasada, próxima clase,
+  continuación de un tema o una mención concreta. Nombrá el tema y comprobá que el destino
+  realmente lo desarrolla.
 - Los links cruzados llevan la materia en negrita adelante, porque los nombres de nota
   no siempre dejan claro de qué materia son.
 - Los marcadores HTML existen para que el bloque sea **regenerable**: reemplazá lo que
@@ -164,15 +165,30 @@ Reglas:
 - Obsidian ya muestra backlinks, así que no hace falta que cada link tenga su recíproco
   explícito. Priorizá el sentido en que uno realmente navegaría.
 
-Qué linkear:
+Relaciones permitidas:
 
-- **Dentro de una materia**: clase anterior/siguiente, teoría ↔ práctica de ese tema,
-  resumen ↔ las clases que resume, TP ↔ los temas que aplica.
-- **Entre materias**: el mismo concepto visto desde otro ángulo. Estos son los links que
-  más rinden para estudiar, y son los que nadie hace solo. Buscá conceptos que reaparecen
-  con otro nombre o en otra capa de abstracción.
-- **No fuerces links cruzados.** Algunas materias son legítimamente disjuntas del resto.
-  Un bloque con solo "Misma materia" es un resultado correcto.
+1. **Clase pasada.** La anterior en una secuencia comprobada de la cursada.
+2. **Próxima clase.** La siguiente en esa secuencia. Un salto de numeración o la ausencia
+   de otros apuntes no permite suponer que dos clases fueron consecutivas.
+3. **Retoma o continúa un tema.** En la misma materia o en otra, con el mismo concepto y
+   significado. Incluye teoría, práctica, resumen y TP cuando trabajan ese contenido.
+4. **Menciona un tema de otra nota.** El cuerpo usa o menciona un concepto que el destino
+   explica. Identificá el pasaje pertinente en ambas notas antes de enlazarlas.
+
+Para auditar o agregar relaciones, leé el contexto de origen y destino, no solo títulos,
+tags o palabras coincidentes. Si el contenido decisivo está en una imagen, revisala.
+Compartir una palabra, sigla, herramienta, formato de apunte o materia no alcanza.
+Tampoco una analogía que podría inventarse entre dos temas distintos.
+
+Conservá diferencias de significado: por ejemplo, MAC de control de acceso y MAC
+criptográfico no son el mismo concepto. Una aclaración de vocabulario puede quedar como
+texto sin crear un enlace. Un árbol de decisión tampoco debe presentarse como un BST:
+si se enlaza por la estructura binaria, esa estructura debe ser el tema explícito del enlace.
+
+Priorizá pocas relaciones justificadas. Si falta evidencia, omití la conexión; si una nota
+no se puede leer, registrá el pendiente sin asumir que está vacía. Evitá destinos repetidos
+dentro del bloque. La navegación al índice de materia se resuelve con sus links .base,
+sin agregarla como una relación conceptual. Un bloque sin enlaces es válido.
 
 ## Archivos `.base`
 
@@ -187,15 +203,3 @@ Después de crear, mover o borrar notas, revisá si hay que actualizar:
 - los `.base` afectados,
 - los bloques de notas relacionadas que apuntaban a una nota renombrada o borrada
   (un link roto es peor que un link faltante).
-
-<!-- bp-vault-skills:start -->
-
-## BP Vault Skills
-
-Antes de usar un BP Vault Skill en este vault, leer:
-
-- [Contrato de método](docs/agents/bp-vault-method.md)
-
-Estos contratos documentan las convenciones locales. No reemplazan las reglas de esta guía.
-
-<!-- bp-vault-skills:end -->

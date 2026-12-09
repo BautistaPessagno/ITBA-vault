@@ -184,6 +184,5 @@ Forma sencilla de visualizar las transacciones económicas entre **familias** y 
 **Misma materia (Economia)**
 
 - [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — clase siguiente: el mercado como mecanismo concreto para asignar los recursos escasos definidos acá; el análisis marginal reaparece en el consumidor marginal y en el excedente del consumidor
-- [Materia - Economia](Materia%20-%20Economia.md) — nota índice de la materia: cuatrimestre, temas y punto de entrada al resto de las clases
 
 <!-- notas-relacionadas:fin -->

@@ -82,10 +82,10 @@ hoy en dia se usa mas que nada la obligada
 
 - [Cache](Cache.md) — nota corta de caché
 - [Clase 4 Intro transmisión Digital](Clase%204%20Intro%20transmisión%20Digital.md) — clasificación de memorias: la SRAM es la que implementa la caché
-- [Intro Sistemas Operativos(Paginación)](Intro%20Sistemas%20Operativos%28Paginación%29.md) — TLB: caché de traducciones
+- [Intro Sistemas Operativos(Paginación)](Intro%20Sistemas%20Operativos%28Paginación%29.md) — Continúa con TLB como caché de traducciones de direcciones.
 
 **Otras materias**
 
-- **SO**  [Memoria](Memoria.md) — gestión de memoria desde el SO
+- **SO**  [Memoria](Memoria.md) — Retoma FIFO y LRU como políticas de reemplazo, ahora aplicadas a páginas.
 
 <!-- notas-relacionadas:fin -->

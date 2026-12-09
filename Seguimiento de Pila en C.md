@@ -36,9 +36,5 @@ modificado
 **Otras materias**
 
 - **EDA**  [EDA - Stack](EDA%20-%20Stack.md) — la pila como estructura de datos
-- **PI**  [PI - Funciones en C](PI%20-%20Funciones%20en%20C.md) — convención de llamada
-- **PI**  [PI - Punteros en C](PI%20-%20Punteros%20en%20C.md) — punteros a variables locales
-- **PI**  [PI - Recursividad en C](PI%20-%20Recursividad%20en%20C.md) — cada llamada recursiva es un stack frame
-- **SO**  [Procesos](Procesos.md) — el stack dentro del espacio de direcciones del proceso
 
 <!-- notas-relacionadas:fin -->

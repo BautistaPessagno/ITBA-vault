@@ -502,8 +502,4 @@ $$ LANGUAGE plpgsql;
 - [BD clase 14 triggers](BD%20clase%2014%20triggers.md) — clase siguiente: los triggers llaman funciones
 - [TODO](TODO.md) — el TP usa PSM
 
-**Otras materias**
-
-- **PI**  [PI - Funciones en C](PI%20-%20Funciones%20en%20C.md) — funciones, parámetros y control de flujo
-
 <!-- notas-relacionadas:fin -->

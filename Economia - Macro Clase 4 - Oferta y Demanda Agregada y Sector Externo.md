@@ -762,10 +762,8 @@ El espectro, de menos a más flexible: unión monetaria → adopción de moneda 
 **Misma materia (Economia)**
 
 - [Economia - Macro Clase 3 - Política Monetaria](Economia%20-%20Macro%20Clase%203%20-%20Política%20Monetaria.md) — clase anterior: prometía el modelo OA–DA y solo mostraba cómo la política monetaria **desplaza** la DA; acá se desarrolla el modelo completo. También comparte el riesgo país (que reaparece en la paridad de tasas), la neutralidad del dinero (mismo esquema que la autocorrección de §5) y el ancla nominal de los regímenes cambiarios
-- [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — excedente del consumidor y del productor y la distinción movimiento vs desplazamiento de la curva: las mismas herramientas se usan en §2–3 (a nivel agregado) y en §8 (efectos del comercio)
+- [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — Retoma oferta, demanda y excedentes al analizar importaciones, exportaciones y aranceles en un mercado.
 - [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — §4.6 (excedente del productor) y §4.8 (impuesto sobre la producción) son la base del análisis del arancel: un arancel es un impuesto y la pérdida $B + D$ es su pérdida irrecuperable
 - [Economia Intro](Economia%20Intro.md) — costo de oportunidad y FPP, que son la definición misma de **ventaja comparativa** (§7)
-- [Economia - La cadena de distribución dejó de funcionar](Economia%20-%20La%20cadena%20de%20distribución%20dejó%20de%20funcionar.md) — artículo sobre el crédito en Argentina; contexto para la restricción externa y la capacidad de generar dólares
-- [Materia - Economia](Materia%20-%20Economia.md) — nota índice de la materia
 
 <!-- notas-relacionadas:fin -->

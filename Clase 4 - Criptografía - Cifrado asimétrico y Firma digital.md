@@ -53,7 +53,7 @@ si quiero comunicar de manera segura necesito que tanto emisor como receptor ten
 Lo unico en lo cual puede descansar una prueba de seguridad es en el atacante no conoce la clave
 
 no podemos mandar la clave por el canal
-se necesitan $\frac{N(N-1)}{2}$ ([Discrete Math - Caminos y Conexidad](Discrete%20Math%20-%20Caminos%20y%20Conexidad.md)) de claves para N clientes en un caso de multiples puntos
+se necesitan $\frac{N(N-1)}{2}$ ([Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md)) de claves para N clientes en un caso de multiples puntos
 
 > [!warning] Corregido respecto de lo que estaba anotado
 > Estaba escrito $\frac{N-1}{2}$. El número correcto es $\frac{N(N-1)}{2}$, que es la cantidad de aristas del grafo completo $K_N$: cada **par** de entidades necesita su propia clave.
@@ -737,15 +737,12 @@ Los cuatro ataques del ejercicio 1 son el vocabulario de todo el bloque:
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — clase anterior: define Mac-forge (molde de Sig-forge), la maleabilidad que reaparece en RSA, y las funciones de hash que hacen falta para Hashed RSA y DSS
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — define CPA y el rol del IV, que es lo que el padding de PKCS#1 y el $y$ de ElGamal replican en el mundo asimétrico; además $GF(2^8)$ de AES es el campo de Galois del repaso
 - [Criptografia y seguridad intro](Criptografia%20y%20seguridad%20intro.md) — define criptosistema como terna de algoritmos; acá la terna se repite dos veces, con claves separadas (Gen/Enc/Dec) y para firma (Gen/Sign/Vrfy)
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
-- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada
 
 **Otras materias**
 
-- **Discrete Math** — [Discrete Math - Caminos y Conexidad](Discrete%20Math%20-%20Caminos%20y%20Conexidad.md) — el $\frac{N(N-1)}{2}$ del problema de distribución de claves son las aristas del grafo completo $K_N$
-- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — SSH hace exactamente el DH autenticado de esta clase: intercambio DH efímero + firma del servidor con su host key, y el cliente verifica contra `known_hosts` en lugar de una CA
-- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTPS/TLS es donde se usan todas las piezas juntas: certificados X.509, (EC)DHE y AEAD
-- **Protos** — [4. Protos - MAIL](4.%20Protos%20-%20MAIL.md) — DKIM firma los mails con RSA y publica la clave pública en un registro DNS: firma digital sin PKI jerárquica
-- **Derecho** — [Derecho - U5 Propiedad Intelectual, Marcas y Patentes](Derecho%20-%20U5%20Propiedad%20Intelectual,%20Marcas%20y%20Patentes.md) — misma lógica que la Ley 25.506: un instrumento técnico al que la ley le asigna efectos jurídicos, con un registro público como tercero de confianza
+- **Discrete Math** — [Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md) — Retoma el grafo completo Kₙ y el conteo de sus aristas para contar las claves por pares.
+- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — Retoma la autenticación por claves públicas de SSH al estudiar firmas e intercambio de claves.
+- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — Retoma HTTPS como aplicación del canal protegido explicado en la sección de TLS.
+- **Protos** — [4. Protos - MAIL](4.%20Protos%20-%20MAIL.md) — Retoma la firma de mensajes de correo mediante DKIM presentada en la clase de mail.
 
 <!-- notas-relacionadas:fin -->

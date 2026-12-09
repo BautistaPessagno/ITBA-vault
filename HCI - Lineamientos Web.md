@@ -65,8 +65,4 @@ temas:
 - [HCI - Usabilidad y Evaluación](HCI%20-%20Usabilidad%20y%20Evaluación.md) — heurísticas de Nielsen
 - [HCI - Ciencia Cognitiva](HCI%20-%20Ciencia%20Cognitiva.md) — carga cognitiva
 
-**Otras materias**
-
-- **Protos**  [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — el protocolo detrás de la web
-
 <!-- notas-relacionadas:fin -->

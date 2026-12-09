@@ -367,6 +367,5 @@ La versión izquierda marca **precedencia** (`*` sobre `+`) pero no resuelve la 
 **Otras materias**
 
 - **EDA**  [EDA - Stack](EDA%20-%20Stack.md) — la pila como estructura de datos
-- **PI**  [PI - Recursividad en C](PI%20-%20Recursividad%20en%20C.md) — recursión y pila de llamadas
 
 <!-- notas-relacionadas:fin -->

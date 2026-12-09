@@ -570,7 +570,9 @@ $$IM_1(Q_1) = IM_2(Q_2) = CMg(Q_1 + Q_2) \qquad P_i = \frac{CMg}{1 + 1/E_i}$$
 |---|---|---|
 | **P**roducto | Producción **final** (no intermedios: se contarían dos veces) | — |
 | **B**ruto | **No** descuenta la depreciación | **Neto** = Bruto − depreciación (consumo de capital fijo) |
-| **I**nterno | Dentro de las **fronteras** | **Nacional** = producido por **residentes** (empresas argentinas afuera sí, extranjeras acá no) |
+| **I**nterno | Dentro del **territorio económico** | **Nacional** = ingreso de residentes, ajustando los ingresos primarios recibidos del exterior y pagados a no residentes |
+
+Residencia económica no equivale a nacionalidad de los dueños. La distinción y su fuente están desarrolladas en [Macro clase 1](Economia%20-%20Macro%20Clase%201%20-%20Introducci%C3%B3n%20y%20cuentas%20nacionales.md#3.%20Qu%C3%A9%20mide%20el%20PBI).
 
 **Tres métodos, mismo número** (identidad $C + S + T \equiv Y \equiv C + I + G + X - M$):
 
@@ -606,7 +608,9 @@ $$IM_1(Q_1) = IM_2(Q_2) = CMg(Q_1 + Q_2) \qquad P_i = \frac{CMg}{1 + 1/E_i}$$
 
 **Ahorro = inversión (modelo de las 3 brechas):**
 
-$$I \equiv S_{privado} + \underbrace{(T - G)}_{\text{ahorro público}} + \underbrace{(M - X)}_{\text{ahorro externo}} \qquad\Longleftrightarrow\qquad (S - I) + (T - G) + (X - M) = 0$$
+$$I \equiv S_{privado} + \underbrace{(T - G)}_{\text{ahorro público}} + \underbrace{(M - X)}_{\text{ahorro externo}} \qquad\Longleftrightarrow\qquad (S - I) + (T - G) + (M - X) = 0$$
+
+Corrección de signo: al sumar los tres saldos a la izquierda corresponde $M-X$. Si se incluyen transferencias, $T$ debe representar impuestos netos de transferencias o estas deben incorporarse explícitamente.
 
 "Si un sector desahorra, otro lo tiene que financiar": déficit fiscal ↔ ahorro privado o endeudamiento
 externo (déficit de cuenta corriente).
@@ -684,7 +688,9 @@ $$IPC_t = \frac{\sum p_t\, q_{base}}{\sum p_{base}\, q_{base}}\times 100 \qquad 
 | **Sobreocupado** | Ocupado que trabaja **> 45 h** semanales |
 | **Inactivo (PEI)** | No tiene trabajo **ni lo busca** |
 
-$$\text{Actividad} = \frac{PEA}{Pob} \quad \text{Empleo} = \frac{O}{Pob} \quad \text{Desocupación} = \frac{D}{PEA} \quad \text{Subocupación} = \frac{O_{sub}}{PEA} \quad \text{Demandantes} = \frac{D + O_{sub}}{PEA}$$
+$$\text{Actividad} = \frac{PEA}{Pob} \quad \text{Empleo} = \frac{O}{Pob} \quad \text{Desocupación} = \frac{D}{PEA} \quad \text{Subocupación} = \frac{O_{sub}}{PEA}$$
+
+Multiplicar por 100 para expresar las tasas en porcentaje. La slide 19 llama "demandantes" a $(D+O_{sub})/PEA$, pero no es la tasa oficial de ocupados demandantes: subocupación y búsqueda de otra ocupación no son equivalentes. La diferencia de definiciones y universos está explicada en [Macro clase 2](Economia%20-%20Macro%20Clase%202%20-%20Inflaci%C3%B3n%2C%20empleo%20y%20pol%C3%ADtica%20fiscal.md#Tasas%20y%20denominadores).
 
 **Tipos de desempleo:**
 
@@ -1027,6 +1033,16 @@ Todas las cuentas se rehicieron (python/sympy). ✔ = la resolución del PDF est
 >   **Falso**.
 > - **2C-2011 · 1b** ("No vimos"): la FPP depende de **recursos y tecnología**, no de la demanda → **Falso**.
 > - **2C-2019 · 1g** ("No lo vimos"): **Verdadero** (§16).
+> - **2C-2019 · 1a**: la justificación dice "los **CV** no influyen", pero el argumento es de costos
+>   **fijos**: $\partial CF/\partial Q = 0$, así que bajar el CF no mueve el CMg ni la producción.
+> - **2C-2019 · 2a**: en el punto de cierre no es "$P < CVMe < CTMe$" sino $P = \min CVMe = CMg = 60$
+>   (en $Q = 1.500$), con $CVMe < CTMe$.
+> - **1C-2022 · 1g** (OMA expansiva): el V está bien, pero "la gente gasta en lugar de invertir" no: la
+>   tasa más baja **aumenta la inversión** (y el consumo), por eso sube la DA.
+> - **2C-2018 · 1h**: los depósitos **no** son parte de la base monetaria ($BM = E + R$). El F se
+>   justifica así: si la BM sube y el público se queda el efectivo, los depósitos no cambian.
+> - **1C-2023 · 2c**: la línea del beneficio suma el costo en vez de restarlo (el 6,75 igual está bien).
+>   La PIE con $t = 3$ (no calculada en el PDF) es $\tfrac12(30 - 10{,}5)(16{,}5 - 10) = 63{,}4$.
 
 ---
 
@@ -1235,6 +1251,8 @@ uno después de contestar.
 
 **Misma materia (Economia)**
 
+- [Macro clase 1: introducción y cuentas nacionales](Economia%20-%20Macro%20Clase%201%20-%20Introducci%C3%B3n%20y%20cuentas%20nacionales.md) — desarrolla PBI, valor agregado, tres brechas y deflactor, condensados en §11–§12.
+- [Macro clase 2: inflación, empleo y política fiscal](Economia%20-%20Macro%20Clase%202%20-%20Inflaci%C3%B3n%2C%20empleo%20y%20pol%C3%ADtica%20fiscal.md) — amplía los indicadores y multiplicadores de §13, §14 y §16, con precisiones sobre las definiciones del PDF.
 - [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — el desarrollo completo de las clases 001–005 que acá está
   condensado en §2–§10, con los gráficos de la cátedra y los errores de las slides de micro
 - [Economia - Guía de resolución de Microeconomía](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md) — los procedimientos paso a paso de GP1–GP3; las
@@ -1245,7 +1263,6 @@ uno después de contestar.
   balanza de pagos y tipo de cambio desarrollados (§15 y §18)
 - [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — elasticidades y excedentes con los ejemplos de clase (§2–§3)
 - [Economia Intro](Economia%20Intro.md) — FPP y costo de oportunidad, la base de la ventaja comparativa y del V/F de la FPP
-- [Materia - Economia](Materia%20-%20Economia.md) — nota índice de la materia
 
 **Otras materias**
 

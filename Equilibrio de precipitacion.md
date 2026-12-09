@@ -121,7 +121,7 @@ constante de inestabilidad
 **Misma materia (Química)**
 
 - [Equilibrio Quimico](Equilibrio%20Quimico.md) — constante de equilibrio
-- [Curva de Titulacion](Curva%20de%20Titulacion.md) — titulación por precipitación
+
 - [Resumen Segundo Parcial Química](Resumen%20Segundo%20Parcial%20Química.md) — resumen del segundo parcial
 
 <!-- notas-relacionadas:fin -->

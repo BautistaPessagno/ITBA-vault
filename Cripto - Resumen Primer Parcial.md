@@ -56,7 +56,7 @@ temas:
 > | 2 | Secreto perfecto, OTP, EAV/CPA, cifrado en bloque y modos | 2 | [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) |
 > | 3 | MAC, hash, cifrado autenticado | 3 | [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) |
 > | 4 | Diffie-Hellman, RSA, ElGamal, firma digital | 4 | [Clase 4 - Criptografía - Cifrado asimétrico y Firma digital](Clase%204%20-%20Criptografía%20-%20Cifrado%20asimétrico%20y%20Firma%20digital.md) |
-> | 5 | PKI, Needham-Schroeder, TLS, Shamir | 4 | [Protocolos](Protocolos.md) |
+> | 5 | PKI, Needham-Schroeder, TLS, Shamir | 4 | [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) |
 >
 > **No entra**: políticas y control de acceso, autenticación, flujo de información, vulnerabilidades (Clase 6 en adelante). Las prácticas *Clase 8* y *Clase 9* de la carpeta son del 1C 2026 y son de esos temas.
 
@@ -151,7 +151,7 @@ $A$ elige $(G,q,g)$, $x \leftarrow \mathbb{Z}_q$, manda $h_1=g^x$; $B$ elige $y$
 
 ### 1C-2023 — handshake tipo TLS y 1C-2018 — Needham-Schroeder
 
-Están resueltos en detalle en [Protocolos > Preguntas de parciales anteriores](Protocolos.md#Preguntas%20de%20parciales%20anteriores). Lo que hay que escribir:
+Están resueltos en detalle en [Protocolos > Preguntas de parciales anteriores](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md#Preguntas%20de%20parciales%20anteriores). Lo que hay que escribir:
 
 | Ejercicio | Respuesta |
 |---|---|
@@ -422,7 +422,7 @@ $$t = H\big((k\oplus opad)\,\|\,H((k\oplus ipad)\,\|\,m)\big), \qquad ipad = \te
 - **Direcciones de las claves**: cifrado → la **pública cifra** y la privada descifra. Firma → la **privada firma** y la pública verifica.
 - **Certificado X.509**: identidad del titular + **clave pública del titular** + emisor, validez, uso y número de serie, todo **firmado con la privada de la CA**. **Nunca** contiene una clave privada.
 - **Validar un certificado**: (1) conseguir la pública del emisor (subir por la cadena hasta una raíz confiable); (2) verificar la **firma de la CA**; (3) vigencia; (4) identidad (el nombre esperado); (5) uso permitido; (6) que no esté revocado (CRL / OCSP).
-- **TLS**: confidencialidad + integridad + autenticación (del servidor siempre, del cliente opcional) sobre **PKI**. **Sin** KDC y **sin** no repudio (los datos van con MAC/AEAD de clave compartida). Handshake: nonces $r_1, r_2$ (contra replay) → certificado → *pre-master* (por RSA o DH) → *master* derivado del pre-master y los nonces → *Finished* (MAC de todo lo intercambiado: confirma las claves y detecta manipulación). Detalle en [Protocolos](Protocolos.md).
+- **TLS**: confidencialidad + integridad + autenticación (del servidor siempre, del cliente opcional) sobre **PKI**. **Sin** KDC y **sin** no repudio (los datos van con MAC/AEAD de clave compartida). Handshake: nonces $r_1, r_2$ (contra replay) → certificado → *pre-master* (por RSA o DH) → *master* derivado del pre-master y los nonces → *Finished* (MAC de todo lo intercambiado: confirma las claves y detecta manipulación). Detalle en [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md).
 
 ---
 
@@ -447,7 +447,7 @@ $$L_2(0) = \frac{(-3)(-5)}{(2-3)(2-5)} = \frac{15}{3} = 5, \qquad L_3(0) = \frac
 
 $$s = 0\cdot 5 + 6\cdot 6 + 4\cdot 1 = 40 \equiv 7 \pmod{11} \;\checkmark$$
 
-> [!bug] Dos errores de la slide (ya anotados en [Protocolos](Protocolos.md))
+> [!bug] Dos errores de la slide (ya anotados en [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md))
 > - $P(4) = 80+12+7 = 99 \equiv \mathbf{0}$, no 2: toda terna con la sombra $(4,2)$ reconstruye mal.
 > - "Un polinomio de grado $t$ se especifica con $t$ puntos": hacen falta $t+1$. Para umbral $t$ el polinomio es de grado $t-1$, como en el propio ejemplo.
 
@@ -644,7 +644,7 @@ $g^x \to g^{xy} \to g^{xyz}$: cada uno eleva lo que recibe y lo pasa, dos rondas
 | nonce de Bob que viaja al KDC (Guía 4, ej 5) | lo mismo sin relojes: el token trae un nonce que $B$ generó **antes** |
 
 - **Se rompe (el original)**: $B$ entra recién en el paso 3 y **no puede saber si el token es fresco**. Con una $k_s$ vieja comprometida, Mallory reinyecta el token, contesta el desafío y se hace pasar por $A$.
-- Detalle y verificación en [Protocolos > Intercambio Simetrico](Protocolos.md#Intercambio%20Simetrico).
+- Detalle y verificación en [Protocolos > Intercambio Simetrico](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md#Intercambio%20Simetrico).
 
 #### ⑪ Needham-Schroeder de clave pública — *extra, no está en las slides*
 
@@ -779,13 +779,11 @@ Es el argumento para los ejercicios donde no hay probabilidades que calcular: **
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — Clase 2: secreto perfecto, EAV/CPA y los modos de bloque; la teoría del §3, §4 y §5
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — Clase 3: maleabilidad, CCA, CBC-MAC, hash y Encrypt-then-MAC; la teoría del §7
 - [Clase 4 - Criptografía - Cifrado asimétrico y Firma digital](Clase%204%20-%20Criptografía%20-%20Cifrado%20asimétrico%20y%20Firma%20digital.md) — Clase 4: DH, RSA, ElGamal, firmas y el mini-resumen de la Guía 4; la teoría del §2 y §8
-- [Protocolos](Protocolos.md) — Clase 5: PKI, Needham-Schroeder, TLS y Shamir, con las preguntas de parciales de esa clase resueltas en detalle
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
+- [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) — Clase 5: PKI, Needham-Schroeder, TLS y Shamir, con las preguntas de parciales de esa clase resueltas en detalle
 
 **Otras materias**
 
-- **EDA** — [EDA - Hashing](EDA%20-%20Hashing.md) — el mismo nombre, otro requisito: a un hash de tabla le alcanza con repartir uniforme; a uno criptográfico se le exige que encontrar colisiones sea inviable (§7)
-- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTPS es TLS: certificados, pre-master y Finished del §8 funcionando juntos
-- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — SSH resuelve el MITM de Diffie-Hellman firmando el intercambio con la host key, el arreglo del §2
+- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — Retoma HTTPS como aplicación de TLS, estudiado en el repaso de protocolos.
+- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — Retoma la autenticación con claves públicas presentada en SSH.
 
 <!-- notas-relacionadas:fin -->

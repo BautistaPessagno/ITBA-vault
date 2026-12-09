@@ -549,8 +549,7 @@ norma en abstracto y miran **cómo percibe el público**.
 
 **Misma materia (Derecho)**
 
-- [Materia - Derecho](Materia%20-%20Derecho.md) — índice de la materia.
-- [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — la **marca** es uno de los elementos **inmateriales** del fondo de comercio (art. 1, ley 11.867) y se transfiere con él; el "valor llave" es en buena medida lo que estos fallos protegen.
+- [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — Retoma la marca como elemento inmaterial del fondo de comercio.
 - [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — el art. 953 del CC de Vélez que cita *Buquebus* es el antecesor del **art. 279 CCyCN**; y el descrédito comercial es un **daño** resarcible en los términos de la responsabilidad civil vista ahí.
 - [Intro Derecho](Intro%20Derecho.md) — jerarquía normativa: el Convenio de París (ley 17.011) y el ADPIC (ley 24.425) son **tratados con jerarquía superior a las leyes** (CN art. 75 inc. 22), y por eso destraban casos que la ley 22.362 sola no resuelve.
 - [El Derecho constitucional](El%20Derecho%20constitucional.md) — *Buquebus* es un caso de **colisión de derechos constitucionales** (art. 14 libertad de expresión vs. art. 42 consumidores) y de la regla de que ningún derecho es absoluto.
@@ -560,6 +559,6 @@ norma en abstracto y miran **cómo percibe el público**.
 
 **Otras materias**
 
-- **Economía** — [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — *Buquebus* es literalmente el ingreso de un competidor a un **monopolio**; el fallo dice que el dominante debe soportar más presión competitiva. La marca, además, es una **barrera de entrada** y un activo intangible.
+- **Economía** — [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — Retoma el concepto de monopolio mencionado en el caso Buquebus.
 
 <!-- notas-relacionadas:fin -->

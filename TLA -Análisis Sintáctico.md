@@ -554,7 +554,6 @@ Un **generador de analizadores sintácticos** es un programa que, dada la especi
 
 **Otras materias**
 
-- **EDA**  [EDA - Árboles](EDA%20-%20Árboles.md) — el árbol de derivación
 - **PI**  [PI - Recursividad en C](PI%20-%20Recursividad%20en%20C.md) — descenso recursivo
 
 <!-- notas-relacionadas:fin -->

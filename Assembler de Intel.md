@@ -256,7 +256,7 @@ gcc archivo.o -o arhcivo
 - [Clase 2 ASM intel](Clase%202%20ASM%20intel.md) — clase de ASM Intel
 - [ASM y C](ASM%20y%20C.md) — interoperación ASM/C
 - [Modo protegido](Modo%20protegido.md) — modos de ejecución del procesador
-- [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — stack frames en la práctica
+- [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — Continúa con la protección del stack y las variables locales mediante un canario.
 
 **Otras materias**
 

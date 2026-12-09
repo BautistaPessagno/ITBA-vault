@@ -17,7 +17,7 @@ temas:
   - Enigma
   - Secreto perfecto
 ---
-**# Criptografia y seguridad intro
+# Criptografia y seguridad intro
 Usos:
 - Comunicaciones seguras
 - trafico web
@@ -292,11 +292,42 @@ Procedimiento:
 > [!tip] Regla práctica
 > `E` y `A` juntas son ~24 % del texto; las 9 letras de frecuencia alta suman ~73 %. Por eso alcanza con un texto relativamente corto para arrancar el ataque.
 
-> [!todo] Ejercicio de la clase (pendiente)
+> [!success] Ejercicio de la clase (resuelto)
 > Descifrar el criptograma de símbolos (♦ ♥ ♣ ♠ ☺ y dígitos), agrupado de a 5.
 > - El mensaje original está en **castellano**.
 > - La separación en grupos de 5 símbolos **no es parte del problema**, solo ayuda a contar.
 > - **Gancho**: `LACABEZA` aparece en el mensaje plano → buscar el patrón `_A_A___A` (mismo símbolo en las posiciones 2, 4 y 8 de una ventana de 8).
+
+**Criptograma (diapositiva 24):**
+
+```
+♦>]♣0  ♥34♦3  44]>}  >{:☺♠  {4♥3>
+34]02  014:0  34(♠4  ♥♣>♠)  0]{)4
+03401  4}034  ♦344]  0♥1>]
+```
+
+**Resolución, paso a paso:**
+
+1. **Ubicar el gancho.** Se recorre el texto (70 símbolos, sin separar en grupos) con una ventana de 8 buscando el patrón de `LACABEZA`: posiciones 2, 4 y 8 iguales, y las otras cinco distintas entre sí y de esas. Hay **una sola** coincidencia: `]02014:0`. De ahí: `]`=L, `0`=A, `2`=C, `1`=B, `4`=E, `:`=Z.
+2. **Frecuencias.** `4` es el símbolo más frecuente (14 de 70, 20 %), y queda confirmado como E, la letra más común del español. Siguen `0` (A, 9 veces) y `3` (8 veces).
+3. **`3` = D.** Justo después de `LACABEZA` viene `34`: "LA CABEZA **DE**". Encaja con que `34` sea el bigrama más repetido.
+4. **ÁRBOL.** El final queda `…EELA♥B>L`. La única palabra razonable es **ÁRBOL**: `♥`=R, `>`=O.
+5. **DESDE.** El patrón `34♦34` aparece dos veces y da `DE?DE` → **DESDE**: `♦`=S. El texto empieza `SOL♣AR DESDE EL…` → **SOLTAR**: `♣`=T.
+6. **IZQUIERDO.** El tramo `{:☺♠{4♥3>` queda `?Z??IERDO` con el mismo símbolo en la 1ª y 5ª posición → **IZQUIERDO**: `{`=I, `☺`=Q, `♠`=U. Antes queda `O}O` → **OJO**: `}`=J (confirmado por `ABE}A` = **ABEJA**).
+7. **El resto.** `(♠4♥♣>♠)` = `?UERTOU?` → **MUERTO UNA**: `(`=M, `)`=N. Con eso `0]{)4` = **LÍNEA**.
+
+**Texto plano:**
+
+> SOLTAR DESDE EL OJO IZQUIERDO DE LA CABEZA DE MUERTO UNA LÍNEA DE ABEJA DESDE EL ÁRBOL
+
+| Símbolo | `0` | `1` | `2` | `3` | `4` | `{` | `}` | `]` | `(` | `)` | `>` | `☺` | `♥` | `♦` | `♣` | `♠` | `:` |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Letra | A | B | C | D | E | I | J | L | M | N | O | Q | R | S | T | U | Z |
+
+Se verificó con un script que la sustitución es biyectiva (17 símbolos distintos → 17 letras distintas) y que reproduce exactamente el criptograma.
+
+> [!note] De dónde sale el mensaje
+> Es la traducción de una línea del mensaje cifrado de *El escarabajo de oro* (Edgar Allan Poe, 1843): *"shoot from the left eye of the death's-head — a bee-line from the tree…"*. "Línea de abeja" es la traducción literal de *bee-line*, línea recta. En el cuento, el protagonista rompe una sustitución monoalfabética con el mismo método de esta clase: frecuencias y palabras probables.
 
 ## 7. Cifrado de Vigenère
 
@@ -458,7 +489,6 @@ Conecta directo con los "límites de la fuerza bruta" (sección 5): si todo desc
 
 **Misma materia (Criptografía y Seguridad)**
 
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
 - [Guia 1 - criptografia y seguridad](Guia%201%20-%20criptografia%20y%20seguridad.md) — guía de ejercicios sobre estos cifrados clásicos
 - [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada a esta clase
 

@@ -250,12 +250,6 @@ Todo el proceso desde que definimos el problema hasta que tenemos variables rele
 
 ## Notas relacionadas
 
-**Misma materia (Machine Learning)**
-
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia y sus módulos
-
-**Otras materias**
-
-- **MNA**  [Resumen MNA](Resumen%20MNA.md) — la SVD y los cuadrados mínimos son la base matemática de la reducción de dimensionalidad (módulo 4) y de los modelos lineales del módulo 1
+Sin relaciones verificadas con los criterios actuales.
 
 <!-- notas-relacionadas:fin -->

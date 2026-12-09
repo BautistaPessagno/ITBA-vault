@@ -368,6 +368,5 @@ $$\eta_o = \frac{\%\Delta Q_O}{\%\Delta P}$$
 **Misma materia (Economia)**
 
 - [Economia Intro](Economia%20Intro.md) — clase anterior: define la escasez y el costo de oportunidad, que son el problema que el mercado viene a resolver acá; el análisis marginal reaparece como el consumidor marginal que fija el precio
-- [Materia - Economia](Materia%20-%20Economia.md) — nota índice de la materia
 
 <!-- notas-relacionadas:fin -->

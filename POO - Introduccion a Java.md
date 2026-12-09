@@ -136,6 +136,5 @@ public int hashCode() {
 
 - **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — JDBC
 - **PI**  [PI - Arreglos en C](PI%20-%20Arreglos%20en%20C.md) — arrays: C vs Java
-- **SO**  [Test Unitario-GitHub Workflow](Test%20Unitario-GitHub%20Workflow.md) — JUnit
 
 <!-- notas-relacionadas:fin -->

@@ -72,9 +72,4 @@ Todo grafo bipartito con aristas tiene X = 2.
 - [Discrete Math - Planaridad](Discrete%20Math%20-%20Planaridad.md) — teorema de los 4 colores
 - [Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md) — grafos bipartitos
 
-**Otras materias**
-
-- **EDA**  [EDA - Grafos](EDA%20-%20Grafos.md) — algoritmos sobre grafos
-- **EDA**  [EDA - Tipos de Algoritmos y Heurísticas](EDA%20-%20Tipos%20de%20Algoritmos%20y%20Heurísticas.md) — coloreo greedy y backtracking
-
 <!-- notas-relacionadas:fin -->

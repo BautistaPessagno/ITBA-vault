@@ -712,14 +712,12 @@ Clase de criptografía sobre ataques de texto cifrado escogido (CCA): se mostró
 
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — clase anterior: define CPA, los criptosistemas de flujo y bloque y los modos CBC/CTR que acá se atacan y se reciclan como CBC-MAC
 - [Criptografia y seguridad intro](Criptografia%20y%20seguridad%20intro.md) — define criptosistema y secreto perfecto, la terna que el MAC replica con otro objetivo
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
-- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada
-- [Guia 1 - criptografia y seguridad](Guia%201%20-%20criptografia%20y%20seguridad.md) — ejercicios previos, sobre cifrados clásicos
+
+- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — Retoma la distinción entre ataques pasivos, de texto plano elegido y de texto cifrado elegido.
 
 **Otras materias**
 
-- **Data Structures and Algorithms** — [EDA - Hashing](EDA%20-%20Hashing.md) — misma palabra, objetivo opuesto: ahí la colisión es un caso a resolver con chaining u open addressing, acá es el ataque; y la función se elige por velocidad y distribución, no por irreversibilidad
-- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — SSH usa encrypt-and-MAC (el caso ❌ de la tabla de combinación) y negocia HMAC-SHA-2 como algoritmo de integridad
-- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTPS/TLS 1.3 solo admite AEAD (AES-GCM, ChaCha20-Poly1305), que es exactamente el cifrado autenticado de esta clase
+- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — Retoma SSH, mencionado en la tabla de combinación de cifrado y MAC.
+- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — Retoma HTTPS, mencionado al explicar certificados y aplicaciones del cifrado autenticado.
 
 <!-- notas-relacionadas:fin -->

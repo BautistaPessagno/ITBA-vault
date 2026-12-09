@@ -72,7 +72,7 @@ ahora tengo acido debil y base conjugada => se forma un [Buffer](Buffer.md)
 
 - [Buffer](Buffer.md) — zona reguladora de la curva
 - [Hidrólisis](Hidrólisis.md) — pH en el punto de equivalencia
-- [Equilibrio de precipitacion](Equilibrio%20de%20precipitacion.md) — titulación por precipitación
+
 - [Resumen Segundo Parcial Química](Resumen%20Segundo%20Parcial%20Química.md) — resumen del segundo parcial
 
 <!-- notas-relacionadas:fin -->

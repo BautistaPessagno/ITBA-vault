@@ -813,6 +813,5 @@ El segmento menos elástico paga el precio más alto.
 
 - [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) - desarrolla oferta, demanda, equilibrio, controles de precios, excedente del consumidor y elasticidades usados en GP1 y GP2
 - [Economia Intro](Economia%20Intro.md) - aporta costo de oportunidad, análisis marginal y el mapa general que conecta consumidor, productor y mercados
-- [Materia - Economia](Materia%20-%20Economia.md) - nota índice de la materia y acceso al resto de los apuntes
 
 <!-- notas-relacionadas:fin -->

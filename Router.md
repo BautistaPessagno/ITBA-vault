@@ -17,7 +17,5 @@ temas:
 
 - [7. Protos - Routing](7.%20Protos%20-%20Routing.md) — cómo decide la ruta
 - [6. Protos - Red](6.%20Protos%20-%20Red.md) — capa 3
-- [Swicth](Swicth.md) — capa 2
-- [Hub](Hub.md) — capa 1
 
 <!-- notas-relacionadas:fin -->

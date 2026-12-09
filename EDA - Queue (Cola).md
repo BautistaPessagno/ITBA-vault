@@ -70,7 +70,6 @@ Colección de datos ordenada por **orden de llegada**. Acceso por dos extremos: 
 
 **Otras materias**
 
-- **Protos**  [5. Protos - Transporte](5.%20Protos%20-%20Transporte.md) — buffers y ventana deslizante
-- **SO**  [Scheduling](Scheduling.md) — colas de listos y de prioridad
+- **SO**  [Scheduling](Scheduling.md) — Retoma el orden FIFO en la política first-come first-served de scheduling.
 
 <!-- notas-relacionadas:fin -->

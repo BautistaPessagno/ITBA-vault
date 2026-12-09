@@ -696,11 +696,9 @@ Con Laplace ($k = 2$ porque cada atributo es binario) da $P(E \mid x) \approx 0.
 - [ML Clase 3 - EDA, Feature selection, Regularización y Métricas](ML%20Clase%203%20-%20EDA,%20Feature%20selection,%20Regularización%20y%20Métricas.md) — maldición de la dimensionalidad (el concept check de 200 pacientes y 500 atributos) y *feature projection*: LDA es la versión supervisada de la reducción de dimensionalidad que ahí queda planteada para PCA
 - [ML Clase 2 - Datos, variables, overfitting y métricas](ML%20Clase%202%20-%20Datos,%20variables,%20overfitting%20y%20métricas.md) — LDA vs. QDA es el balance entre overfitting y underfitting, medido en cantidad de parámetros de $\Sigma$
 - [Terminologia ML](Terminologia%20ML.md) — medias, covarianzas y priors son **parámetros** (se estiman al entrenar); el $\alpha$ de Laplace y el `shrinkage` de LDA son **hiperparámetros**
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia
 
 **Otras materias**
 
-- **Criptografía y Seguridad** — [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — el secreto perfecto $Pr[M=m \mid C=c] = Pr[M=m]$ es Bayes con verosimilitud "plana", la misma situación que el detector de metales: si la evidencia no discrimina entre hipótesis, el posterior queda igual al prior. En cripto eso es lo que se busca; en clasificación, un atributo así no sirve
-- **MNA** — [Resumen MNA](Resumen%20MNA.md) — LDA necesita **invertir** $\Sigma$, así que tiene que ser definida positiva (todos los autovalores $> 0$); con menos datos que atributos es singular. Con varias clases, las direcciones de Fisher salen de un problema de autovalores, y el solver por defecto de sklearn usa la SVD para no invertir nada
+- **MNA** — [Resumen MNA](Resumen%20MNA.md) — Retoma rango e invertibilidad de matrices al explicar por qué una covarianza estimada puede ser singular.
 
 <!-- notas-relacionadas:fin -->

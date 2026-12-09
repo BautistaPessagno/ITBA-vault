@@ -104,8 +104,4 @@ lista.stream()
 - [POO - Clases Anidadas e Iterable](POO%20-%20Clases%20Anidadas%20e%20Iterable.md) — iteración externa vs interna
 - [POO - Interfaces y Generics](POO%20-%20Interfaces%20y%20Generics.md) — interfaces funcionales
 
-**Otras materias**
-
-- **BD**  [BD clase 8 SQL consultas](BD%20clase%208%20SQL%20consultas.md) — estilo declarativo: filter/map vs WHERE/SELECT
-
 <!-- notas-relacionadas:fin -->

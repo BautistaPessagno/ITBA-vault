@@ -839,10 +839,9 @@ Si $i$ no puede bajar de 0 (nadie presta a tasa negativa teniendo la opción de 
 **Misma materia (Economia)**
 
 - [Economia Intro](Economia%20Intro.md) — la clase introductoria ya anticipa el bloque "Dinero y Política Monetaria" en el contenido de la materia, y define el **costo de oportunidad** y el **análisis marginal** que acá reaparecen como base de la demanda de dinero
-- [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — el mercado de dinero de §10 es un mercado más: oferta, demanda y equilibrio. La diferencia es que la oferta la fija una autoridad (curva vertical) en vez de surgir de decisiones descentralizadas
-- [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — la primera mitad de la materia; el trade-off riesgo-retorno y el costo de oportunidad de §1 son la versión financiera de conceptos micro
+- [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — Retoma la distinción entre movimiento sobre una curva y desplazamiento al analizar el mercado de dinero.
+- [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — Retoma el costo de oportunidad para explicar la decisión de mantener dinero.
 - [Economia - La cadena de distribución dejó de funcionar](Economia%20-%20La%20cadena%20de%20distribución%20dejó%20de%20funcionar.md) — artículo sobre por qué no fluye el crédito en Argentina: es este marco teórico aplicado, con los mismos indicadores de §3.3
-- [Materia - Economia](Materia%20-%20Economia.md) — nota índice de la materia: cuatrimestre, temas y punto de entrada al resto de las clases
 
 **Otras materias**
 

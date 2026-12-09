@@ -421,8 +421,4 @@ El autómata de $R_1$ sirve directamente, ya que $L((R_1)) = L(R_1)$.
 - [TLA -Autómatas Finitos No Determinísticos](TLA%20-Autómatas%20Finitos%20No%20Determinísticos.md) — construcción de Thompson
 - [frontend](frontend.md) — las ER del scanner en Flex
 
-**Otras materias**
-
-- **BD**  [BD clase 8 SQL consultas](BD%20clase%208%20SQL%20consultas.md) — LIKE y patrones en SQL
-
 <!-- notas-relacionadas:fin -->

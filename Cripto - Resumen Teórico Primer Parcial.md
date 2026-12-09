@@ -676,7 +676,7 @@ $$Gen: () \rightarrow PK\times SK \qquad Sign: SK \times P \rightarrow S \qquad 
 ---
 ## 5. Clase 5 — Protocolos: PKI, Needham-Schroeder, TLS y Shamir
 
-Detalle: [Protocolos](Protocolos.md) · Bishop, *Computer Security*, cap. 11 · RFC 8446
+Detalle: [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) · Bishop, *Computer Security*, cap. 11 · RFC 8446
 
 Un **protocolo criptográfico** combina las primitivas de una forma concreta para obtener servicios que ninguna da sola. Lo que importa para el parcial no es memorizar mensajes sino poder decir, de cada pieza, **qué garantiza y contra qué**.
 
@@ -812,7 +812,7 @@ Estos tres renglones son el V/F que se repite en 1C-2018 y 1C-2023.
 
 **Alert**: *fatal* (MAC incorrecto, mensaje inesperado: se corta) o *advertencia* (problemas de certificado: decide el receptor, por eso el navegador pregunta). **CloseNotify** evita que un corte del atacante haga pasar un mensaje **truncado** por completo.
 
-> [!bug] Lo que las slides de TLS tienen mal (detalle en [Protocolos](Protocolos.md))
+> [!bug] Lo que las slides de TLS tienen mal (detalle en [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md))
 > - El ServerKeyExchange lleva una **firma** con la privada del servidor, no un MAC (todavía no hay clave compartida), y en TLS 1.2 **no cubre** la versión ni la suite (de ahí Logjam).
 > - El ClientKeyExchange aparece "cifrado con $K_s$", que la slide define como la **privada** del servidor: con RSA es con la **pública**; con DH, $g^b$ va en claro.
 > - La fórmula del master (`'A'`, `'BB'`, `'CCC'`) y el Finished con `ipad`/`opad` son de **SSL 3.0**; TLS 1.2 usa una PRF con HMAC-SHA256 y TLS 1.3, HKDF.
@@ -830,7 +830,7 @@ $$s = \sum_{a=1}^{t} y_a \prod_{b \neq a} \frac{-x_b}{x_a - x_b} \pmod p ,$$
 donde dividir es multiplicar por el inverso módulo $p$ (por eso $p$ tiene que ser primo: $\mathbb{Z}_p$ es cuerpo).
 
 > [!success] Por qué es seguro: secreto perfecto
-> Con $t-1$ sombras, para **cada** valor posible $s' \in \mathbb{Z}_p$ existe **exactamente un** polinomio de grado $t-1$ que pasa por esas sombras y vale $s'$ en 0. Todos los secretos siguen igual de probables: seguridad **incondicional**, como el OTP, sin depender de ningún problema difícil. (Verificado en [Protocolos](Protocolos.md) para el ejemplo $(3,5)$ mod 11.)
+> Con $t-1$ sombras, para **cada** valor posible $s' \in \mathbb{Z}_p$ existe **exactamente un** polinomio de grado $t-1$ que pasa por esas sombras y vale $s'$ en 0. Todos los secretos siguen igual de probables: seguridad **incondicional**, como el OTP, sin depender de ningún problema difícil. (Verificado en [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) para el ejemplo $(3,5)$ mod 11.)
 
 > [!bug] Dos errores de la slide
 > - "Un polinomio de grado $t$ se especifica con $t$ puntos" → hacen falta $t+1$; y para umbral $t$ el grado es $t-1$ (el propio ejemplo $(3,5)$ usa grado 2).
@@ -1051,16 +1051,15 @@ Todos verificados en las notas de clase; acá solo la versión corta.
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — Clase 2: secreto perfecto, OTP, PRG, EAV/CPA y modos de bloque, condensados en §2
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — Clase 3: CCA, MACs, CBC-MAC, hash, HMAC y AEAD, con los ataques implementados; base de §3
 - [Clase 4 - Criptografía - Cifrado asimétrico y Firma digital](Clase%204%20-%20Criptografía%20-%20Cifrado%20asimétrico%20y%20Firma%20digital.md) — Clase 4: álgebra, DH, RSA, ElGamal, firmas y el mini-resumen de la Guía 4; base de §4
-- [Protocolos](Protocolos.md) — Clase 5: PKI, Needham-Schroeder, TLS y Shamir en detalle; base de §5
+- [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) — Clase 5: PKI, Needham-Schroeder, TLS y Shamir en detalle; base de §5
 - [Guia 1 - criptografia y seguridad](Guia%201%20-%20criptografia%20y%20seguridad.md) — ejercicios de clásicos, la práctica de §1.2
-- [Materia - Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) — índice de la materia
 
 **Otras materias**
 
-- **Machine Learning** — [ML Clase 6 - GDA y Naive Bayes](ML%20Clase%206%20-%20GDA%20y%20Naive%20Bayes.md) — el mismo teorema de Bayes con prior y posterior: el secreto perfecto es exactamente pedir que la posterior $\Pr[M \mid C]$ sea igual al prior $\Pr[M]$
-- **EDA** — [EDA - Hashing](EDA%20-%20Hashing.md) — misma palabra, otra exigencia: al hash de una tabla le alcanza con repartir uniforme; al criptográfico se le pide que encontrar colisiones sea inviable (§3.5)
-- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — HTTPS es TLS: certificados, (EC)DHE, Finished y AEAD de §5.4 funcionando juntos
-- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — SSH hace el DH autenticado de §4.3 (firma del intercambio con la host key) sin PKI jerárquica
-- **Discrete Math** — [Discrete Math - Caminos y Conexidad](Discrete%20Math%20-%20Caminos%20y%20Conexidad.md) — las $\frac{N(N-1)}{2}$ claves de a pares de §4.1 son las aristas del grafo completo $K_N$
+- **Machine Learning** — [ML Clase 6 - GDA y Naive Bayes](ML%20Clase%206%20-%20GDA%20y%20Naive%20Bayes.md) — Retoma el teorema de Bayes usado en §2.3 para calcular la probabilidad de un mensaje dado el cifrado.
+
+- **Protos** — [2. Protos - HTTP](2.%20Protos%20-%20HTTP.md) — Retoma HTTPS como aplicación del protocolo TLS resumido en §5.4.
+- **Protos** — [9. Protos - SSH](9.%20Protos%20-%20SSH.md) — Retoma la autenticación mediante claves públicas explicada en SSH.
+- **Discrete Math** — [Discrete Math - Grafos Fundamentos](Discrete%20Math%20-%20Grafos%20Fundamentos.md) — Retoma el grafo completo Kₙ para contar las claves necesarias entre todos los pares de participantes.
 
 <!-- notas-relacionadas:fin -->

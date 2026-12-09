@@ -541,11 +541,9 @@ La slide dice "ninguna de las dos: **log-loss**", porque es **derivable** (permi
 - [ML Clase 3 - EDA, Feature selection, Regularización y Métricas](ML%20Clase%203%20-%20EDA,%20Feature%20selection,%20Regularización%20y%20Métricas.md) — el **gap de generalización**, el **overfitting a la validación** y la nested CV de la respuesta sobre probar todas las combinaciones. La reducción de entropía de un split es la **información mutua** entre el corte y la clase, el mismo concepto del filtro MI de feature selection
 - [Terminologia ML](Terminologia%20ML.md) — los umbrales y las features de cada nodo son **parámetros** (se aprenden); `max_depth`, `min_samples_split`, `n_estimators` y `max_features` son **hiperparámetros**
 - [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md) — el mismo procedimiento de elegir hiperparámetros con k-fold sobre el train (ahí con grado y λ), ahora con curvas de validación y grid search
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia
 
 **Otras materias**
 
-- **Data Structures and Algorithms** — [EDA - Árboles](EDA%20-%20Árboles.md) — predecir es recorrer un **árbol binario** de la raíz a una hoja comparando contra un valor en cada nodo, como una búsqueda en un BST: el costo es la **altura**, no la cantidad de nodos. La diferencia es que acá cada nodo puede comparar una clave (feature) distinta
-- **Discrete Math** — [Discrete Math - Árboles y Recorridos](Discrete%20Math%20-%20Árboles%20y%20Recorridos.md) — un árbol binario de profundidad $d$ tiene a lo sumo $2^d$ hojas: es la cuenta detrás de por qué dejar crecer el árbol y podar después es exponencialmente caro
+- **Data Structures and Algorithms** — [EDA - Árboles](EDA%20-%20Árboles.md) — Retoma raíz, nodos, hojas y profundidad de un árbol binario para describir el recorrido de predicción.
 
 <!-- notas-relacionadas:fin -->

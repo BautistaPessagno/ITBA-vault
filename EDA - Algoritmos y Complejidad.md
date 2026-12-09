@@ -113,6 +113,6 @@ Assertions.assertThrows(RuntimeException.class, () -> ...);
 
 **Otras materias**
 
-- **TLA**  [TLA -Máquina de Turing (Parte 2)](TLA%20-Máquina%20de%20Turing%20%28Parte%202%29.md) — problemas tratables, intratables e indecidibles
+- **TLA**  [TLA -Máquina de Turing (Parte 2)](TLA%20-Máquina%20de%20Turing%20%28Parte%202%29.md) — Continúa el análisis del costo temporal al distinguir algoritmos polinomiales de problemas sin algoritmo eficiente conocido.
 
 <!-- notas-relacionadas:fin -->

@@ -126,11 +126,11 @@ el canary va entre la dirección de retorno y el EBP y antes de retornar llama a
 - [Clase 2 ASM intel](Clase%202%20ASM%20intel.md) — clase anterior
 - [Clase 4 Intro transmisión Digital](Clase%204%20Intro%20transmisión%20Digital.md) — clase siguiente
 - [ASM y C](ASM%20y%20C.md) — misma temática
-- [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — cómo se ve la pila desde ASM
+- [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — Continúa el tema de canarios y protección del stack presentado en esta clase.
 
 **Otras materias**
 
-- **PI**  [PI - Funciones en C](PI%20-%20Funciones%20en%20C.md) — convención de llamada de funciones
+- **PI**  [PI - Funciones en C](PI%20-%20Funciones%20en%20C.md) — Retoma el pasaje de parámetros por valor en C y estudia cómo se implementa al llamar desde assembler.
 - **PI**  [PI - Intro C](PI%20-%20Intro%20C.md) — el C que se compila a ASM
 
 <!-- notas-relacionadas:fin -->

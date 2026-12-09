@@ -718,10 +718,9 @@ Recap del flujo de un proyecto y **dónde** se hacen las separaciones:
 - [ML Clase 1 - Machine Learning Intro](ML%20Clase%201%20-%20Machine%20Learning%20Intro.md) — clase anterior: el encuadre supervisado/no supervisado sobre el que se apoyan los data splits
 - [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md) — el TP1 pone en código los data splits, el k-fold y el criterio de outliers de esta clase
 - [Terminologia ML](Terminologia%20ML.md) — parámetros vs. hiperparámetros: el train ajusta los primeros, el dev elige los segundos
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia
 
 **Otras materias**
 
-- **MNA** — [Resumen MNA](Resumen%20MNA.md) — la regresión lineal de §4.2 es el problema de cuadrados mínimos: las mismas ecuaciones normales $A^\top A x = A^\top b$, con otro nombre
+- **MNA** — [Resumen MNA](Resumen%20MNA.md) — Continúa el ajuste de modelos lineales con el desarrollo de cuadrados mínimos.
 
 <!-- notas-relacionadas:fin -->

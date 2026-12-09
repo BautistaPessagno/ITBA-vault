@@ -20,7 +20,6 @@ transfer data between file descriptors
 **Misma materia (Protos)**
 
 - [10. Protos - Sockets](10.%20Protos%20-%20Sockets.md) — copia directa a un socket sin pasar por usuario
-- [Protos TP](Protos%20TP.md) — optimización útil para el servidor del TP
 
 **Otras materias**
 

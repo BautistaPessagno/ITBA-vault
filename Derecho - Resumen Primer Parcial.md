@@ -911,16 +911,5 @@ cronograma de este cuatrimestre, corresponden a **U6–U9** y van al **segundo p
   derechos de autor, marcas y patentes, con los plazos y los artículos.
 - [Derecho - Casos de Marcas y Patentes](Derecho%20-%20Casos%20de%20Marcas%20y%20Patentes.md) — los tres fallos de U5 (Boca, Botox, Buquebus), con
   guiones de exposición.
-- [Materia - Derecho](Materia%20-%20Derecho.md) — índice de la materia.
-
-**Otras materias**
-
-- **Economía** — [Economia Intro](Economia%20Intro.md) — el paso del Estado pasivo al Estado Benefactor
-  (constitucionalismo social) es el mismo giro que separa el laissez-faire de la intervención
-  estatal; y la definición de comercio como intermediación entre oferta y demanda es la misma
-  noción vista desde el otro lado.
-- **PAW** — [Intro - PAW](Intro%20-%20PAW.md) — el código que escribís es **obra protegida** por la ley 11.723
-  desde que lo escribís, y si lo produce un dependiente en el desempeño de sus funciones el
-  titular es la **empresa**.
 
 <!-- notas-relacionadas:fin -->

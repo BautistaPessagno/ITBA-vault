@@ -94,7 +94,5 @@ gcc modulo1.o modulo2.o -o programa   # linkedición
 **Otras materias**
 
 - **Arqui**  [ASM y C](ASM%20y%20C.md) — convención de llamada
-- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — cómo se ve una llamada en la pila
-- **BD**  [BD clase 13 SQL PSM](BD%20clase%2013%20SQL%20PSM.md) — funciones y procedimientos en SQL
 
 <!-- notas-relacionadas:fin -->

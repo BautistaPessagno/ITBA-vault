@@ -73,10 +73,6 @@ Variante de BST balanceado con reglas de coloración (rojo/negro). Java `TreeMap
 
 **Otras materias**
 
-- **BD**  [BD clase 16 programacion embebida](BD%20clase%2016%20programacion%20embebida.md) — índices B-tree
 - **Discrete Math**  [Discrete Math - Árboles y Recorridos](Discrete%20Math%20-%20Árboles%20y%20Recorridos.md) — la teoría de árboles
-- **Protos**  [3. Protos - DNS](3.%20Protos%20-%20DNS.md) — el espacio de nombres es jerárquico
-- **SO**  [File System](File%20System.md) — el FS como árbol de directorios
-- **TLA**  [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — árbol de derivación
 
 <!-- notas-relacionadas:fin -->

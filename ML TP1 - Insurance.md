@@ -314,10 +314,9 @@ Con sólo 268 muestras de test, un único número es **ruido de muestreo**: nos 
 - [ML Clase 2 - Datos, variables, overfitting y métricas](ML%20Clase%202%20-%20Datos,%20variables,%20overfitting%20y%20métricas.md) — de acá salen los data splits, el k-fold, el criterio de outliers y el generalization gap que el TP aplica
 - [ML Clase 3 - EDA, Feature selection, Regularización y Métricas](ML%20Clase%203%20-%20EDA,%20Feature%20selection,%20Regularización%20y%20Métricas.md) — el EDA, el escalado z-score y la regularización L1 del punto 3.3 son literalmente esta clase puesta en código
 - [Terminologia ML](Terminologia%20ML.md) — el grado del polinomio y λ son **hiperparámetros** (se eligen en validación), los pesos $w$ son **parámetros** (se aprenden en train)
-- [Materia - Machine Learning](Materia%20-%20Machine%20Learning.md) — índice de la materia
 
 **Otras materias**
 
-- **MNA** — [Resumen MNA](Resumen%20MNA.md) — cuadrados mínimos y ecuaciones normales $A^\top A x = A^\top b$: la regresión lineal de este TP es exactamente ese sistema, y Ridge (L2) es el mismo con $\lambda I$ sumado para estabilizarlo
+- **MNA** — [Resumen MNA](Resumen%20MNA.md) — Retoma cuadrados mínimos y singularidad de XᵀX al explicar la dummy variable trap.
 
 <!-- notas-relacionadas:fin -->

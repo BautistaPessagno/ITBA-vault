@@ -152,6 +152,6 @@ convierte el siguiente evento a correr en una loteria
 **Otras materias**
 
 - **Arqui**  [Interrupciones](Interrupciones.md) — el timer que dispara la replanificación
-- **EDA**  [EDA - Queue (Cola)](EDA%20-%20Queue%20%28Cola%29.md) — las colas de listos son FIFO/prioridad
+- **EDA**  [EDA - Queue (Cola)](EDA%20-%20Queue%20%28Cola%29.md) — Retoma la cola FIFO en first-come first-served.
 
 <!-- notas-relacionadas:fin -->

@@ -103,8 +103,4 @@ Colecciones optimizadas para Enums — más eficientes que `HashSet`/`HashMap` p
 - [POO - Introduccion a Java](POO%20-%20Introduccion%20a%20Java.md) — tipos en Java
 - [POO - Introducción a POO](POO%20-%20Introducción%20a%20POO.md) — clases y constantes
 
-**Otras materias**
-
-- **PI**  [PI - Struct y Union en C](PI%20-%20Struct%20y%20Union%20en%20C.md) — enum en C
-
 <!-- notas-relacionadas:fin -->

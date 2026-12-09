@@ -98,12 +98,5 @@ personas,  obligaciones
   ubican en el segundo escalón de la pirámide y destraban lo que las leyes internas no resuelven.
 - [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
   entran en el primer parcial; casi todas las preguntas a desarrollar salen de esta unidad.
-- [Materia - Derecho](Materia%20-%20Derecho.md) — índice de la materia.
-
-**Otras materias**
-
-- **Economia** — [Economia Intro](Economia%20Intro.md) — la distinción entre **derecho público y privado** se
-  apoya en la misma frontera Estado / particulares que ordena la discusión sobre intervención
-  estatal.
 
 <!-- notas-relacionadas:fin -->

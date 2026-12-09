@@ -393,9 +393,7 @@ estudiabas del apunte manual, estudiabas mal:
   justifica ahí, con el artículo de la CN correspondiente.
 - [Intro Derecho](Intro%20Derecho.md) — la **pirámide de Kelsen** y las **fuentes del derecho**; explica *por qué*
   la CN está en la cima, que es el fundamento de la supremacía constitucional.
-- [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — mismo formato de repaso para
-  la unidad siguiente, también armado sobre compilados.
-- [Materia - Derecho](Materia%20-%20Derecho.md) — índice de la materia.
+
 - [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
   entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
   preguntas.

@@ -73,7 +73,7 @@ Convierte una expresión infija (a+b) a postfija (ab+) usando un Stack para mane
 **Otras materias**
 
 - **Arqui**  [Assembler de Intel](Assembler%20de%20Intel.md) — push y pop a nivel máquina
-- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — el stack frame real en memoria
+- **Arqui**  [Seguimiento de Pila en C](Seguimiento%20de%20Pila%20en%20C.md) — Continúa con la protección de variables locales del stack mediante un canario.
 - **PI**  [PI - Recursividad en C](PI%20-%20Recursividad%20en%20C.md) — la pila de llamadas
 - **TLA**  [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — la pila como modelo de cómputo
 

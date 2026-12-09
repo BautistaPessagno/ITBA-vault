@@ -4,6 +4,15 @@ filters:
 views:
   - type: table
     name: Table
+    order:
+      - file.name
+      - Created
     sort:
-      - property: file.ctime
+      - property: Created
         direction: DESC
+      - property: file.ctime
+        direction: ASC
+      - property: file.name
+        direction: DESC
+    columnSize:
+      file.name: 459
