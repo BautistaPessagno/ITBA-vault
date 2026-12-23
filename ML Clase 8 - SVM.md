@@ -27,7 +27,7 @@ temas:
 [Machine Learning.base](Categories/Machine%20Learning.base)
 
 > [!info] Fuentes y numeración
-> Resumen de [Clase 8. SVM](_Material/machine_learining/teoricas/Clase%208.%20SVM.pptx.pdf), de la cátedra. Las referencias a páginas usan la posición dentro del PDF, porque algunas diapositivas tienen otra numeración impresa.
+> Resumen de Clase 8. SVM (archivado en `Pasados/A4C1/Machine_Learning/teoricas/Clase 8. SVM.pptx.pdf`), de la cátedra. Las referencias a páginas usan la posición dentro del PDF, porque algunas diapositivas tienen otra numeración impresa.
 > La [nota de Wispr Flow compartida](https://notes.wisprflow.ai/shared/nfGTv2tEe7W1_l0SbjX1vb2-vZhtrx2-BOn1uVSNESc), creada el 17/09/2026, trata árboles de decisión y Random Forest. Ese contenido ya está en [Clase 7](ML%20Clase%207%20-%20Arboles%20de%20decision.md); no se usa como transcripción de SVM.
 
 ## Resumen

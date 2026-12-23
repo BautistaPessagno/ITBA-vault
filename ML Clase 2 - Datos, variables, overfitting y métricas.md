@@ -675,7 +675,7 @@ Recap del flujo de un proyecto y **dónde** se hacen las separaciones:
 
 ---
 
-## 10. Puntos clave para el parcial
+## 10. Puntos clave
 
 1. **Ordinal encoding sólo si hay orden real**; si no, one-hot / frequency / target.
 2. **Target encoding sin regularizar es peligroso** con categorías poco frecuentes;

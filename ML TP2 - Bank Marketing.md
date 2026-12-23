@@ -6,8 +6,10 @@ Created: 2026-10-06
 Materia: "[[Machine Learning.base|Machine Learning]]"
 temas:
   - TP2
+  - Clasificación supervisada
+  - Hiperparámetros
+  - Curvas de validación
   - Bank Marketing
-  - Defensa oral
   - Pipeline
   - Validación cruzada
   - Data leakage
@@ -19,15 +21,30 @@ temas:
   - Naive Bayes
   - Deriva temporal
 ---
-# ML TP2 - Entender el proyecto Bank Marketing
+# ML TP2 - Bank Marketing
 
 [Machine Learning](Categories/Machine%20Learning.base)
 
-## Cómo estudiar esta nota
+## Resumen del trabajo
 
-Primero recorré el problema, las particiones y las métricas. Después explicá por qué cambió cada modelo al ajustar sus hiperparámetros. Recién al final ensayá el [guion de defensa](ML%20TP2%20-%20Guion%20de%20defensa.md), que sigue las once diapositivas principales en 9:55 minutos. La consigna da 10 minutos de exposición y 10 de preguntas. [P02, p. 1]
+Con datos que se conocen **antes** de llamar, ordenar a los clientes según su propensión a contratar un plazo fijo, para que el banco llame primero a los más probables. Se compararon Naive Bayes, SVM, KNN y Random Forest, se eligió uno con validación cruzada y se midió una sola vez en test. El resultado sirve para una mezcla histórica parecida a la evaluada; no demuestra rendimiento en campañas futuras.
 
-**La idea que tenés que poder explicar:** usamos datos conocidos antes del contacto para ordenar clientes por propensión a contratar. Elegimos el modelo con desarrollo y validación cruzada. El resultado final es útil para una mezcla histórica parecida a la evaluada; todavía no demuestra rendimiento en campañas futuras.
+Para cada modelo se graficó el AUC de train y de validación en función de un hiperparámetro de complejidad:
+
+| Modelo | Qué se ajustó | Elegido | AUC CV |
+|---|---|---|---:|
+| Random Forest | profundidad y cantidad de árboles | profundidad 10, 400 árboles | **0,798** |
+| KNN | `k` y pesos | `k = 321`, uniforme | 0,782 |
+| Naive Bayes categórico | (sin ajuste) | | 0,780 |
+| SVM | `C`, kernel y balanceo | poly, `C = 0,1`, `balanced` | 0,777 |
+| Naive Bayes gaussiano | (sin ajuste) | | 0,763 |
+
+- **Sobreajuste en RF**: sin límite de profundidad, train 0,999 y validación 0,766.
+- **Sobreajuste en KNN**: con `k = 1`, train 0,968 y validación 0,620. Aumentar `k` suaviza.
+- En SVM lo decisivo fue **balancear las clases**, no `C`.
+- Ganó **Random Forest** en AUC y en recall (0,690).
+
+**Resultado en test:** AUC 0,809 y recall 0,718, llamando al 27 % de los clientes. **Limitación principal:** entrenando sólo con 2008–2009, el AUC sobre 2010 cae de 0,748 a 0,678 (sección 9).
 
 ## 1. Qué problema estamos resolviendo
 
@@ -197,6 +214,17 @@ En el panel izquierdo, aumentar profundidad mejora train constantemente, pero va
 
 Fuente: `resultados_ajustados` del JSON. El ± es desvío entre folds, **no** un intervalo de confianza del 95 %. No se realizó aquí una prueba formal de superioridad estadística. RF tiene la mayor media observada entre estas configuraciones.
 
+### Cómo se lee una curva de validación
+
+| Patrón | Lectura posible |
+| --- | --- |
+| Ambos scores bajos | Underfitting, representación insuficiente o información poco predictiva. |
+| Entrenamiento alto y validación bastante menor | Indicio de overfitting. |
+| Validación alta y relativamente estable | Región candidata para elegir. |
+| Diferencias pequeñas frente a la dispersión | Evidencia débil para declarar un ganador. |
+
+Una curva de validación varía un hiperparámetro; una curva de aprendizaje varía la cantidad de datos. El TP pide la primera. Si se cambia más de un parámetro simultáneamente, no se puede atribuir el efecto a uno solo.
+
 ## 8. Qué significa el resultado final
 
 Se reentrena el pipeline elegido con las 32.940 filas de desarrollo y se evalúa en las 8.236 de test. [T02, p. 88] (notebook, §10)
@@ -249,9 +277,7 @@ Las macro y `month` suman 59,1 % de importancia por reducción de impureza. Eso 
 
 No hace falta ejecutar de nuevo todo el entrenamiento para estudiar los resultados guardados. La reproducción completa tiene instrucciones y dependencias en el README del proyecto.
 
-## 11. Autoevaluación con respuestas
-
-Contestá antes de desplegar. Si sólo recordás un número, volvé a la sección conceptual.
+## 11. Preguntas de repaso
 
 > [!question]- ¿Por qué el modelo puede tener peor accuracy que “siempre no” y ser útil?
 > Porque la clase negativa domina. Nuestro modelo encuentra 666 positivos; “siempre no” encuentra cero. Aceptamos falsos positivos para recuperar interesados.
@@ -283,6 +309,75 @@ Contestá antes de desplegar. Si sólo recordás un número, volvé a la secció
 > [!question]- ¿Qué habría que hacer antes de usarlo en una campaña nueva?
 > Verificar atributos disponibles al decidir, evaluar con separación temporal, revisar calibración y elegir política de llamadas según costos o capacidad. Son mejoras propuestas, no trabajo ya realizado.
 
+> [!question]- ¿Por qué no hicieron un split temporal si los datos están ordenados por fecha?
+> Elegimos estimar rendimiento sobre una mezcla histórica similar mediante split aleatorio estratificado. No era obligatorio: la consigna pide k-fold, pero no obliga a shuffle. Un split temporal sería apropiado para evaluar campañas futuras, precisamente porque hay cambio de distribución. Medimos esa limitación aparte usando sólo desarrollo.
+
+> [!question]- ¿Por qué 20 % de test y no 10 % como en el TP1?
+> Porque con 11 % de positivos, un test de 10 % tendría unos 464 positivos. Con 20 % hay 928, y el recall y la precisión se estiman con menos variabilidad. Desarrollo sigue teniendo 32.940 filas.
+
+> [!question]- ¿Por qué 5 folds y no 10?
+> El material menciona 5 o 10 como valores usuales. [T02, p. 85] Con 33 mil filas, cada fold de validación tiene unos 742 positivos, suficiente para estimar AUC y recall. El límite práctico fue SVM: cada ajuste tarda hasta tres minutos.
+
+> [!question]- ¿Por qué AUC y recall? ¿Por qué no F1?
+> AUC porque el objetivo es ordenar clientes para priorizar llamadas, y no depende del umbral. Recall porque el error más caro es no llamar a quien habría contratado. F1 aparece nombrado en la clase 4 pero no se desarrolla. [T04, p. 24] Además, F1 le da el mismo peso a precisión y recall, y nosotros priorizamos recall. La precisión la reportamos igual, como contexto.
+
+> [!question]- ¿Cómo eligieron el umbral? ¿No es leakage elegirlo con los mismos datos?
+> Con las predicciones out-of-fold de desarrollo: cada cliente recibe el score de un modelo que no lo vio. Elegimos el punto de la curva ROC más cercano a (0, 1), el criterio de la clase. [T04, p. 52] Se fijó antes de mirar test. Esto evita elegirlo sobre test, aunque el recall de desarrollo puede ser optimista por elegir y medir el umbral sobre los mismos scores OOF.
+
+> [!question]- ¿Por qué el umbral es tan bajo (0,084)?
+> Porque ése fue el mínimo empírico del criterio ROC en desarrollo. La prevalencia influye en los scores, pero no determina por sí sola el valor óptimo. Con el umbral 0,5, el recall del RF ajustado es 0,23: se escaparía más de tres de cada cuatro interesados.
+
+> [!question]- Si `duration` mejora tanto, ¿por qué no usarla?
+> Porque se conoce al terminar la llamada, cuando el resultado ya se sabe. El modelo tiene que decidir antes de llamar. Usarla sería leakage: el 0,938 de AUC no es alcanzable en la práctica. [D03]
+
+> [!question]- ¿Cómo evitaron el leakage en el preprocesamiento?
+> Las transformaciones que aprenden de los datos (escalado, one-hot, discretización) están dentro del pipeline y se ajustan en cada fold sólo con su entrenamiento. Las transformaciones fijas no aprenden parámetros. Test se separó antes del EDA. [T02, pp. 94, 96]
+
+> [!question]- ¿Por qué dejar `unknown` como categoría en vez de imputar o eliminar?
+> Porque es informativo: `default = unknown` acepta 5,3 % frente a 12,8 % de `default = no`. Eliminar esas filas habría tirado el 21 % de los datos, e imputar con la moda habría borrado la señal. La documentación admite tratarlo como categoría. [D03]
+
+> [!question]- ¿Por qué `default = yes` se agrupó con `unknown`?
+> Porque había 2 filas en desarrollo: hay evidencia muy escasa para estimar esa categoría por separado. La variable quedó como "consta que no está en mora". Un cliente en mora no puede quedar del lado de `no`, así que se agrupa con `unknown`.
+
+> [!question]- Si `nr.employed` y `euribor3m` tienen correlación 0,94, ¿por qué dejaron las dos?
+> El EDA proponía excluir `nr.employed`, pero la verificación por CV mostró que agregarla mejora Naive Bayes (+0,007 el gaussiano, +0,004 el categórico) sin afectar a RF ni a KNN. Aporta información propia, así que la reincorporamos. `emp.var.rate` no sumaba nada encima y quedó afuera.
+
+> [!question]- ¿No es exagerado `k = 321` en KNN?
+> Con 26 mil clientes de entrenamiento por fold, 321 vecinos son el 1,2 %. La curva favoreció un vecindario amplio, compatible con clases superpuestas: sin `duration`, el 20,5 % de los clientes comparte exactamente sus predictores con otro, y 1.067 tienen un "gemelo" con la respuesta opuesta. Validación queda prácticamente igual entre `k = 161` y `k = 1281`.
+
+> [!question]- ¿Por qué KNN con ponderación por distancia tiene AUC de train 0,999?
+> Porque cada punto de entrenamiento es su propio vecino a distancia 0, con peso máximo, así que el modelo memoriza train. En validación rinde peor (0,748) que con pesos uniformes (0,782).
+
+> [!question]- ¿Por qué SVM rindió tan mal sin balancear clases?
+> SVM no estima probabilidades: busca un margen. Con 11 % de positivos y clases muy superpuestas, la solución favorece a la clase mayoritaria y el score ordena mal. Con `class_weight = balanced`, un error en un positivo pesa unas 8 veces más que en un negativo, y el AUC sube de 0,71 a 0,777.
+
+> [!question]- ¿Qué significa `C`?
+> En scikit-learn es el costo de violar el margen: un `C` chico regulariza más. Coincide con la diapositiva del kernel RBF. [T08, p. 49] La formulación del margen tolerante usa `C` como presupuesto de holguras, con el sentido opuesto. [T08, p. 30] En la curva, `C` grande sube train y baja validación: sobreajuste.
+
+> [!question]- ¿Por qué Naive Bayes categórico le gana al gaussiano?
+> Porque 39 de las 46 columnas son binarias y las numéricas son asimétricas: el supuesto de normalidad no se cumple. El categórico discretiza y estima frecuencias con Laplace, que se ajusta mejor a datos discretos. [T06, p. 43] Los dos suponen independencia condicionada a la clase. La correlación global de las macro sugiere revisarla, pero por sí sola no demuestra dependencia dentro de cada clase.
+
+> [!question]- ¿Por qué test dio mejor que la validación cruzada?
+> 0,809 contra 0,798 está dentro de la variabilidad. El desvío entre folds es 0,009 y el intervalo bootstrap de test va de 0,791 a 0,826. No cambiamos nada después de mirar test.
+
+> [!question]- ¿Qué es el intervalo bootstrap?
+> Remuestreamos con reposición las 8.236 filas de test 1.000 veces y recalculamos las métricas sin reentrenar. Los percentiles 2,5 y 97,5 forman el intervalo reportado, condicionado al modelo fijo y a esa población. No cubre cambio temporal ni repetir toda la selección.
+
+> [!question]- ¿Cómo se lee la importancia de variables?
+> Es la reducción de impureza acumulada en los cortes donde se usa cada variable. [T07, p. 71] Tiende a favorecer a las numéricas con muchos valores, así que el orden es orientativo. Lo robusto es la conclusión de que el contexto macro y el mes pesan mucho.
+
+> [!question]- Entonces, ¿el modelo sirve para una campaña nueva?
+> Sirve para clientes parecidos a los de 2008–2010. Para una campaña futura habría que validar temporalmente, reentrenar con datos recientes y recalibrar el umbral. Sin eso, como muestra el experimento, el umbral puede quedar inútil.
+
+> [!question]- ¿Por qué no usaron oversampling o SMOTE?
+> No está en el material de la materia. Trabajamos el desbalance con métricas que no se engañan (AUC y recall), con el umbral elegido por validación y, en SVM, con `class_weight`.
+
+### Qué no demuestra el trabajo
+
+- El análisis no usó sólo desarrollo en todo momento: integridad, balance y períodos se miraron antes del split.
+- El modelo no prueba que llamar **cause** la contratación ni que la campaña sea rentable: no hay diseño causal ni costos reales.
+- La consigna pide k-fold, pero no obliga a mezclar al azar: el split aleatorio fue una decisión.
+
 ## Fuentes y trazabilidad
 
 Versión de estudio del 06/10/2026, basada en el repositorio `machine-learning`, commit `b42131f`. Los resultados se contrastaron con el código y la exportación guardada; no se volvió a entrenar el notebook. Las explicaciones marcadas como inferencia son interpretaciones, no resultados experimentales adicionales.
@@ -290,12 +385,12 @@ Versión de estudio del 06/10/2026, basada en el repositorio `machine-learning`,
 - [Notebook, implementación y resultados](../proyectos_itba/machine_learining/TP/machine-learning/entregas/tp2-bank-marketing/tp2_bank_marketing.ipynb).
 - [Resultados exportados](../proyectos_itba/machine_learining/TP/machine-learning/entregas/tp2-bank-marketing/resultados_presentacion.json).
 - [Decisiones del proyecto](../proyectos_itba/machine_learining/TP/machine-learning/entregas/tp2-bank-marketing/decisiones.md).
-- [Guion original](../proyectos_itba/machine_learining/TP/machine-learning/entregas/tp2-bank-marketing/guion_defensa.md).
 - [Guía original paso a paso](../proyectos_itba/machine_learining/TP/machine-learning/wiki/repaso/tp2-resolucion-paso-a-paso.md).
 - [Presentación PDF](../proyectos_itba/machine_learining/TP/machine-learning/entregas/tp2-bank-marketing/presentacion_tp2_bank_marketing.pdf).
 
 Los IDs siguientes son los del catálogo del repositorio. Las páginas son las del PDF. Los enlaces apuntan a los originales fuera del vault.
 
+- Dataset: [UCI, Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing).
 - [T01] [Introducción al Aprendizaje Automático](../proyectos_itba/machine_learining/TP/machine-learning/material/catedra/teoria/Clase%201.%20Introducci%C3%B3n%20al%20Aprendizaje%20Autom%C3%A1tico.pdf).
 - [T02] [Datos, variables, overfitting y métricas](../proyectos_itba/machine_learining/TP/machine-learning/material/catedra/teoria/Clase%202%20Datos%2C%20variables%2C%20overfitting%20y%20m%C3%A9tricas.pptx.pdf).
 - [T03] [EDA, feature selection, regularización y métricas](../proyectos_itba/machine_learining/TP/machine-learning/material/catedra/teoria/Clase%203.%20EDA%2C%20Feature%20selection%2C%20Regularizaci%C3%B3n%20y%20M%C3%A9tricas.pdf).
@@ -315,12 +410,12 @@ Los IDs siguientes son los del catálogo del repositorio. Las páginas son las d
 
 **Misma materia (Machine Learning)**
 
-- [ML TP2 - Guion de defensa](ML%20TP2%20-%20Guion%20de%20defensa.md): Guion para ensayar.
-- [ML TP2 - Resumen para clasificación supervisada](ML%20TP2%20-%20Resumen%20para%20clasificaci%C3%B3n%20supervisada.md): Preparación teórica y requisitos de la consigna.
-- [ML Clase 4 - Regresión Logística y Métricas de Evaluación](ML%20Clase%204%20-%20Regresi%C3%B3n%20Log%C3%ADstica%20y%20M%C3%A9tricas%20de%20Evaluaci%C3%B3n.md): Recall, precisión, ROC y elección del umbral.
-- [ML Clase 6 - GDA y Naive Bayes](ML%20Clase%206%20-%20GDA%20y%20Naive%20Bayes.md): Independencia condicional y variantes de Naive Bayes.
-- [ML Clase 7 - Arboles de decision](ML%20Clase%207%20-%20Arboles%20de%20decision.md): Árboles y control de complejidad.
-- [ML Clase 8 - SVM](ML%20Clase%208%20-%20SVM.md): Margen, kernel y parámetro C.
-- [ML Clase 9 - Aprendizaje Basado en Instancias](ML%20Clase%209%20-%20Aprendizaje%20Basado%20en%20Instancias.md): Vecinos, escalado y elección de k.
+- [ML Clase 4 - Regresión Logística y Métricas de Evaluación](ML%20Clase%204%20-%20Regresión%20Logística%20y%20Métricas%20de%20Evaluación.md) — recall, precisión, ROC y elección del umbral
+- [ML Clase 6 - GDA y Naive Bayes](ML%20Clase%206%20-%20GDA%20y%20Naive%20Bayes.md) — independencia condicional y variantes de Naive Bayes
+- [ML Clase 7 - Arboles de decision](ML%20Clase%207%20-%20Arboles%20de%20decision.md) — árboles, Random Forest y control de la profundidad
+- [ML Clase 8 - SVM](ML%20Clase%208%20-%20SVM.md) — margen, kernel y parámetro C
+- [ML Clase 9 - Aprendizaje Basado en Instancias](ML%20Clase%209%20-%20Aprendizaje%20Basado%20en%20Instancias.md) — vecinos, escalado y elección de k
+- [ML Clase 11 - Diagnóstico de ML](ML%20Clase%2011%20-%20Diagnóstico%20de%20ML.md) — validación por grupos y temporal: la limitación de la sección 9
+- [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md) — antecedente: mismo esquema de train, CV y test con un target numérico
 
 <!-- notas-relacionadas:fin -->

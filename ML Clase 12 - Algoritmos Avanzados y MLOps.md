@@ -29,7 +29,7 @@ temas:
 [Machine Learning.base](Categories/Machine%20Learning.base)
 
 > [!info] Fuentes y numeración
-> Resumen de [Clase 12. Algoritmos Avanzados y MLOps](_Material/machine_learining/teoricas/Clase%2012.%20Algoritmos%20Avanzados%20y%20MLOps.pdf) (58 slides, Carlos Bibián). "Slide N" es la página del PDF.
+> Resumen de Clase 12. Algoritmos Avanzados y MLOps (archivado en `Pasados/A4C1/Machine_Learning/teoricas/Clase 12. Algoritmos Avanzados y MLOps.pdf`) (58 slides, Carlos Bibián). "Slide N" es la página del PDF.
 > **No hay grabación** de esta clase: la nota sale solo de las slides. Lo marcado *(complemento)* no está en las slides y lo agregué para entender mejor.
 > La fecha de la clase no figura en el PDF. Por el plan de la slide 1 (repasa lo de la [Clase 11](ML%20Clase%2011%20-%20Diagnóstico%20de%20ML.md)) y porque la primera entrega del TP3 es el 04/11, probablemente fue el **miércoles 28/10**.
 

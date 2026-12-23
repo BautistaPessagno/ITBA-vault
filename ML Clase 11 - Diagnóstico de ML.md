@@ -27,7 +27,7 @@ temas:
 [Machine Learning.base](Categories/Machine%20Learning.base)
 
 > [!info] Fuentes y numeración
-> Resumen de [Clase 11. Diagnóstico de ML](_Material/machine_learining/teoricas/Clase%2011.%20Diagnóstico%20de%20ML.pdf) (84 slides, Carlos Bibián). "Slide N" es la página del PDF. Muchas slides se repiten con animaciones (por ejemplo 43–48 y 54–57 son la misma slide).
+> Resumen de Clase 11. Diagnóstico de ML (archivado en `Pasados/A4C1/Machine_Learning/teoricas/Clase 11. Diagnóstico de ML.pdf`) (84 slides, Carlos Bibián). "Slide N" es la página del PDF. Muchas slides se repiten con animaciones (por ejemplo 43–48 y 54–57 son la misma slide).
 > Lo que se dijo en clase sale del [note de Wispr Flow](https://notes.wisprflow.ai/shared/iTko_1iAIMOi5FbfT8PO5rjTzUardRP4tLlo5mgp1zI) (21/10/2026). Solo se pudo leer el **resumen** del note, no la transcripción. Los aportes van marcados como **En clase**.
 
 > [!warning] Versión incompleta de las slides
@@ -507,6 +507,6 @@ Más datos siempre ayudan (si hay recursos para procesarlos), pero **buenos dato
 - [ML Clase 3 - EDA, Feature selection, Regularización y Métricas](ML%20Clase%203%20-%20EDA,%20Feature%20selection,%20Regularización%20y%20Métricas.md) — EDA, selección de features y regularización: las herramientas para atacar under y overfitting
 - [ML Clase 2 - Datos, variables, overfitting y métricas](ML%20Clase%202%20-%20Datos,%20variables,%20overfitting%20y%20métricas.md) — Primeras curvas de aprendizaje, data splits y k-fold
 - [ML Clase 4 - Regresión Logística y Métricas de Evaluación](ML%20Clase%204%20-%20Regresión%20Logística%20y%20Métricas%20de%20Evaluación.md) — Umbral de decisión y métricas con desbalance (estratificación)
-- [ML TP2 - Resumen para clasificación supervisada](ML%20TP2%20-%20Resumen%20para%20clasificación%20supervisada.md) — La sesión anterior fue el TP2
+- [ML TP3 - Reservas de GPU](ML%20TP3%20-%20Reservas%20de%20GPU.md) — aplica el análisis de errores por cohorte, las curvas de aprendizaje y la validación por grupos de esta clase
 
 <!-- notas-relacionadas:fin -->

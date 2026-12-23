@@ -36,7 +36,7 @@ temas:
 [Machine Learning.base](Categories/Machine%20Learning.base)
 
 > [!info] Fuentes y numeración
-> Resumen de [Clase 9. Aprendizaje Basado en Instancias](_Material/machine_learining/teoricas/Clase%209.%20Aprendizaje%20Basado%20en%20Instancias.pdf) (72 slides, Carlos Bibián). "Slide N" es la página del PDF, que acá coincide con el número impreso.
+> Resumen de Clase 9. Aprendizaje Basado en Instancias (archivado en `Pasados/A4C1/Machine_Learning/teoricas/Clase 9. Aprendizaje Basado en Instancias.pdf`) (72 slides, Carlos Bibián). "Slide N" es la página del PDF, que acá coincide con el número impreso.
 > Varias slides (30, 35, 57) eran **animaciones**: en el PDF solo queda el primer cuadro (p. ej. solo $k=1$). Para esas partes hay figuras propias hechas con scikit-learn, marcadas *(figura propia)*.
 > Lo que se dijo en clase sale del [note de Wispr Flow](https://notes.wisprflow.ai/shared/dXxMtP4z2THPJfgQxS2oT0GmhiYM8PPVDOaS7PwKCC8) (30/09/2026). Solo se pudo leer el **resumen** del note, no la transcripción. Los aportes van marcados como **En clase**.
 
@@ -49,13 +49,10 @@ temas:
 > - Soluciones: reducir dimensionalidad y **búsqueda aproximada (ANN)**: **KD-Trees** (cortes por la mediana + backtracking), **LSH** (hiperplanos aleatorios → buckets) y **ANNOY** (Spotify).
 > - Como regresores: k-NN promedia las $y$ de los vecinos; un **árbol** predice la $y$ promedio de la hoja (función escalonada) y un **RF** promedia muchos árboles (más suave y robusto).
 
-## Avisos y feedback del TP1 (en clase)
+## Consejos y feedback del TP1 (en clase)
 
-> [!todo] Logística
-> - **TP2 ya disponible**: el primer grupo tiene que abrir la boleta; entrega en 1 o 2 semanas.
-> - Un grupo de la fecha 2 pidió pasarse a la fecha 1 y hay otro grupo dispuesto a intercambiar.
-> - Ya están subidas las clases grabadas, incluida la de Random Forests.
-> - Para el TP2: **escalar/normalizar todas las variables** antes de k-NN y probar **varias métricas** y **valores impares de $k$** como hiperparámetros.
+> [!tip] Consejos para k-NN dados en clase
+> - **Escalar o normalizar todas las variables** antes de k-NN y probar **varias métricas** y **valores impares de $k$** como hiperparámetros.
 > - Usar la cross-validation de scikit-learn está bien, pero recomiendan **implementarla a mano al menos una vez**.
 
 > [!tip] Feedback de las presentaciones del TP1
@@ -64,7 +61,7 @@ temas:
 > - El **EDA tiene que llevar a decisiones y transformaciones**, no solo describir distribuciones curiosas.
 > - Gráficos: **colores consistentes por clase**; no comparar solo medias sin contexto (mostrar la distribución); lo accesorio va al **anexo**.
 >
-> Ver [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md) y [ML TP1 - Preguntas de defensa](ML%20TP1%20-%20Preguntas%20de%20defensa.md).
+> Ver [ML TP1 - Insurance](ML%20TP1%20-%20Insurance.md).
 
 ## Recap de la clase anterior: árboles y Random Forest
 

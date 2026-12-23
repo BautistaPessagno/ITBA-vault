@@ -25,7 +25,7 @@ temas:
 [Machine Learning.base](Categories/Machine%20Learning.base)
 
 > [!info] Fuentes y numeración
-> Resumen de [Clase 14. Aprendizaje No Supervisado](_Material/machine_learining/teoricas/Clase%2014.%20Aprendizaje%20No%20Supervisado.pptx.pdf) (54 slides, Francisco Pérez Sammartino) + el **resumen de Wispr Flow** de la clase del **miércoles 04/11**. La transcripción completa no se pudo leer (el link compartido solo da el resumen), así que lo que dijo el profe sale de ese resumen.
+> Resumen de Clase 14. Aprendizaje No Supervisado (archivado en `Pasados/A4C1/Machine_Learning/teoricas/Clase 14. Aprendizaje No Supervisado.pptx.pdf`) (54 slides, Francisco Pérez Sammartino) + el **resumen de Wispr Flow** de la clase del **miércoles 04/11**. La transcripción completa no se pudo leer (el link compartido solo da el resumen), así que lo que dijo el profe sale de ese resumen.
 > "Slide N" es la página del PDF. Lo marcado *(complemento)* no está en las slides ni en la clase: lo agregué para entender mejor. Los gráficos `ML-C14-*` los generé con scikit-learn y los números que aparecen están calculados, no inventados.
 
 > [!abstract] Resumen de la clase
