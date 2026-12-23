@@ -61,10 +61,9 @@ DERECHOS DE LA PERSONA
     • nombre • domicilio • honor • integridad moral
 ```
 
-> [!warning] Pregunta de parcial
-> **"¿Qué integra el patrimonio?"** → **bienes, cosas y deudas**. No integran el patrimonio
-> las *ideas*, los *derechos políticos*, ni los *conceptos*. Y ojo: en un modelo apareció
-> "escrituras" como opción y **no** era correcta. Ver
+> [!warning] ¿Qué integra el patrimonio?
+> **Bienes, cosas y deudas**. No integran el patrimonio
+> las *ideas*, los *derechos políticos*, ni los *conceptos*. Ver
 > [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md).
 
 ### 1.2 Los tres derechos intelectuales
@@ -105,8 +104,7 @@ motivo por el que se los estudia como una categoría propia.
 > - **Art. 1942** — "**Perpetuidad.** El dominio es perpetuo. No tiene límite en el tiempo y
 >   subsiste con independencia de su ejercicio."
 >
-> **En el parcial contestá lo que dice la slide**, pero si te la toman a desarrollar (o en un
-> oral) citar el CCyCN suma. Verificado contra el texto del CCyCN.
+> Verificado contra el texto del CCyCN.
 
 ### 1.4 Derechos del titular — las dos caras
 
@@ -125,9 +123,7 @@ extrapatrimoniales**.
 
 ### 2.1 Las normas que lo regulan
 
-La pregunta *"¿Cuáles son las normas de nuestro ordenamiento jurídico que sustentan el sistema
-de protección legal de la propiedad intelectual?"* está en todos los compilados. La lista de
-cátedra es ésta, **en este orden**:
+Las normas que sustentan el sistema de protección legal de la propiedad intelectual, en el orden de la cátedra:
 
 1. **Constitución Nacional, art. 17** — "Todo autor o inventor es propietario exclusivo de su
    obra, invento o descubrimiento, **por el término que le acuerde la ley**."
@@ -180,7 +176,7 @@ Es **autor** —y por lo tanto titular—:
 > **art. 10 de la ley de patentes**: lo hecho en el marco de la relación laboral, cuando esa
 > era la tarea, **es del empleador**. Ver §4.6.
 
-### 2.4 Duración — la tabla que hay que saber de memoria
+### 2.4 Duración
 
 | Tipo de obra | Plazo | Norma |
 |---|---|---|
@@ -192,8 +188,7 @@ Es **autor** —y por lo tanto titular—:
 > [!bug] Cómo lo dice la slide vs. cómo lo dice la ley
 > La slide escribe las cinematográficas como *"50 años a partir del último de los que hubieran
 > participado en su creación"*. El **art. 34** dice **"a partir del fallecimiento del último de
-> los colaboradores"**. Es lo mismo, pero la slide se come el "fallecimiento" y en una
-> respuesta a desarrollar conviene ponerlo. Verificado contra el texto de la ley 11.723.
+> los colaboradores"**. Es lo mismo, pero la slide se come el "fallecimiento". Verificado contra el texto de la ley 11.723.
 >
 > Dato extra que la slide no da y que a veces aparece: **obras anónimas** pertenecientes a
 > instituciones, corporaciones o personas jurídicas → **50 años desde la publicación**
@@ -234,9 +229,6 @@ Son **exclusivas y oponibles contra todos** (*erga omnes*), y de dos tipos:
 **registro y depósito de la obra** en el Registro de la Propiedad Intelectual.
 
 > [!bug] El organismo NO es el INPI
-> Varios compilados contestan *"INPI"* a la pregunta **"¿Cómo se denomina el organismo del
-> Estado encargado del registro de los derechos de autor?"**. **Está mal.**
->
 > - **Derechos de autor** → **Dirección Nacional del Derecho de Autor (DNDA)**, que continúa al
 >   **Registro Nacional de la Propiedad Intelectual** creado por el **art. 86 de la ley
 >   11.723**. Depende del **Ministerio de Justicia**.
@@ -322,9 +314,8 @@ Categorías sueltas que la cátedra da con ejemplos:
 - **Emblemas** (marcas figurativas o "anexas"): el **cocodrilo** de *Lacoste*, la **estrella** de
   *Mercedes Benz*, el **león** de *Peugeot*.
 
-> [!warning] La pregunta "¿Qué tipos de marcas existen según nuestra legislación?"
-> Es de las más repetidas y es **a desarrollar**. Respuesta corta y completa:
-> **denominativas** (se leen y pronuncian), **figurativas** (emblemas, escudos, logos) y
+> [!info] Tipos de marcas, en resumen
+> **Denominativas** (se leen y pronuncian), **figurativas** (emblemas, escudos, logos) y
 > **mixtas** (combinación de ambas); a lo que se agrega la **marca notoria**, que por su
 > conocimiento generalizado goza de protección **en todas las clases** (ej.: Coca-Cola). Y se
 > pueden clasificar además según distingan **productos o servicios**, estén **registradas o
@@ -357,7 +348,7 @@ público):
 | **i** | **Designaciones de actividades** (nombres y razones sociales) descriptivas de una actividad, para distinguir productos — *pero las siglas y palabras con capacidad distintiva que formen parte de ellas sí se pueden registrar* |
 | **j** | **Frases publicitarias que carezcan de originalidad** |
 
-> [!tip] El par art. 1 inc. colores / art. 2 inc. d — la trampa clásica
+> [!tip] El par art. 1 inc. colores / art. 2 inc. d
 > **Un solo color → NO** (art. 2 inc. d). **Una combinación de colores → SÍ** (art. 1).
 > Y **la forma del producto → NO** (art. 2 inc. c). Todo el fallo **Boca** consiste en mostrar
 > que el azul y oro es una *combinación* (no un color solo) y un *signo* (no la *forma* de la
@@ -384,7 +375,7 @@ público):
 
 > [!bug] Dos cosas de la slide que ya no corren
 > 1. **"Pago de tasa de $200"** — es de una versión vieja del PPT; las tasas del INPI se
->    actualizan por resolución. Si te lo preguntan, decí "pago de la tasa", sin monto.
+>    actualizan por resolución. El monto se consulta en el INPI.
 > 2. **El trámite de oposición cambió en 2018.** La **ley 27.444** sustituyó los arts. 14, 16,
 >    17 y 21: hoy las oposiciones se deducen **electrónicamente** ante el INPI y, si a los
 >    **3 meses** no se levantaron, las resuelve la **Dirección Nacional de Marcas en instancia
@@ -397,6 +388,36 @@ público):
 > nulidad o caducidad**. La **caducidad** (art. 26) se declara por **falta de uso en el país
 > durante los 5 años previos**, y puede ser **parcial** (solo respecto de los productos o
 > servicios no usados).
+
+### 3.8 Cambios recientes en el régimen de marcas
+
+| Material de cátedra | Lo vigente |
+| --- | --- |
+| Prohibición: "marca cuyo objetivo sea su comercialización" | No está en el art. 3: es una causal de **nulidad** (art. 24 inc. c), contra los "piratas de marcas" |
+| "Las marcas que caen en más de una clase deben registrarse en cada una" | La Ley 27.444 (2018) reemplazó el art. 10, que pedía una solicitud por clase. La protección sigue siendo por clase, pero ya no está la exigencia de una solicitud separada |
+| Solo renovación cada 10 años | La Ley 27.444 agregó la declaración jurada de uso entre el quinto y sexto año; si no se presenta, se presume la falta de uso (Decreto 242/2019) |
+| Las oposiciones se resuelven en juicio | Desde la Ley 27.444 las resuelve el INPI; contra eso cabe recurso directo ante la Cámara Civil y Comercial Federal en 30 días hábiles |
+| El INPI examina todas las prohibiciones del art. 3 | Desde el 1/3/2026 (Res. INPI 583/2025) examina de oficio solo las absolutas; los incisos b, d, h e i se analizan solo si un tercero los plantea |
+
+### 3.9 Marca notoria
+
+1. **Qué es**: la que, por conocimiento generalizado, es reconocida por **una parte relevante
+   del público en general** —no solo por el sector interesado en esos productos— (art. 6 bis
+   Convenio de París; art. 16.2 ADPIC). Ejemplos de cátedra: **Coca-Cola**, **Botox**, **Boca**.
+2. **Primer efecto — rompe el principio de especialidad**: la protección deja de estar limitada
+   a la **clase** en la que se registró y se extiende **a todas las clases**, porque el público
+   asociaría el otro producto con el titular de la marca famosa.
+3. **Segundo efecto — protege aunque no haya confusión**: contra la **dilución** o
+   *aguamiento*, es decir la **dispersión de la identidad** del signo, y contra el
+   **aprovechamiento indebido de la reputación ajena**. Basta el **riesgo de asociación**; no
+   hace falta probar engaño ni mala fe.
+4. **Tercer efecto — herramientas**: habilita la **oposición** al registro ajeno (art. 13) y la
+   acción de **nulidad** (art. 24) aun sin registro en esa clase.
+5. **El caso**: *Albay c/ Allergan* (**Botox**, 2010). Los dos jueces coincidieron en que
+   "BOTOX" y "AMODIL BOTOACTIV" **no se confunden**, y aun así se rechazó el registro, porque
+   la pregunta correcta no era la confundibilidad sino **si se generaba un lazo de asociación
+   que diluyera la marca notoria**. Lo probó **la propia publicidad de
+   Albay**. Ver [Derecho - Casos de Marcas y Patentes](Derecho%20-%20Casos%20de%20Marcas%20y%20Patentes.md).
 
 ---
 
@@ -434,9 +455,8 @@ Y las dos definiciones que se preguntan sueltas:
   **prioridad** reconocida, mediante una **descripción oral o escrita**, por la **explotación**
   o por **cualquier otro medio** de difusión o información, **en el país o en el extranjero**".
 
-> [!warning] "¿A qué se refiere la ley cuando habla de estado de la técnica?"
-> Es una pregunta a desarrollar que aparece en los compilados con la respuesta *"NO SE"*.
-> Contestala con el inc. c completo y agregá **por qué importa**: es el parámetro contra el
+> [!important] Por qué importa el estado de la técnica
+> Es el parámetro contra el
 > cual se mide la **novedad** — todo lo ya divulgado, en cualquier idioma, país o soporte,
 > **incluida la divulgación del propio inventor**, destruye la novedad. Por eso antes de
 > presentar se hace una **búsqueda de antecedentes en el INPI** y no se publica nada antes.
@@ -556,7 +576,6 @@ con un **certificado de modelo de utilidad**.
 | **Común a los tres** | **ADPIC** (ley 24.425) + **CN art. 17** + jurisprudencia federal | | |
 
 > [!question] ¿Por qué la protección legal de la propiedad intelectual tiene un plazo limitado?
-> Es una pregunta a desarrollar de los modelos. Esqueleto:
 > 1. El **art. 17 CN** ya lo dice: el autor o inventor es propietario exclusivo **"por el
 >    término que le acuerde la ley"** — el propio texto constitucional lo concibe temporario.
 > 2. El derecho intelectual es un **monopolio legal** otorgado como **incentivo**: se cambia
@@ -572,6 +591,19 @@ con un **certificado de modelo de utilidad**.
 ---
 
 ## Preguntas de repaso
+
+> [!question]- ¿Qué límites tienen los derechos de patente y por qué?
+> Cuatro bloques: **(a)** lo que **no es invención** (art. 6) y lo que **no es patentable**
+> (art. 7) — por orden público, salud, ambiente y porque no hay creación técnica; **(b)** el
+> **plazo de 20 años improrrogables** (art. 35) — el monopolio se cambia por divulgación;
+> **(c)** el **agotamiento del derecho** (art. 36 inc. c) — el producto ya puesto lícitamente
+> en el comercio circula libre; **(d)** las **licencias obligatorias** (arts. 42, 44, 45 y 48)
+> — negativa infundada a licenciar tras **150 días**, falta de explotación, prácticas
+> anticompetitivas, emergencia sanitaria. **El porqué común**: la patente es un **monopolio
+> legal** concedido como **incentivo**, no como un fin en sí mismo; cuando bloquea el acceso o
+> la competencia sin cumplir esa función, el derecho la limita.
+
+### Para pensar
 
 - ¿Cuáles son las tres leyes de los derechos intelectuales y qué protege cada una?
 - ¿Por qué el software **no** se patenta y sin embargo **sí** está protegido? ¿Por qué ley?
@@ -592,6 +624,34 @@ con un **certificado de modelo de utilidad**.
 - ¿Qué derechos son transmisibles y cuáles no?
 - ¿Cómo protegés una idea si no la podés patentar?
 
+### Con respuesta
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué **tipos de marcas** existen según nuestra legislación? | **Denominativas** (se leen y pronuncian) · **figurativas** (emblemas, escudos, logos) · **mixtas**; y la **notoria**, que por su conocimiento generalizado goza de protección **en todas las clases** (ej.: Coca-Cola). Además: de **producto** / de **servicio**, **registradas** / **de hecho**, **evocativas** y **sonoras** |
+| ¿Qué **protege** la ley de marcas? | El **signo** que distingue un producto o servicio de otro; la finalidad del derecho exclusivo de uso es **evitar la confusión al público** |
+| ¿Qué signos pueden indicar una marca protegida? | Palabras, dibujos, emblemas, monogramas, grabados, estampados, sellos, imágenes, bandas, **combinaciones de colores** aplicadas en un lugar determinado, envoltorios, envases, combinaciones de letras y números, frases publicitarias, relieves — **y todo otro signo con capacidad distintiva** (art. 1) |
+| ¿Cuánto dura una marca? | **10 años**, renovables **indefinidamente** si se usó en los **5 años** previos |
+| ¿Ante qué organismo se tramitan **marcas y patentes**? | El **INPI** |
+| ¿Y el registro de los **derechos de autor**? | La **Dirección Nacional del Derecho de Autor (DNDA)** — **no** el INPI |
+| ¿Qué normas sustentan el sistema de protección de la **propiedad intelectual**? | **CN art. 17** · **ley 11.723** · leyes **25.036** (software) y **24.870** · **Convenio de Berna** (ley 25.140) · **ADPIC** (ley 24.425) · resoluciones de la DNDA · jurisprudencia federal |
+| ¿En virtud de qué principio de naturaleza jurídica se protegen los derechos intelectuales? | El **dominio** (derecho real) |
+| ¿Qué tipos de derechos confiere el régimen de propiedad intelectual? | **Patrimoniales** (exclusividad de explotación, beneficios económicos) y **extrapatrimoniales / morales** (paternidad intelectual, integridad, divulgación) |
+| ¿Cuál es el bien de la persona que protege el régimen de derechos de autor, marcas y patentes? | Los **derechos intelectuales**, que son **derechos patrimoniales de la persona** — junto con la faz moral de la **paternidad intelectual** |
+| Plazos de los **derechos de autor** | Obras intelectuales: **vida del autor + 70 años** · en colaboración: **70 años** desde la muerte del **último colaborador** · fotografías: **20 años** desde la primera publicación · cinematográficas: **50 años** desde el fallecimiento del último colaborador |
+| ¿Qué pasa al vencer el plazo? | La obra pasa al **dominio público** — que **no es sinónimo de gratuidad**: **SADAIC** y **ARGENTORES** cobran cánones |
+| ¿Cuál es el **objeto** de protección del derecho de patentes? | El **invento** |
+| Requisitos para patentar | **Novedad absoluta · actividad inventiva · aplicación industrial** (art. 4) |
+| ¿A qué se refiere la ley cuando habla de **"estado de la técnica"**? | Al conjunto de **conocimientos técnicos hechos públicos antes de la fecha de presentación** de la solicitud (o de la prioridad), por descripción oral o escrita, por explotación o cualquier medio, **en el país o en el extranjero** |
+| ¿En qué organismo se busca el estado de la técnica? | En el **INPI** |
+| ¿Cuánto dura una **patente**? | **20 años improrrogables** desde la **presentación de la solicitud** |
+| ¿Se puede mejorar una patente ajena? ¿Cómo? | Sí: con una **patente de adición** (art. 51). Dura **lo que le reste** a la patente original (art. 52) |
+| ¿Qué tipos de patentes hay? | **De invención** · **de adición** · **modelos de utilidad** |
+| ¿Cuánto dura un **modelo de utilidad**? | **10 años improrrogables** |
+| ¿Qué puede hacer el titular de una patente? | **Explotarla industrial y comercialmente en exclusiva**, **oponerse** a que terceros la usen y **licenciarla** a cambio de una regalía. Límites: **agotamiento del derecho** (art. 36 inc. c) y **licencias obligatorias** (art. 42 y ss., tras **150 días** de negativa infundada) |
+| ¿Se pueden patentar los **programas de computación**? | **No** (art. 6 inc. c). Pero **sí** están protegidos como **obra** por la ley **11.723** (ley 25.036) |
+| ¿Cómo protegés una idea si no tenés la plata para patentarla? | Con un **contrato de confidencialidad** (obligación de **no hacer**) |
+
 [Derecho](Categories/Derecho.base)
 
 ---
@@ -605,8 +665,6 @@ con un **certificado de modelo de utilidad**.
 - [Derecho - Casos de Marcas y Patentes](Derecho%20-%20Casos%20de%20Marcas%20y%20Patentes.md) — los tres fallos de la unidad (Boca, Botox,
   Buquebus); esta nota es la teoría de la que salen los conceptos que los fallos aplican
   (capacidad distintiva, marca notoria, sistema atributivo).
-- [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
-  entran en el parcial, con el banco de preguntas resueltas.
 - [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — las **marcas de fábrica**,
   las **patentes de invención** y los **dibujos y modelos industriales** son elementos
   constitutivos del fondo de comercio (art. 1, ley 11.867) y se transfieren con él.

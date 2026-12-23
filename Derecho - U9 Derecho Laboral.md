@@ -57,24 +57,19 @@ Contrato de Trabajo (LCT, Ley 20.744)**, completadas por estatutos, **convenios 
 (CCT)**, la voluntad de las partes y los usos y costumbres (art. 1 LCT).
 
 > [!info] De dónde sale esta nota
-> Material de la cátedra en `_Material/derecho/teoricas/unidad 9/`:
+> Material de la cátedra en `Pasados/A4C1/Derecho/teoricas/unidad 9/`:
 > - **Pérego, *Nociones de Derecho*, cap. 9 "Derecho laboral"** (`Nociones de Derecho (Recorte Unidad 9).pdf`, pp. 201–228).
 > - **PPT `laboral clase.ppt`** (36 diapositivas).
-> - Para el parcialito: `Quinto Parcialito - Compilado.docx` y `Resumen Parcialito 5.docx`
->   (y el viejo `parcialitos/laboral/Parcialito Laboral - Derecho.docx`).
->
-> El número **U9** sale del propio material ("Recorte Unidad 9", carpeta `unidad 9`).
 >
 > **El libro es de ~2016** (cita el SMVyM de enero de 2016) y desde entonces la LCT cambió
 > mucho: la **Ley 27.742** ("Ley Bases", B.O. 8/7/2024) y sobre todo la **Ley 27.802 de
 > Modernización Laboral** (B.O. 6/3/2026). Lo verifiqué contra el **texto actualizado de
 > Infoleg** y el **texto oficial de la Ley 27.802** en argentina.gob.ar (consultados el
 > 13/10/2026). Las diferencias están en la tabla de abajo y en callouts `[!warning]`.
-> **Para el parcialito se contesta con el libro**; lo vigente es para saberlo.
 
 ---
 
-## ⚠️ Lo que cambió desde el texto de la cátedra
+## Lo que cambió desde el texto de la cátedra
 
 | Tema | Libro / PPT de la cátedra | Texto vigente | Quién lo cambió |
 |---|---|---|---|
@@ -182,12 +177,12 @@ profesionales (sindicatos y cámaras) entre sí y con el Estado.
 
 ## 2. Principios generales del derecho del trabajo
 
-| Principio | Qué dice | Cómo se pregunta |
+| Principio | Qué dice | Para no confundir |
 |---|---|---|
-| **Protectorio** | Su finalidad es **proteger la dignidad del trabajador en su condición de persona humana**. Tres reglas: **in dubio pro operario**, **norma más favorable**, **condición más beneficiosa** | Las tres reglas; "el objetivo principal" = dignidad de la persona |
+| **Protectorio** | Su finalidad es **proteger la dignidad del trabajador en su condición de persona humana**. Tres reglas: **in dubio pro operario**, **norma más favorable**, **condición más beneficiosa** | Su objetivo principal es la dignidad de la persona |
 | **Irrenunciabilidad** | Imposibilidad jurídica de que el trabajador **se prive voluntariamente de ventajas** que le da el derecho del trabajo (art. 12: nulo todo pacto que las suprima o reduzca) | **No** tiene nada que ver con "renunciar al empleo" |
 | **Continuidad de la relación laboral** | **En caso de duda** sobre si la relación sigue o sobre su duración, se resuelve **a favor de un contrato por tiempo indeterminado** | **No** dice que no se pueda despedir en un plazo fijo |
-| **Primacía de la realidad** | Prevalece **lo que efectivamente ocurrió** sobre las formas o apariencias que pactaron las partes | Siempre V |
+| **Primacía de la realidad** | Prevalece **lo que efectivamente ocurrió** sobre las formas o apariencias que pactaron las partes | Los hechos valen más que los papeles |
 | **Buena fe** | Conducta de "buen empleador y buen trabajador" al celebrar, ejecutar y extinguir | — |
 | **No discriminación e igualdad de trato** | No discriminar por sexo, religión, estado civil, raza, ideas políticas, razones gremiales, edad | — |
 | **Gratuidad** | Acceso **gratuito** a la justicia para reclamar | — |
@@ -206,8 +201,7 @@ profesionales (sindicatos y cámaras) entre sí y con el Estado.
 > Porque de la continuidad sale la regla de que el contrato se presume por **tiempo
 > indeterminado** (art. 90) y de que los plazos fijos son **excepción**. Pero el principio
 > en sí es una regla **de interpretación en caso de duda**. Que un plazo fijo no se pueda
-> cortar antes sin indemnizar es otra cosa (art. 95). Ver la trampa en el
-> [parcialito](Parcialito%20Derecho%20-%20Unidad%209%20Laboral.md).
+> cortar antes sin indemnizar es otra cosa (art. 95).
 
 ---
 
@@ -237,7 +231,7 @@ profesionales (sindicatos y cámaras) entre sí y con el Estado.
 | Que las facultades del empleador se ejerzan respetando su **dignidad**, sus derechos patrimoniales y su salud | **Responsabilidad por daños**: solo por **dolo o culpa grave** |
 | Cumplimiento de obligaciones previsionales y sindicales; **certificado de trabajo** | **No concurrencia**: no competir |
 
-> [!tip] La trampa de las listas
+> [!tip] Las listas que se confunden
 > "Diligencia y colaboración", "custodia de los elementos de trabajo", "no concurrencia"
 > son deberes **del trabajador**. El empleador tiene su propio "deber de **diligencia**", a
 > secas. Y **"sancionar"** es un **derecho** del empleador (poder disciplinario), no un deber.
@@ -294,6 +288,18 @@ fijos sin justificación, el contrato pasa a ser **por tiempo indeterminado**.
 | **Por equipo** | 101 | Empleador + grupo representado por un **delegado**; el delegado sustituye integrantes; no se despide a uno sin anuencia del jefe de grupo; el personal extra que agrega el empleador va aparte |
 | **Tiempo parcial** | 92 ter | Menos de las **2/3** de la jornada habitual (texto del libro); rige período de prueba; remuneración proporcional |
 | **Aprendizaje** | — | Solo en el PPT: finalidad formativa teórico-práctica |
+
+**Cómo elegir**: la regla es el **tiempo indeterminado** (en la duda, se presume); los demás son excepción y el empleador prueba que se justifican. Una **vacante definitiva** (renuncia, jubilación) se cubre con un contrato indeterminado; una **ausencia temporaria**, con uno eventual. La pasantía es formativa y el monotributista no es dependiente.
+
+### Casos de contratación y de control
+
+| Caso | Respuesta | Por qué |
+|---|---|---|
+| **La limpiadora renuncia** para tomarse un año sabático; el reemplazo va **L-M-V 3 h** después de las 17 | **Tiempo indeterminado a tiempo parcial** | **Renunció**: el puesto queda **vacante**, no hay ausencia que cubrir → no es eventual ni plazo fijo (su "intención de volver" no le da derecho a nada). El puesto es **permanente** → indeterminado. **9 h semanales** < 2/3 de la jornada → **parcial** |
+| **La secretaria de la bodega se jubila**; el reemplazo tiene que saber de vendimia y contratos de temporada | **Tiempo indeterminado jornada completa** | La jubilación **extingue** el contrato → vacante **definitiva**. Las tareas de secretaria son **todo el año** (el papeleo de la temporada es parte de su trabajo permanente), así que no es de **temporada**. Plazo fijo no se puede usar para cubrir un puesto permanente; monotributista o no registrar violan la LCT |
+| **Empleado con 36 años de antigüedad se va de vacaciones a esquiar** y quizás se accidenta | **Eventual jornada completa** | El titular **conserva el puesto** y **vuelve** → hay que **cubrir una ausencia temporaria** (art. 99). Si se accidenta, el eventual sigue hasta su regreso (por eso no plazo fijo: no sabés cuándo vuelve) |
+| **Aviso telefónico** a primera hora: vómitos | **Exigirle certificado al volver; si lo trae, se paga normal** · **Mandarle el control médico a su casa** | Dio **aviso** en la primera jornada (art. 209) → conserva el sueldo. El empleador **puede controlar** con su médico (art. 210). No se descuenta, no se sanciona, no se compensa con vacaciones |
+| **Poder disciplinario** | **Amonestaciones**, **suspensión de 1 a 30 días al año**, **despido fundado en su incumplimiento** | Art. 67, **proporcionales** a la falta. No: despedir sin causa (no es sanción), pedir la renuncia, descontar roturas, castigos físicos, negar adelantos |
 
 ### Los dos plenarios del contrato de temporada
 
@@ -609,7 +615,7 @@ los trabajadores y con el **Estado**. Se ocupa de **conflictos colectivos** (hue
 
 ---
 
-## 14. Los 5 minutos antes de entrar
+## 14. En pocas líneas
 
 - Derecho del trabajo = trabajo **dependiente**. Subordinación **técnica, económica y
   jurídica**.
@@ -628,6 +634,114 @@ los trabajadores y con el **Estado**. Se ocupa de **conflictos colectivos** (hue
 - Despido: **unilateral, recepticio, informal** (con causa: **escrito**). Directo / indirecto.
 - **245**: 1 mes por año o fracción > 3 meses; tope 3× CCT; **Vizzoti** 33 %.
 - Agravadas: **embarazo 7½ meses**, **matrimonio 3 antes / 6 después** → 1 año de sueldos.
+
+## 15. Los números del libro
+
+Los valores que cambiaron por ley están en [la tabla de cambios](#Lo%20que%20cambió%20desde%20el%20texto%20de%20la%20cátedra).
+
+| Tema | Número (libro) |
+|---|---|
+| Jornada diurna / nocturna / insalubre y menores | **8–48** / **7–42** / **6–36** |
+| Plazo fijo | Máximo **5 años**; al vencer, **50 %** del 245 si duró más de 1 año |
+| Tiempo parcial | Menos de **2/3** de la jornada |
+| Remuneración en especie | Máximo **20 %** |
+| Adelantos | Máximo **50 %** |
+| Embargo | SMVyM inembargable (salvo alimentos); **10 %** del excedente, **20 %** si supera el doble |
+| SAC | **30/6 y 31/12** |
+| Vacaciones | **14 / 21 / 28 / 35** días (hasta 5 / 10 / 20 / más de 20 años); **1/10 a 30/4**; aviso **45 días**; sueldo **÷ 25** |
+| Licencias | Nacimiento **2**, matrimonio **10**, fallecimiento cónyuge/hijos/padres **3**, hermano **1**, examen **2 (máx. 10/año)** |
+| Maternidad | **45 + 45** días (mínimo 30 antes); lactancia **2 × ½ h** por **1 año** |
+| Enfermedad inculpable | **3 meses** (< 5 años) / **6 meses** (> 5); **doble** con cargas; conservación **1 año** |
+| Suspensión disciplinaria | **1 a 30 días**; impugnación **30 días** |
+| Preaviso | **15 días** (< 3 meses) / **1 mes** (< 5 años) / **2 meses** (> 5) |
+| Indemnización 245 | **1 mes por año** o fracción > **3 meses**; tope **3×** CCT; *Vizzoti*: máx. **33 %** de reducción |
+| Agravadas | Embarazo **7½ meses** antes o después; matrimonio **3 antes / 6 después** → **1 año** de sueldos |
+| LRT | Fórmula **53 × ingreso base × % × 65/edad**; salario desde el **día 11** |
+
+## 16. Preguntas de repaso
+
+### Naturaleza y subordinación
+
+| Pregunta | Respuesta |
+|---|---|
+| El futuro empleador y empleado pueden pactar las condiciones **libremente, sin límite** alguno | **Falso** |
+| ¿Cuáles son los planos de subordinación? | **Económico, técnico, jurídico** |
+
+### Art. 14 y 14 bis
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué regula el **art. 14 bis** de la CN? | Las **condiciones dignas y equitativas de labor; jornada limitada; descanso y vacaciones pagados; retribución justa; salario mínimo vital móvil** |
+| El **art. 14** de la CN regula las "condiciones dignas y equitativas de labor…" | **Falso** (es el **14 bis**) |
+
+### Principios
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuál es el **objetivo principal** del principio protectorio? | **Proteger la dignidad del trabajador en su condición de persona humana** |
+| ¿Cuáles son las **reglas** del principio protectorio? | **In dubio pro operario, norma más favorable, condición laboral más beneficiosa** |
+| La **continuidad** propone que en el plazo fijo no se puede despedir antes del vencimiento | **Falso** |
+| La **irrenunciabilidad** propone que el trabajador no puede renunciar a su empleo si no terminó la obra | **Falso** |
+| La primacía de la realidad prioriza lo que efectivamente ocurrió sobre las formas o lo que las partes, en apariencia, convinieron | **Verdadero** |
+
+> [!note] Continuidad y plazo fijo
+> La continuidad es una regla **para la duda**: si no está claro si la relación sigue o cuánto dura, se presume por tiempo indeterminado. No prohíbe despedir en un plazo fijo; eso se puede, pagando la indemnización del art. 95.
+
+### Deberes del empleador
+
+| Pregunta | Respuesta |
+|---|---|
+| **Deberes del empleador** | **No discriminar**, **ocupación**, **trato igualitario**, **llevar libros laborales**, **seguridad y protección de la salud psicofísica**, **pago de la remuneración**, **formación profesional** |
+
+| Deber | Descripción |
+|---|---|
+| **Pago de la remuneración** | Pagar al trabajador por su desempeño |
+| **Seguridad y protección de la salud psicofísica** | Ambiente de trabajo seguro; proteger la salud física y psicológica |
+| **Ocupación** | Ocupación adecuada a su **categoría y función** |
+| **No discriminar / trato igualitario** | Evitar toda discriminación; trato justo y equitativo |
+| **Llevar libros laborales** | Mantener y actualizar los libros según la ley |
+| **Formación profesional** | Dar oportunidades de capacitación |
+
+La **diligencia y colaboración**, la **no concurrencia** y la **custodia de los elementos de trabajo** son deberes **del trabajador**. **Sancionar** es un derecho del empleador, no un deber.
+
+### Poder disciplinario
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿En qué se refleja el poder disciplinario? | **Amonestar**, **suspender de 1 a 30 días al año** y **despedir** fundado en el incumplimiento |
+| ¿Descontar sueldos, negar adelantos o pedir la renuncia son sanciones? | **No** |
+
+### Extinción
+
+| Extingue según la LCT | No extingue |
+|---|---|
+| **Acuerdo entre las partes** | Por COVID-19 |
+| **Quiebra del empleador** | Por factor de atribución (es de responsabilidad civil, U3) |
+| **Despido directo incausado** | Por incendio de la oficina comercial |
+| **Despido directo con justa causa** | Por muerte del **accionista mayoritario** |
+| **Despido indirecto** | |
+| **Renuncia del trabajador** | |
+| **Jubilación del trabajador** | |
+| **Incapacidad total del trabajador** | |
+| **Muerte del empleador** | |
+
+| Causa | Quién la decide y por qué |
+|---|---|
+| **Despido directo con justa causa** | El **empleador**, por un incumplimiento **grave** del trabajador; sin indemnización; **por escrito** |
+| **Despido indirecto** | El **trabajador**, porque el empleador incumplió gravemente (**injuria**) |
+| **Renuncia** | El **trabajador**, voluntariamente, notificando al empleador |
+| **Acuerdo entre las partes** | **Ambos**, en las condiciones que pacten |
+
+La **muerte del empleador** extingue solo si sus condiciones personales eran determinantes (art. 249). Un **incendio** no es causal por sí mismo; podría ser fuerza mayor (art. 247).
+
+### Conceptos
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué es la **remuneración**? | La **contraprestación** que debe percibir el trabajador como consecuencia del contrato de trabajo (art. 103); en dinero y en especie (especie ≤ 20 %) |
+| ¿Para qué sirve el **derecho laboral**? | Regula los vínculos empleador-empleado y, como presume que el trabajador está en **inferioridad** para negociar, le da un **marco de protección** |
+| Diferencia entre **art. 14 y 14 bis** | 14: derechos **individuales** (trabajar, comerciar…). 14 bis: derechos **sociales y laborales** |
+| **Derechos del empleador** | Organización, dirección, control, poder reglamentario, **ius variandi** (sin alterar lo esencial ni perjudicar), poder disciplinario |
 
 ---
 
@@ -651,7 +765,6 @@ los trabajadores y con el **Estado**. Se ocupa de **conflictos colectivos** (hue
 
 **Misma materia (Derecho)**
 
-- [Parcialito Derecho - Unidad 9 Laboral](Parcialito%20Derecho%20-%20Unidad%209%20Laboral.md) — el banco de preguntas del quinto parcialito, con las trampas verificadas.
 - [El Derecho constitucional](El%20Derecho%20constitucional.md) — el **art. 14 bis** como derecho social (constitucionalismo social, reforma de 1957).
 - [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — **arts. 225 y 228 LCT**: qué pasa con los trabajadores cuando se transfiere el fondo (la Ley 27.802 también los reescribió).
 - [Derecho - U5 Propiedad Intelectual, Marcas y Patentes](Derecho%20-%20U5%20Propiedad%20Intelectual,%20Marcas%20y%20Patentes.md) — **invenciones laborales** (art. 10 de la ley de patentes), uno de los derechos del trabajador.

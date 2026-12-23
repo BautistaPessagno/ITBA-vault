@@ -25,12 +25,6 @@ restricciones), **qué lo vincula** (obligaciones y sus modos de extinción) y *
 cuando alguien daña** (responsabilidad civil). Se completa con dos fallos y con el texto
 de Picasso sobre la supuesta personalidad jurídica de los animales.
 
-> [!warning] Alcance del parcialito
-> El compilado aclara que **en 1C2026 sacaron Obligaciones y agregaron el texto de Picasso**.
-> Acá está todo igual porque el PPT de Obligaciones sigue circulando — pero si te confirman
-> que no entra, salteá la sección 3. Las preguntas viejas de Obligaciones están marcadas
-> en el compilado justamente por eso.
-
 ---
 
 ## 1. Nociones de persona
@@ -84,7 +78,7 @@ PERSONA
         • Fundaciones
 ```
 
-> [!tip] Trampa clásica del parcialito
+> [!tip] Las que se confunden
 > **Entidades autárquicas → persona jurídica PÚBLICA**, no privada. Y a la inversa,
 > **asociaciones civiles → privadas**, no públicas.
 
@@ -249,8 +243,7 @@ siempre **la medida menos restrictiva** disponible.
 > El **art. 1708 CCyCN** menciona expresamente solo dos funciones (**prevención y
 > reparación**): la sanción pecuniaria disuasiva del anteproyecto fue eliminada del texto
 > final, y el art. 1714 quedó como *"punición excesiva"*. La cátedra igual enseña la
-> función punitiva como tercera función con esa cita — **usá el esquema de la cátedra en el
-> parcialito**, pero conocé la discusión.
+> función punitiva como tercera función con esa cita.
 
 ### 4.2 Función preventiva (art. 1710)
 
@@ -258,7 +251,7 @@ siempre **la medida menos restrictiva** disponible.
 
 - ✓ **Antijuridicidad**
 - ✓ **Relación causal**
-- ✗ **Imputabilidad — NO es necesaria** (dato que suele preguntarse)
+- ✗ **Imputabilidad — NO es necesaria**
 
 ### 4.3 Función punitiva (art. 1714)
 
@@ -294,6 +287,30 @@ imputa toda consecuencia fáctica, sino las jurídicamente atribuibles).
 | Actual y futuro | Físico | Convencional |
 | Subsistente | Material | Judicial |
 | Propio | Moral | Arbitral |
+
+### 4.5 La función resarcitoria según el CCyCN
+
+Nace de violar el deber de no dañar a otro o de incumplir una obligación (art. 1716). Requiere cuatro presupuestos:
+
+**a. Antijuridicidad** (art. 1717). Cualquier acción u omisión que causa un daño es antijurídica si no está justificada. Está justificado el daño causado en ejercicio regular de un derecho, en legítima defensa o en estado de necesidad (art. 1718). El consentimiento del damnificado también puede justificarlo, pero la asunción de riesgos por sí sola no exime (arts. 1719 y 1720).
+
+**b. Factor de atribución.** Es la razón por la que la ley imputa el daño a alguien. *Subjetivos* (art. 1724): la **culpa** (imprudencia, negligencia o impericia) y el **dolo** (daño causado a sabiendas o con indiferencia por los intereses ajenos). Si la ley no dice nada, el factor es la culpa (art. 1721). *Objetivos* (art. 1722): la culpa es irrelevante, como en el riesgo o vicio de las cosas (art. 1757) o las obligaciones de resultado (art. 1723). En los objetivos el responsable solo se libera probando una causa ajena. Cuanto mayor es el deber de obrar con prudencia y conocimiento, mayor es la diligencia exigible (art. 1725). En los contratos se responde por las consecuencias que las partes previeron o pudieron prever al celebrarlo (art. 1728).
+
+**c. Relación de causalidad** (art. 1726). Une el hecho con el daño con un criterio de causalidad adecuada: se responde por las consecuencias inmediatas y las mediatas previsibles. Se corta, total o parcialmente, por el hecho del damnificado (art. 1729), el caso fortuito o fuerza mayor (art. 1730) o el hecho de un tercero por quien no se responde (art. 1731).
+
+**d. Daño** (art. 1737). Es la lesión a un derecho o interés no reprobado por el ordenamiento que tiene por objeto la persona, el patrimonio o un derecho de incidencia colectiva. Debe ser un perjuicio directo o indirecto, **actual o futuro, cierto y subsistente** (art. 1739); la doctrina agrega que sea propio. Comprende el daño emergente, el lucro cesante y la pérdida de chance (art. 1738), y las consecuencias no patrimoniales o daño moral (art. 1741).
+
+**Reparación.** Debe ser **plena**: volver al damnificado al estado anterior al hecho, en especie o en dinero, a elección de la víctima, salvo que la especie sea imposible u onerosa en exceso (art. 1740). El juez puede atenuarla por equidad si el responsable no actuó con dolo (art. 1742). La acción prescribe a los **3 años** (art. 2561).
+
+### 4.6 Dónde el esquema de cátedra no coincide con el código
+
+| Material de cátedra | Lo vigente (CCyCN) |
+| --- | --- |
+| Tres funciones, con la punitiva en el art. 1714 | El art. 1708 nombra solo prevención y reparación; el 1714 es "punición excesiva". El daño punitivo está en el art. 52 bis LDC. |
+| Preventiva: requiere "autoría" y "causalidad" | El art. 1711 pide antijuridicidad y previsibilidad del daño; no exige factor de atribución |
+| La "previsibilidad contractual" aparece como si fuera un factor de atribución | Es una regla de extensión del resarcimiento en contratos (art. 1728) |
+| La indemnización es "patrimonial, subsidiaria" y siempre en dinero | La víctima puede elegir la reparación en especie (art. 1740) |
+| Factor objetivo: "la única forma de eximirse es cortando el nexo causal" | Correcto; en los subjetivos alcanza con probar que no hubo culpa |
 
 ---
 
@@ -386,7 +403,7 @@ personificarlos sirve para eso.
 - **Obligaciones**: la personalidad no es solo derechos; ¿cómo lograr que un bosque o una
   piedra acaten al legislador?
 
-**Objeción de fondo (la clave para la pregunta a desarrollar):**
+**Objeción de fondo:**
 
 > A los animales **las normas jurídicas los tienen sin cuidado**. Aunque técnicamente se les
 > pudieran asignar derechos y deberes, **jamás actuarían con arreglo a ese esquema**.
@@ -419,70 +436,92 @@ sino de sumisión y esclavitud**.
 
 ---
 
-## 7. Puntos calientes del parcialito
-
-Extraído del compilado de segundos parcialitos viejos. Las respuestas son las del compilado.
+## 7. Preguntas de repaso
 
 ### Persona y capacidad
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿Desde cuándo existe la persona humana? | Desde su **concepción** |
-| ¿Qué pasa si nace sin vida? | Se considera que **nunca existió** |
-| Tipos de persona según el CCyCN | **Humana y jurídica** |
-| Capacidad de derecho | Aptitud para **ser titular** de derechos y deberes jurídicos |
-| Capacidad de ejercicio | Facultad de **actuar por sí mismo** para ejercer los derechos |
-| Regla general | La **capacidad es la regla**, la incapacidad la excepción |
-| Incapacidad absoluta de ejercicio | **Las personas jurídicas** *(respuesta del compilado)* |
-| NO es incapaz absoluto de ejercicio | Los mayores de 65 años |
-| NO es representante necesario de un incapaz | El **apoderado** |
+| ¿Desde cuándo existe la persona humana? | Desde la **concepción** |
+| ¿Cuándo adquiere **irrevocablemente** sus derechos? | **Al nacer** (con vida). A los 18 se adquiere la plena capacidad de ejercicio, no los derechos |
+| Si la persona humana nace sin vida | Se considera que **nunca existió** |
+| ¿Desde cuándo goza de aptitud para **ejercer plenamente** sus derechos? | Desde los **18 años** |
+| ¿Desde qué edad el CCyCN considera adolescente a un niño? | Desde los **13 años** |
+| ¿Qué es la **capacidad de derecho**? | La aptitud para **ser titular** de derechos y deberes jurídicos (art. 22) |
+| ¿Qué es la **capacidad de ejercicio**? | **La aptitud de la persona de ejercer un derecho** por sí misma (art. 23) |
+| "El juez puede limitar la **capacidad de ejercicio**" | **VERDADERO** |
+| "El juez puede limitar la **capacidad de derecho**" | **FALSO** — la de derecho solo la limita **la ley** |
+| "El CCyCN recepta el principio de **capacidad progresiva**" | **VERDADERO** |
+| ¿Entre qué dos tipos de personas distingue el CCyCN? | Persona **humana** y persona **jurídica** |
+| "La persona jurídica está definida en el CCyCN" | **VERDADERO** |
+| Definición de persona jurídica | Los **entes a los cuales el ordenamiento jurídico les confiere aptitud para adquirir derechos y contraer obligaciones** para el cumplimiento de su objeto y los fines de su creación |
+| "La Iglesia es una persona jurídica de carácter público" | **FALSO** — solo la Iglesia **Católica** |
+| ¿Cuál **NO** es una persona jurídica **privada**? | Las **entidades autárquicas** (son públicas) |
+| ¿Cuál **SÍ** es privada? | Las **sociedades** |
+| ¿Qué integra el patrimonio? | **Bienes · cosas · deudas** — no ideas, no derechos políticos |
+| Atributos de la persona | **Nombre · domicilio · capacidad · patrimonio** |
+| ¿Quién **NO** es representante necesario de un incapaz? | El **apoderado** (es representación voluntaria) |
+| ¿Puede el juez restringir la capacidad y con qué límites? | Sí, **para actos determinados**, a un mayor de 13 años, con designación de **apoyos** (art. 43); la **incapacidad con curador** es el último recurso; sentencia **revisable en ≤ 3 años** |
+| ¿Qué es la autonomía patrimonial? | **Patrimonio propio, separado del de los miembros** |
+| Requisitos de la persona jurídica | Inscripción en el Registro Público, objeto y fines definidos, patrimonio propio |
+| ¿Quiénes son incapaces de ejercicio? | **Persona por nacer**, quien **no tiene edad y madurez suficiente** y la **declarada incapaz por sentencia** (art. 24). La persona jurídica no figura: actúa por sus órganos |
 
-> [!warning] Discrepancia
-> La respuesta *"las personas jurídicas tienen incapacidad absoluta de ejercicio"* es la que
-> figura en el compilado, pero **no coincide con el art. 24 CCyCN**, que enumera como
-> incapaces de ejercicio a la **persona por nacer**, a quien **no tiene edad y madurez
-> suficiente** y a la **declarada incapaz por sentencia**. La persona jurídica actúa siempre
-> por medio de sus órganos/representantes, y de ahí sale la respuesta de la cátedra. En el
-> multiple choice, marcá lo del compilado; si es a desarrollar, citá el art. 24.
-
-### Persona jurídica
-
-| Pregunta | Respuesta |
-|---|---|
-| Definición | Entes a los cuales el ordenamiento jurídico les confiere **aptitud para adquirir derechos y contraer obligaciones** |
-| Dos tipos | **Público y privado** |
-| Autonomía patrimonial | **Patrimonio propio separado del de sus miembros** |
-| Requisitos | Inscripción en el Registro Público + objeto y fines definidos + patrimonio propio |
-| **NO** es privada | **Las entidades autárquicas** |
-| **SÍ** es privada | **Las sociedades** |
-| **NO** es pública | Las asociaciones civiles |
-| Públicas mencionadas | Estado nacional, provincias, municipios; Iglesia Católica y Estados extranjeros |
-
-### Extinción de obligaciones (las que más caen)
+### Obligaciones
 
 | Pregunta | Respuesta |
 |---|---|
-| Confusión | Acreedor y deudor **se reúnen en una misma persona** |
-| Transacción | Las partes acuerdan **poner fin o prevenir un litigio** |
-| Remisión | El acreedor **libera voluntariamente** al deudor **dando el título ejecutivo** |
-| Prescripción | El derecho del acreedor **se extingue por el transcurso del tiempo** |
-| Imposibilidad de cumplimiento | El deudor **no puede cumplir por causa no imputable a él** |
-| Pago | El acreedor **recibe la prestación debida** |
-| Novación | Las partes **sustituyen la obligación original por una nueva** |
-| Resolución | El contrato **se extingue por incumplimiento** de una de las partes |
-| Compensación | Deudas recíprocas se extinguen **hasta la concurrencia de la menor** |
-| La extinción se produce cuando… | La persona **cumple con la prestación debida** |
+| ¿Qué es una obligación? (definición general) | "Relación **jurídica** en virtud de la cual el acreedor tiene el derecho a exigir del deudor una prestación destinada a satisfacer un **interés lícito** y, ante el incumplimiento, a obtener **forzadamente** la satisfacción de dicho interés" |
+| Elementos esenciales de la obligación | **Sujeto · objeto · causa** |
+| Tipos de prestación | **Dar · hacer · no hacer** |
+| Según la naturaleza del vínculo, las obligaciones pueden ser | **Civiles y naturales** |
+| Las obligaciones con **pluralidad de sujetos** se llaman | **Mancomunadas** |
+| "Las obligaciones son hechos que pueden ser humanos o de la naturaleza" | **FALSO** |
+| "Las obligaciones siempre deben contar con un plazo de vencimiento futuro" | **FALSO** |
+| Sujetar una obligación a **condición** es supeditarla a un hecho | **Futuro e incierto** |
+| Sujetar una obligación a **plazo** implica que su existencia dependerá de un hecho | **Futuro y cierto** |
+| ¿Quiénes pueden **recibir** el pago? | El **acreedor**, sus **herederos** (en caso de fallecimiento) y sus **representantes** |
+| ¿Quiénes están legitimados a **pagar**? | Deudor · representante · heredero · **tercero interesado** (y el no interesado, si el acreedor lo acepta) |
+| ¿Qué es el **pago**? | El **cumplimiento de la prestación que constituye el objeto de la obligación** |
+| Formas de **extinción** de las obligaciones | **Pago · novación · compensación · transacción · confusión · renuncia · remisión de deuda · imposibilidad de pago · dación en pago** (+ prescripción liberatoria y resolución) |
+| ¿Cómo se llama la extinción en la que una persona reúne en sí misma la calidad de acreedor y deudor? | **confusión** |
+| **Compensación**: ¿en qué supuestos procede? | Cuando se adeuden obligaciones de **igual naturaleza** · cuando ambas sean de **plazo vencido o ejecutables** · cuando acreedor y deudor lo sean **recíprocamente** (son **tres**) |
+| ¿Qué es la **compensación**? | "Tiene lugar cuando **dos personas**, por derecho propio, reúnen la calidad de acreedor y deudor recíprocamente, **cualesquiera sean las causas** de una y otra deuda. Extingue con fuerza de pago las dos deudas, **hasta el monto de la menor**, desde el tiempo en que ambas comenzaron a coexistir en condiciones de ser compensables" |
+| **Novación** | Las partes **sustituyen la obligación original por una nueva** |
+| **Transacción** | Las partes se hacen **concesiones recíprocas** para evitar o poner fin a un litigio |
+| **Remisión** | El acreedor **libera voluntariamente** al deudor **entregándole el título ejecutivo** |
+| **Prescripción liberatoria** | El derecho del acreedor **se extingue por el transcurso del tiempo** |
+| **Imposibilidad de pago** | El deudor **no puede cumplir por causa no imputable a él** |
+| **Resolución** | El contrato se extingue por **incumplimiento** de una de las partes |
+| ¿Qué es la **dación en pago**? | El acreedor **acepta voluntariamente** en pago una prestación **distinta** de la adeudada (art. 942). Cumplir la prestación debida es el **pago** |
 
-> [!warning] Ojo con dos preguntas del compilado
-> **"La dación en pago es…"** y **"La resolución es…"** figuran con respuesta *"Ninguna de
-> las anteriores"* en una versión y con la definición correcta en otra. Leé bien las opciones:
-> si aparece la definición correcta, marcala; si todas las opciones describen otro modo de
-> extinción, ahí sí va "ninguna de las anteriores".
+> [!warning] Mancomunadas y solidarias
+> Las obligaciones de sujeto plural se llaman **mancomunadas** y se dividen en **simplemente mancomunadas** (cada deudor paga su cuota-parte, art. 825 CCyCN) y **solidarias** (cualquiera debe el todo, art. 827). La solidaridad es una especie dentro del género.
 
-### Pregunta a desarrollar (texto de Picasso)
+### Responsabilidad civil
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuáles son las **funciones** de la responsabilidad civil? | **Punitiva · resarcitoria · preventiva** (no: astreintes, antijurídica, sancionatoria, atributiva, positiva, indemnizatoria, prevaricato) |
+| Los **presupuestos de la función resarcitoria** | **Antijuridicidad · factor de atribución · relación de causalidad · daño · previsibilidad contractual** — **NO** son presupuestos: *compensación · mora · autoría · pirámide jurídica · obligaciones de medios o de resultado* |
+| "La **función punitiva** implica sanciones **pecuniarias**" | **VERDADERO** |
+| "La **función punitiva** implica sanciones **meramente educativas**" | **FALSO** |
+| ¿Qué requiere la **función preventiva**? | **Antijuridicidad** y **relación causal**; **NO** requiere imputabilidad |
+| Conductas comprendidas en la **culpa** | **Negligencia · imprudencia · impericia** en el arte o profesión (**el dolo NO**) |
+| ¿Cómo se llama la omisión de la diligencia debida según la naturaleza de la obligación y las circunstancias de las personas, el tiempo y el lugar? | **culpa** |
+| La producción de un daño de manera intencional se llama | **dolo** (respuesta de completar) |
+| Para que el daño sea indemnizable debe ser | **Cierto · actual o futuro · subsistente · propio** (no "de terceros", no "incierto", no "pasado") |
+| Tipos de daño | **Material · físico · psíquico · moral** |
+| ¿Cómo se prueba el daño? | Con **peritos**. La excepción es el **daño moral**, que se prueba ***in re ipsa*** |
+| "La responsabilidad civil es igual a la responsabilidad penal" | **FALSO** — la penal **sanciona**, la civil **repara** |
+| La indemnización es subsidiaria, resarcitoria y… | **Patrimonial** |
+| Juan choca con el auto de Pablo y lesiona a Pedro: ¿quién responde? | **Dueño y guardián** son responsables **concurrentes** (art. 1758). Guardián = quien ejerce el **uso, la dirección y el control** de la cosa, o quien **obtiene provecho** de ella |
+| Factor de atribución **objetivo** vs. **subjetivo** | **Objetivo**: se corta el nexo causal por culpa de la víctima o eximentes · **Subjetivo**: **dolo** o **culpa** |
+| Eximentes de antijuridicidad | Ejercicio regular de un derecho · legítima defensa · caso fortuito o fuerza mayor · asunción de riesgos |
+
+### Picasso: los animales y la personalidad jurídica
 
 **"¿Por qué los animales no pueden recibir el carácter de persona si tienen un lenguaje
-propio?"** → esqueleto de respuesta:
+propio?"**
 
 1. El lenguaje **no es** el criterio: la personalidad jurídica es una **técnica** (Kelsen),
    un centro de imputación de normas — por eso una sociedad anónima es persona sin hablar.
@@ -508,8 +547,10 @@ propio?"** → esqueleto de respuesta:
 
 **Misma materia (Derecho)**
 
-- [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
-  entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
-  preguntas.
+- [El Derecho constitucional](El%20Derecho%20constitucional.md) — unidad anterior: el art. 19 CN y los derechos civiles sobre los que se apoya el derecho privado
+- [Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos](Derecho%20-%20U4%20Fondo%20de%20Comercio,%20Seguros,%20Bolsa%20y%20Concursos.md) — próxima unidad: la responsabilidad solidaria del art. 11 LTFC y del art. 228 LCT usa las obligaciones solidarias de esta nota
+- [Derecho - U7 Contratos, parte general](Derecho%20-%20U7%20Contratos,%20parte%20general.md) — el contrato es fuente de obligaciones y pide la capacidad que se define acá
+- [Derecho - U5 Propiedad Intelectual, Marcas y Patentes](Derecho%20-%20U5%20Propiedad%20Intelectual,%20Marcas%20y%20Patentes.md) — los derechos intelectuales son una especie de los derechos patrimoniales de la persona
+- [Derecho - U9 Derecho Laboral](Derecho%20-%20U9%20Derecho%20Laboral.md) — la reparación integral del derecho civil se discute frente a la tarifa de la LRT
 
 <!-- notas-relacionadas:fin -->

@@ -22,15 +22,17 @@ temas:
   - cesión de derechos
   - agencia
   - CCyCN
+  - mutuo
+  - seña
 ---
 # Derecho - U7 Contratos en particular
 
 [Derecho](Categories/Derecho.base)
 
 > [!info] Fuente
-> [PPT "Contratos en particular"](%5FMaterial/derecho/teoricas/unidad%207/CONTRATOS%20EN%20PARTICULAR.pdf) del campus (11 diapositivas). Nota armada el 5/11/2026. Las definiciones se compararon con los artículos del CCyCN que cita cada diapositiva.
+> PPT "Contratos en particular" (archivado en `Pasados/A4C1/Derecho/teoricas/unidad 7/CONTRATOS EN PARTICULAR.pdf`) del campus (11 diapositivas). Nota armada el 5/11/2026. Las definiciones se compararon con los artículos del CCyCN que cita cada diapositiva.
 >
-> La **parte general** de la U7 (elementos, forma y el texto sobre los notarios) ya está en [Parcialito Derecho - Unidad 7 Contratos](Parcialito%20Derecho%20-%20Unidad%207%20Contratos.md), y el recorte del 2P (con la seña y el mutuo, que vienen del libro) en el [resumen del 2P](Derecho%20-%20Segundo%20Parcial%20-%20Resumen%20y%20banco%20de%20preguntas.md#Contratos%20en%20particular%20(libro,%20cap.%205%20§4)). Esta nota suma lo que trae la PPT y no estaba: **suministro, leasing, franquicia, donación, renta vitalicia y agencia**.
+> La **parte general** (elementos, forma, clasificación, extinción) está en [Contratos, parte general](Derecho%20-%20U7%20Contratos,%20parte%20general.md).
 
 ## Resumen
 
@@ -91,7 +93,7 @@ Diferencia con la locación: la **opción de compra**. Si es sobre inmuebles, bu
 El **mandatario** realiza uno o más **actos jurídicos** en interés del **mandante**.
 
 > [!bug] "Mandante: otorga el poder"
-> La PPT describe al mandante como quien "otorga el poder". Mandato y poder **no son lo mismo**: el **mandato** es el contrato (obligación de actuar en interés de otro); el **poder** es el acto unilateral que da **representación** frente a terceros. Puede haber mandato **sin representación** (art. 1321: el mandatario actúa en nombre propio). El [resumen del 2P](Derecho%20-%20Segundo%20Parcial%20-%20Resumen%20y%20banco%20de%20preguntas.md) lo marca como "mandato ≠ poder ≠ representación".
+> La PPT describe al mandante como quien "otorga el poder". Mandato y poder **no son lo mismo**: el **mandato** es el contrato (obligación de actuar en interés de otro); el **poder** es el acto unilateral que da **representación** frente a terceros. Puede haber mandato **sin representación** (art. 1321: el mandatario actúa en nombre propio).
 
 ### Agencia (art. 1479)
 
@@ -133,6 +135,26 @@ Una parte transfiere a otra un **derecho**. Se rige por las reglas del contrato 
 
 Permite que el patrimonio jurídico (créditos, derechos) circule igual que las cosas.
 
+## Rasgos según el libro (con mutuo y seña)
+
+| Contrato | Definición | Partes | Rasgos |
+|---|---|---|---|
+| **Compraventa** (art. 1123) | Una parte se obliga a **transferir la propiedad** de una cosa y la otra a **pagar un precio en dinero** | Vendedor / comprador | **Bilateral, consensual, oneroso, conmutativo**; no formal (salvo inmuebles: escritura, art. 1017). Capacidad de **disposición**. Precio en **dinero, serio y determinado** |
+| **Permuta** (art. 1172) | **Trueque** de una cosa por otra | Permutantes | Consensual; se le aplican las reglas de la compraventa (art. 1175) |
+| **Cesión de derechos** (art. 1614) | Una parte **transfiere a otra un derecho** | **Cedente**, **cesionario** y (si es un crédito) el **deudor cedido** | Reglas de la **compraventa** si hay precio, de la **permuta** si es por un bien, de la **donación** si es gratuita. **Forma escrita** (art. 1618). El deudor cedido queda obligado con el cesionario desde que se lo **notifica** |
+| **Locación de cosa** (art. 1187) | Una parte otorga el **uso y goce temporario** de una cosa a cambio de un **precio en dinero** | **Locador** / **locatario** | Se transmite el **uso y goce** de un **inmueble o mueble no fungible**, a cambio de **dinero**. Bilateral, oneroso, conmutativo, consensual, **tracto sucesivo**. Capacidad de **administración**. Plazos: ver abajo |
+| **Obra y servicios** (art. 1251) | Una persona, **actuando independientemente**, se obliga a realizar una **obra** o proveer un **servicio** mediante una **retribución** | **Contratista / prestador** y **comitente** | **Obra** = obligación de **resultado**; **servicio** = actividad **hacia** un resultado. Bilateral, consensual, conmutativo, oneroso, no formal. **No es contrato de trabajo**: no hay **subordinación** (el prestador elige los medios). Sistemas de precio: **unidad de medida, coste y costas, ajuste alzado** (se presume) u otro |
+| **Mandato** (art. 1319) | Una parte se obliga a realizar **actos jurídicos en interés de otra** | **Mandante** / **mandatario** | Para que **otro actúe por vos** (vender, cobrar, firmar). **Se presume oneroso**; **expreso o tácito**. **Con representación**: actúa **a nombre y por cuenta** del mandante. **Sin representación**: actúa **en nombre propio** pero en interés del mandante, que **no** queda obligado con el tercero (art. 1321). Mandato ≠ poder ≠ representación |
+| **Mutuo** (art. 1525) | Una parte entrega **cosas fungibles** (dinero) en propiedad y la otra devuelve **igual cantidad, especie y calidad** | **Mutuante** / **mutuario** | **Oneroso** salvo pacto en contrario (art. 1527) |
+| **Seña** (art. 1059) | Garantía de seriedad que se entrega con la oferta | — | Se presume **confirmatoria** (= anticipo del precio). Solo si se **pacta** el arrepentimiento: el que la dio **la pierde**; el que la recibió **devuelve el doble** |
+
+**Plazos y seña: qué cambió**
+
+| Tema | Libro | Vigente | Quién lo cambió |
+|---|---|---|---|
+| **Locación** (plazo) | Máx. 20 años vivienda / 50 otros; **mínimo 2 años** | Máximos iguales. **Sin plazo pactado**: **2 años** vivienda, **3 años** otros destinos (art. 1198). La Ley de Alquileres 27.551 (3 años) fue **derogada**; precio en **cualquier moneda** e índice (art. 1199); el locatario rescinde pagando el **10 %** del saldo (art. 1221) | **DNU 70/2023** (rige: el Senado lo rechazó, Diputados no) |
+| **Seña** | Garantía del acto; arrepentimiento solo si se pacta | **Igual** (art. 1059): se presume **confirmatoria**. A veces se distingue "civil = penitencial / comercial = confirmatoria": eso es de **Vélez y el Código de Comercio** | — (el libro ya está bien) |
+
 ## Para no confundir
 
 | Si te preguntan… | Es… | Porque… |
@@ -156,6 +178,15 @@ Permite que el patrimonio jurídico (créditos, derechos) circule igual que las 
 4. ¿Puede un franquiciante controlar la sociedad del franquiciado?
 5. ¿Una donación necesita aceptación? ¿Por qué?
 
+| Pregunta | Respuesta |
+|---|---|
+| **Mandato: ¿para qué situación?** | Cuando necesitás que **otro realice actos jurídicos por vos** (vender tu auto mientras estás afuera, firmar una escritura, cobrar). |
+| **Partes de la cesión de derechos** | **Cedente**, **cesionario** y el **deudor cedido** (si se cede un crédito) |
+| **¿Qué se transmite en la locación de cosa?** | El **uso y goce temporario** de una cosa (inmueble o mueble no fungible) a cambio de un **precio en dinero** |
+| **Elementos de la locación de servicios** | Sujetos (**prestador** y **comitente**) + capacidad + consentimiento + objeto (**actividad**) + causa (servicio a cambio de **precio cierto en dinero**). **Independencia** (≠ trabajo) |
+
+[Derecho](Categories/Derecho.base)
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -164,9 +195,9 @@ Permite que el patrimonio jurídico (créditos, derechos) circule igual que las 
 
 **Misma materia (Derecho)**
 
-- [Parcialito Derecho - Unidad 7 Contratos](Parcialito%20Derecho%20-%20Unidad%207%20Contratos.md) — parte general de la misma unidad: elementos, forma, clasificación y extinción.
-- [Derecho - Segundo Parcial - Resumen y banco de preguntas](Derecho%20-%20Segundo%20Parcial%20-%20Resumen%20y%20banco%20de%20preguntas.md) — su §4 tiene la tabla de contratos en particular del libro (compraventa, permuta, cesión, locación, obra, mandato, mutuo, seña) que se preguntó en el 2P.
-- [Derecho - U8 Defensa del Consumidor](Derecho%20-%20U8%20Defensa%20del%20Consumidor.md) — unidad siguiente: muchos de estos contratos son de consumo cuando una parte es destinatario final.
-- [Derecho - U9 Derecho Laboral](Derecho%20-%20U9%20Derecho%20Laboral.md) — el contrato de trabajo se distingue de obra, servicios y agencia por la **subordinación**.
+- [Derecho - U7 Contratos, parte general](Derecho%20-%20U7%20Contratos,%20parte%20general.md) — clase pasada de la misma unidad: elementos, forma, clasificación y extinción
+- [Derecho - U8 Defensa del Consumidor](Derecho%20-%20U8%20Defensa%20del%20Consumidor.md) — unidad siguiente: muchos de estos contratos son de consumo cuando una parte es destinatario final
+- [Derecho - U9 Derecho Laboral](Derecho%20-%20U9%20Derecho%20Laboral.md) — el contrato de trabajo se distingue de obra, servicios y agencia por la subordinación
+- [Derecho - TP grupal - Contratos Fluir](Derecho%20-%20TP%20grupal%20-%20Contratos%20Fluir.md) — contratos completos de agencia, servicios e influencer
 
 <!-- notas-relacionadas:fin -->

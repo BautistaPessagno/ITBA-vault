@@ -23,6 +23,7 @@ temas:
   - juicio político
   - ballotage
   - acefalía
+  - preguntas de repaso
 ---
 # El Derecho constitucional
 
@@ -45,8 +46,7 @@ Comprende:
 - La **delimitación** de facultades, competencias y atribuciones.
 - El **reconocimiento de los derechos personales y sociales esenciales**.
 
-Según su naturaleza es un **derecho fundamental** (ojo: esta es literalmente una pregunta del
-parcialito).
+Según su naturaleza es un **derecho fundamental**.
 
 ### Subdivisión — formal vs. material
 
@@ -252,9 +252,7 @@ en cuenta al dictarla.
 > [!bug] Errata del apunte de cátedra
 > El .docx de la cátedra escribe **"para nuestra prosperidad"**. El texto oficial dice
 > **"para nuestra posteridad"** (= las generaciones futuras). Verificado contra InfoLeg.
-> Importa porque hay una pregunta del compilado que pregunta qué objetivo **NO** figura en el
-> Preámbulo, y la respuesta es **"promover la prosperidad económica"** — justamente porque
-> *prosperidad* no está.
+> Por eso "promover la prosperidad económica" **no** es un objetivo del Preámbulo.
 
 ### Análisis cláusula por cláusula
 
@@ -274,9 +272,8 @@ en cuenta al dictarla.
 | **Invocando la protección de Dios, fuente de toda razón y justicia** | Se pide protección a Dios, **pero no significa que no haya libertad de culto** (art. 14) |
 | **Ordenamos, decretamos y establecemos la Constitución** | Facultades del Congreso como soberano y representante del pueblo; queda **aprobada** la CN |
 
-> [!warning] Trampa del parcialito
-> **"¿Qué pacto preexistente NO se menciona como antecedente histórico?"** → **Tratado de
-> Tucumán**. Los que **sí** están: Pilar, Benegas, Cuadrilátero, Pacto Federal, Protocolo de
+> [!warning] Los pactos preexistentes
+> El **Tratado de Tucumán no** es uno de ellos. Los que **sí** están: Pilar, Benegas, Cuadrilátero, Pacto Federal, Protocolo de
 > Palermo, Acuerdo de San Nicolás.
 
 ---
@@ -428,8 +425,7 @@ pudiendo **aumentar pero no disminuir** la base. Cada provincia tiene asegurado 
 > fracción que no baje de dieciséis mil quinientos"** (verificado en InfoLeg). El apunte de
 > cátedra dice **30.000**.
 >
-> **Para el parcialito: contestá lo que dice la cátedra (30.000/16.500)**, porque la pregunta
-> sale de ese apunte. Pero sabelo: el número constitucional es **33.000**. (En la práctica
+> El número constitucional es **33.000**. (En la práctica
 > ninguno de los dos se aplica: la cantidad de diputados está fijada por ley desde 1983 en
 > **257**.)
 
@@ -492,7 +488,7 @@ inmediatamente reemplazada por elección. La renuncia de un miembro debe ser **a
 todas las provincias. El Senado nombra un **presidente provisorio** que lo reemplaza en caso de
 ausencia del Vice, o incluso del Presidente en caso de **acefalía**.
 
-> [!tip] Diputados vs. Senadores — la tabla que hay que saber de memoria
+> [!tip] Diputados vs. Senadores
 > | | **Diputados** | **Senadores** |
 > |---|---|---|
 > | Representan a | El **pueblo** / habitantes | Las **provincias** (territorio) |
@@ -649,7 +645,7 @@ no sea remunerado.
 
 > [!tip] Los tratados: quién hace qué
 > El **PE los firma y concluye** (inc. 11); el **Congreso los aprueba o desecha** (art. 75 incs.
-> 22 y 24). Es una pregunta que aparece en las dos direcciones en el compilado.
+> 22 y 24).
 
 ### Participación en el proceso legislativo
 
@@ -665,9 +661,8 @@ Boletín Oficial. Comienza cuando el PE recibe el proyecto **sancionado** por el
 Si es aprobado, se convierte en **ley** y el Presidente debe **publicar su texto en el Boletín
 Oficial**. A partir de ese momento la ley adquiere **obligatoriedad y vigencia**.
 
-> [!important] Por qué "publicación en el Boletín Oficial" es la respuesta correcta
-> El compilado pregunta "¿qué se necesita para que una ley sea válida en Argentina?" → la
-> respuesta esperada es **publicación en el Boletín Oficial**, porque **sin publicación no hay
+> [!important] Qué se necesita para que una ley sea válida
+> La **publicación en el Boletín Oficial**, porque **sin publicación no hay
 > obligatoriedad**. Sanción (Congreso) → promulgación (PE) → **publicación** (vigencia).
 
 ### Relaciones con el Congreso
@@ -740,7 +735,7 @@ presentes** en sesión pública convocada al efecto. Uno de los jueces cumple el
 
 **Remoción:** solo por **Juicio Político**.
 
-**Funciones que caen en el parcialito:**
+**Funciones:**
 
 - **Máxima autoridad del PJ**, supervisa todo el sistema judicial.
 - **Último intérprete de la Constitución**: puede **declarar inconstitucional** una ley.
@@ -790,7 +785,45 @@ gobierno** (uno de los principios de la forma **republicana** del art. 1):
 
 ---
 
-## 15. Chequeo rápido de la unidad
+## 15. Los números y los poderes en una página
+
+| Dato | Valor |
+|---|---|
+| Última reforma constitucional | **1994** |
+| Estructura actual | Preámbulo + **129 artículos** + 17 disposiciones transitorias |
+| **Diputados**: edad / ciudadanía / duración / renovación | **25** años · **4** años · **4** años · **por mitades cada 2 años** |
+| **Senadores**: edad / ciudadanía / duración / renovación | **30** años · **6** años · **6** años · **un tercio cada 2 años** |
+| Senadores por distrito | **3** (2 la mayoría, 1 la primera minoría) → **72** en total |
+| **Presidente**: edad / ciudadanía / mandato | **30** años · **6** años · **4** años, **una** reelección inmediata |
+| Mandato presidencial **antes** de 1994 | **6 años, sin reelección** |
+| Sin ballotage si… | **>45 %**, o **≥40 % con más de 10 puntos** de diferencia |
+| Plazo de la segunda vuelta | **30 días** |
+| Promulgación tácita | **10 días** de silencio del PE |
+| Juicio político | Diputados **acusan** · Senado **juzga** · **2/3 de los presentes** en cada cámara |
+| Jueces — inamovilidad | Hasta los **75 años**; después, nuevo nombramiento por **5 años** |
+| Corte Suprema — acuerdo del Senado | **2/3 de los miembros presentes** |
+| Corte Suprema — requisitos | Abogado con **8 años** de ejercicio · 30 años · 6 años de ciudadanía |
+| Reforma de la CN (art. 30) | El Congreso declara la necesidad con **2/3**; reforma una **Convención** |
+
+| | **Legislativo** | **Ejecutivo** | **Judicial** |
+|---|---|---|---|
+| Órgano | **Congreso** bicameral | **Unipersonal**: el **Presidente** (art. 87) | CSJN + tribunales inferiores (art. 108) |
+| Rol | **Crea** las leyes | **Ejecuta** las leyes | **Controla** que se cumplan |
+| Función judicial propia | **Juicio político** | — | Control de constitucionalidad |
+| Remoción | — | **Juicio político** | CSJN: juicio político · inferiores: **jurado de enjuiciamiento** |
+
+> [!warning] Distinciones que se confunden
+> - **El Poder Ejecutivo es unipersonal**: el art. 87 lo pone en cabeza de "un ciudadano con el título de Presidente". El Vicepresidente no lo integra. La frase "jefe supremo de la Nación, jefe del gobierno y responsable político de la administración general del país" (art. 99 inc. 1) describe solo al PE.
+> - **Mandato presidencial**: antes de 1994, 6 años sin reelección; hoy, 4 años con una reelección inmediata.
+> - **Ballotage**: con menos del 40 % siempre hay segunda vuelta, sin importar la diferencia.
+> - **Reforma (art. 30)**: el Congreso **declara la necesidad** con 2/3; la reforma la hace una **Convención Constituyente**.
+> - **Declaración de Virginia** (1776, EE.UU.): derechos naturales inherentes. **Derechos del Hombre y del Ciudadano**: 1789, Francia.
+> - **Derechos patrimoniales y comerciales** son del constitucionalismo clásico; **gremios, familia, vivienda y seguridad social**, del social; **ambiente, consumidor y derecho internacional**, del actual.
+> - **Corte Suprema**: su rol en el PJ es ser la máxima autoridad; una de sus funciones es resolver conflictos entre provincias (art. 117).
+> - **Edad y ejercicio de los jueces**: primera instancia, 25 y 4; segunda, 30 y 6; Corte, 30 y 8, más 6 de ciudadanía.
+> - **El art. 14 habla de habitantes**, no de ciudadanos argentinos, y el art. 18 dice que **ningún** habitante puede ser penado sin juicio previo.
+
+## 16. Preguntas de repaso
 
 > [!question]- ¿Qué estudia el Derecho Constitucional?
 > La organización política del Estado y su funcionamiento. Es derecho **público** y, por su
@@ -822,7 +855,180 @@ gobierno** (uno de los principios de la forma **republicana** del art. 1):
 > Solo por **juicio político**: **Diputados acusa** (2/3 de presentes), **Senado juzga** (2/3 de
 > presentes).
 
----
+### Concepto
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué estudia el Derecho Constitucional? | **La organización política del Estado y su funcionamiento** |
+| ¿Cuál es el Derecho Constitucional según su naturaleza? | **Derecho fundamental** |
+| ¿Qué es el Derecho Constitucional formal? | **Derecho basado en una norma escrita** |
+| ¿Qué tipo de Derecho Constitucional se basa en la realidad social de un Estado y no en una norma escrita? | **Derecho Constitucional material** |
+| ¿Qué es la Constitución material? | **El sistema político real de un Estado** |
+| ¿Qué define la Constitución Nacional de un país? | **La organización del Estado y los derechos de los ciudadanos** |
+| ¿Qué documento establece los derechos y garantías de los ciudadanos? | **Constitución Nacional** |
+| ¿Qué tipo de normas se integran en la Constitución Nacional? | **Normas jurídicas fundamentales** |
+| ¿Qué elemento **no** se encuentra en una Constitución Nacional? | **Protocolo de enmiendas** |
+
+### Poder Constituyente y reforma
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuál es la competencia del Poder Constituyente? | **Organizar el Estado** |
+| ¿Qué se requiere para la reforma de una Constitución Nacional? | **Aprobación por ambas cámaras del Congreso con mayoría calificada** |
+| ¿Qué figura del Estado se creó en Argentina a partir de la reforma de 1994? | **Jefe de Gabinete de Ministros** |
+
+### Constitucionalismo clásico
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué define el Constitucionalismo? | **Un proceso para establecer una constitución con supremacía jurídica** |
+| ¿En qué siglo surgió el Constitucionalismo Clásico? | **Siglo XVIII** (fines) |
+| ¿Qué revoluciones marcaron el inicio del Constitucionalismo Clásico? | **Revolución Norteamericana y Revolución Francesa** |
+| ¿Qué buscaban las Revoluciones Norteamericana y Francesa? | **Limitar el abuso de poder y reconocer derechos** |
+| ¿Qué caracteriza al Constitucionalismo Clásico? | **División de poderes y reconocimiento de derechos** |
+| ¿Qué documento estableció que todas las personas tienen derechos naturales que les son inherentes? | **La Declaración de Virginia** |
+| ¿Qué documento se considera como el núcleo del Constitucionalismo Clásico? | **Constitución de Estados Unidos** |
+| ¿Qué derecho **no** se menciona en el constitucionalismo clásico? | **Derecho al bienestar general** |
+
+### Constitucionalismo social
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué es el Constitucionalismo Social? | **La etapa que interviene activamente para resolver desigualdades sociales** |
+| ¿Qué aspecto del Derecho Constitucional está dirigido a asegurar la justicia social? | **Constitucionalismo Social** |
+| ¿Cuál es uno de los objetivos del Constitucionalismo Social? | **Promover la igualdad de oportunidades** |
+| ¿Qué se busca con el Estado Benefactor? | **Fomentar la igualdad de oportunidades y equilibrio económico** |
+| ¿Qué derechos se reconocen en el Constitucionalismo Social? | **Derechos gremiales, asociativos, de la familia, etc.** |
+| ¿Qué derecho **no** es considerado en el Constitucionalismo Social? | **Derecho a la propiedad** |
+| ¿Qué **no** está incluido en el Constitucionalismo Social? | **Derechos comerciales** |
+
+### Constitucionalismo actual
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué caracteriza al Constitucionalismo Contemporáneo? | **Incorporación de derechos ambientales** |
+| ¿Qué caracteriza al constitucionalismo contemporáneo o actual? | **Incorporación de derechos internacionales** |
+| ¿Qué se destaca en el Constitucionalismo Actual? | **Reconocimiento de normas de derecho internacional** |
+| ¿Qué derecho es promovido / exclusivo del constitucionalismo actual? | **Derecho a la protección del medio ambiente** |
+| ¿Cuál es uno de los derechos garantizados en el Constitucionalismo Actual? | **Derechos del consumidor** |
+
+### Estado de derecho
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué es un Estado de Derecho? | **Un modelo ordenado por leyes escritas y una constitución** |
+| ¿Cómo deben ser las decisiones de los órganos de gobierno en un Estado de derecho? | **Están sujetas a procedimientos regulados por ley y respeto a los derechos fundamentales** |
+| ¿Qué principio fundamental rige el Estado de derecho según el texto? | **Las autoridades están sujetas a normas jurídicas escritas** |
+| ¿Qué garantiza el Estado de derecho? | **La supremacía de la Constitución** |
+
+### Preámbulo
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué documento encabeza la CN y expresa las motivaciones y valores? | **Preámbulo** |
+| ¿Qué representa el Preámbulo de una Constitución Nacional? | **Los objetivos y valores al redactar la Constitución** |
+| ¿Cuál es el objetivo principal del Congreso General Constituyente según el Preámbulo? | **Sancionar la Constitución del país** |
+| ¿Cuál es uno de los objetivos del Preámbulo de la CN? | **Consolidar la paz interior** |
+| ¿Qué se busca afianzar según el Preámbulo de la CN? | **La justicia** |
+| ¿A quiénes se aplican los objetivos de la CN según el Preámbulo? | **A todos los hombres del mundo que quieran habitar en el suelo argentino** |
+| ¿Qué pacto preexistente **no** se menciona como antecedente histórico? | **Tratado de Tucumán** |
+| ¿Qué objetivo **no** se menciona en el Preámbulo de la CN? | **Promover la prosperidad económica** |
+
+### Supremacía y control de constitucionalidad
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué establece la Supremacía Constitucional? | **Que la Constitución prevalece sobre todas las demás normas** |
+| ¿Qué institución se utiliza para verificar que las normas se ajusten a la Constitución? | **Control de constitucionalidad** |
+| ¿Qué se requiere para el control de constitucionalidad en Argentina? | **Causa judicial, petición de parte e interés legítimo** |
+| ¿Qué requisito es necesario para solicitar el control de constitucionalidad en Argentina? | **Interés legítimo** |
+| ¿Qué órgano puede revisar la constitucionalidad de una ley en Argentina? | **La Corte Suprema de Justicia** |
+| ¿Qué hace el Poder Judicial en el marco del control de constitucionalidad? | **Declara leyes inconstitucionales** |
+
+### El Congreso como órgano
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cómo está compuesto el Congreso Nacional? | **Por dos cámaras: Senado y Cámara de Diputados** |
+| ¿Qué caracteriza el Bicameralismo? | **Dos cámaras que sesionan en forma separada** |
+
+### Funciones y atribuciones del Congreso
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué atribuciones tiene el Poder Legislativo? | **Elaborar y sancionar leyes** |
+| ¿Qué hace el Poder Legislativo en el proceso de creación de leyes? | **Redacta y aprueba leyes** |
+| ¿Qué hace el Poder Legislativo al tratar un proyecto de ley? | **Evalúa y modifica el proyecto antes de la promulgación** |
+| ¿Cuál es una de las atribuciones del Congreso Nacional en Argentina? | **Aprobar leyes y reformas** |
+| ¿Qué **no** es una función del Poder Legislativo? | **Ejecutar leyes** |
+| ¿Qué se necesita para que una ley sea válida en Argentina? | **Publicación en el boletín oficial** |
+
+### Cámara de Diputados
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué característica tiene la Cámara de Diputados? | **Se elige por sufragio directo** |
+| ¿Cuál es la función principal de la Cámara de Diputados? | **Elaborar y sancionar leyes** |
+| ¿Qué requiere una persona para postularse como diputado? | **Tener 25 años, ser nativo o residente de la provincia, y 4 años de ciudadanía** |
+| ¿Qué **no** es un requisito para ser elegido Diputado en Argentina? | **Poseer estudios completos** |
+
+### Cámara de Senadores
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuál es una característica de la Cámara de Senadores? | **Representa a las provincias** |
+| ¿Qué característica tiene la Cámara de Senadores en Argentina? | **Está compuesta por 72 senadores** |
+| ¿Qué requisitos deben cumplir los senadores de Argentina? | **Tener 30 años, 6 años de ciudadanía y ser nativo de la provincia** |
+| ¿Cuál es la duración del mandato de un senador? | **6 años** |
+| ¿Qué atribución tiene el Senado en el proceso legislativo? | **Aprobar leyes ordinarias** |
+| ¿Qué rol cumple el Vicepresidente en el Senado? | **Presidir el Senado** |
+
+### Poder Ejecutivo
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuál es el Poder Ejecutivo en Argentina? | **El órgano encargado de la administración general del país** |
+| ¿Cuál es el periodo de duración del mandato presidencial en Argentina? | **4 años** |
+| ¿Qué establecía la CN sobre la duración del mandato del Presidente **antes de la reforma de 1994**? | **6 años sin reelección** |
+| ¿Qué mecanismo se usa para elegir al presidente si ningún candidato obtiene más del 45% en primera vuelta? | **Doble vuelta o Ballotage** |
+| ¿Cuál es una función del Poder Ejecutivo? | **Nombrar a los magistrados de la Corte Suprema** |
+| ¿Qué función tiene el Poder Ejecutivo en relación con los tratados internacionales? | **Firmarlos y concluirlos** |
+| ¿Qué atribución tiene el presidente en relación con el Poder Legislativo? | **Puede convocar a sesiones extraordinarias** |
+| ¿Qué requiere la participación del presidente en el proceso legislativo? | **Publicar el proyecto en el Boletín Oficial** |
+| ¿Qué debe hacer el presidente si no puede ejercer el cargo? | **El Vicepresidente ejercerá el cargo** |
+| ¿Qué poder **no** es atribuido al Presidente de la Nación? | **Administrar el presupuesto del Congreso** |
+
+### Poder Judicial
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cuál es una atribución del Poder Judicial? | **Administrar justicia** |
+| ¿Qué función **no** realiza el Poder Judicial? | **Elaborar leyes** |
+| ¿Qué órgano del Poder Judicial es el máximo en Argentina? | **Corte Suprema de Justicia** |
+| ¿Cuál es el rol de la Corte Suprema de Justicia en el Poder Judicial? | **Actuar como la máxima autoridad del PJ y supervisar todo el sistema judicial** |
+| ¿Qué función tiene la Corte Suprema de Justicia? | **Resolver conflictos entre provincias** |
+| ¿Qué garantiza la inamovilidad de los jueces? | **Su estabilidad en el cargo mientras mantengan buena conducta** |
+| ¿Qué requisitos deben cumplir los jueces de tribunales inferiores para ser designados? | **Tener 25 años de edad y 4 años de ejercicio profesional** |
+
+### Derechos y garantías
+
+| Pregunta | Respuesta |
+|---|---|
+| "**Ningún** habitante de la Nación puede ser penado sin juicio previo fundado en ley anterior al hecho del proceso" | **VERDADERO** (art. 18) |
+| "**Todo** habitante de la Nación puede ser penado sin juicio previo…" | **FALSO** |
+| "El art. 14 indica que todos los **habitantes** gozan de… entrar, permanecer, transitar y salir del territorio argentino" | **SÍ / correcto** |
+| "El art. 14 indica que todos los **ciudadanos argentinos** gozan de…" | **NO** — el art. 14 habla de **habitantes**, no de ciudadanos |
+| ¿Para que un habitante sea privado de su propiedad privada? | **Sentencia fundada en ley** o **expropiación** por causa de utilidad pública, calificada por ley y **previamente indemnizada** (art. 17) |
+| Gobierno digital | Medios digitales para la **publicidad de los actos de gobierno** → mayor transparencia |
+
+### Atribuciones
+
+| Pregunta | Respuesta |
+|---|---|
+| Atribuciones del **Poder Ejecutivo** | Es **jefe supremo de la Nación, jefe de gobierno y responsable político de la administración** · **participa de la formación de las leyes** (las promulga y publica) · es **comandante en jefe** de las fuerzas armadas · **nombra a los magistrados de la Corte Suprema con acuerdo del Senado** · concede **jubilaciones, retiros y pensiones** · **indulta o conmuta penas** federales · **declara el estado de sitio** · nombra y remueve **embajadores** con acuerdo del Senado |
+| Atribuciones del **Congreso** | **Legislar en materia aduanera** · **dictar los códigos de fondo** (civil, comercial, penal, de minería, del trabajo y seguridad social) · **arreglar el pago de la deuda** interior y exterior · **establecer y reglamentar un banco federal** con facultad de emitir moneda · disponer del uso de las **tierras de propiedad nacional** · **aprobar o desechar tratados** · **crear tribunales inferiores** |
+| ¿Quién firma los tratados y quién los aprueba? | El **PE** los concluye y firma (art. 99 inc. 11); el **Congreso** los aprueba o desecha (art. 75 incs. 22 y 24) |
+| ¿Qué hace falta para que una ley sea válida en Argentina? | La **publicación en el Boletín Oficial** — sin publicación no hay obligatoriedad |
 
 [Derecho](Categories/Derecho.base)
 
@@ -839,11 +1045,5 @@ gobierno** (uno de los principios de la forma **republicana** del art. 1):
 - [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — la unidad siguiente; los
   **derechos individuales** que la CN reconoce (arts. 14 a 19) son los que el CCyCN reglamenta
   al definir persona, capacidad y responsabilidad.
-- [Parcialito Derecho - Unidad 2 Constitucional](Parcialito%20Derecho%20-%20Unidad%202%20Constitucional.md) — el repaso con las preguntas de los
-  compilados, ordenadas por tema y con las respuestas verificadas.
-
-- [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
-  entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
-  preguntas.
 
 <!-- notas-relacionadas:fin -->

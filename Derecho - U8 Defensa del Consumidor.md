@@ -28,6 +28,9 @@ temas:
   - contratos de consumo
   - orden público
   - in dubio pro consumidor
+  - garantía legal
+  - cláusulas abusivas
+  - responsabilidad solidaria
 ---
 # Derecho - U8 Defensa del Consumidor
 
@@ -44,8 +47,8 @@ redacta el contrato) y el **consumidor** (profano, que adhiere) hay una **asimet
 estructural**. La ley no busca igualdad formal sino **compensar esa desigualdad**. Por eso
 el principio rector es **in dubio pro consumidor** (art. 3 y art. 37).
 
-Esta nota cubre los cinco temas pedidos: **sujetos** (la relación de consumo),
-**consumidor**, **proveedor**, **oferta** y **publicidad**.
+Esta nota cubre **sujetos** (la relación de consumo), **consumidor**, **proveedor**, **oferta**,
+**publicidad**, **garantía**, **cláusulas abusivas** y **responsabilidad solidaria**.
 
 > [!info] De dónde sale esta nota
 > El texto que dio la cátedra (`defensa del consumidor.doc`) es una copia de Infoleg de
@@ -53,13 +56,10 @@ Esta nota cubre los cinco temas pedidos: **sujetos** (la relación de consumo),
 > posteriores. Lo verifiqué contra el **texto actualizado de Infoleg** (consultado el
 > 7/10/2026). Las diferencias que importan para estos temas están marcadas con
 > `[!warning]` y resumidas en la tabla de abajo.
->
-> El número de unidad (U8) lo tomé del cronograma del 2C: es la unidad de esta semana.
-> Si la cátedra la numera distinto, renombrar la nota.
 
 ---
 
-## ⚠️ Lo que cambió desde el texto de la cátedra
+## Lo que cambió desde el texto de la cátedra
 
 | Artículo | Texto de la cátedra (2008) | Texto vigente | Quién lo cambió |
 |---|---|---|---|
@@ -70,8 +70,8 @@ Esta nota cubre los cinco temas pedidos: **sujetos** (la relación de consumo),
 | **47 b** (multa) | $100 a $5.000.000 | De **0,5 a 2.100 Canastas Básicas Totales** (Hogar tipo 3, INDEC) | **Ley 27.701** (2022) |
 | **52 bis** (daño punitivo) | Tope = máximo del art. 47 b ($5.000.000) | El tope sigue atado al art. 47 b, así que hoy es **2.100 CBT** | Indirecto, por la 27.701 |
 
-> [!tip] La trampa número uno
-> Si en clase alguien cita el art. 1 con el *"expuesto a una relación de consumo"*, está
+> [!tip] El consumidor "expuesto" ya no está
+> Si alguien cita el art. 1 con el *"expuesto a una relación de consumo"*, está
 > leyendo el texto viejo. Esa frase **ya no está en la LDC**. La figura sobrevive
 > parcialmente en el **art. 1096 CCyCN**, solo para **prácticas comerciales** (ver debate 1).
 
@@ -332,7 +332,7 @@ prohibida. Eso está en el **CCyCN** y en la norma de **Lealtad Comercial**:
 
 ---
 
-## 7. Puntos de debate para la clase
+## 7. Puntos de debate
 
 > [!question] 1. ¿Fue un error sacar al "consumidor expuesto"?
 > **A favor de sacarlo**: la frase "de cualquier manera expuesto" era tan amplia que
@@ -382,7 +382,64 @@ prohibida. Eso está en el **CCyCN** y en la norma de **Lealtad Comercial**:
 
 ---
 
-## 8. Los 5 minutos antes de entrar
+## 8. Garantía legal (arts. 11 a 17)
+
+| Regla | Artículo |
+|---|---|
+| Cubre **cosas muebles no consumibles** (de consumo durable) contra **defectos o vicios de cualquier índole**, aunque fueran **ostensibles** al contratar, si afectan la **identidad** entre lo ofrecido y lo entregado o el **correcto funcionamiento** | 11 |
+| Beneficiarios: el **consumidor y los sucesivos adquirentes** | 11 |
+| **6 meses** para **nuevos**, **3 meses** para **usados**, desde la **entrega**; las partes pueden pactar **más**, **nunca menos** | 11 |
+| Si hay que llevar la cosa a fábrica o taller: **el transporte lo hace el responsable de la garantía**, y paga **flete, seguros y demás gastos** | 11 |
+| Fabricantes, importadores y vendedores aseguran **servicio técnico** y **repuestos** | 12 |
+| Productores, importadores, distribuidores y vendedores son **solidariamente responsables** de la garantía | 13 |
+| El tiempo sin poder usar la cosa por la reparación **prolonga** la garantía | 16 |
+| Si la reparación no sirve, el consumidor elige: **cambio** por otra igual, **devolución** con reintegro de lo pagado, o **quita** proporcional del precio; más **daños** | 17 |
+
+## 9. Cláusulas abusivas (art. 37) y responsabilidad solidaria (art. 40)
+
+Sin perjuicio de la validez del contrato, **se tienen por no convenidas** las cláusulas que:
+
+a) **desnaturalicen las obligaciones** o **limiten la responsabilidad** por daños;
+b) importen **renuncia o restricción de los derechos del consumidor** o **amplíen los derechos
+de la otra parte**;
+c) **inviertan la carga de la prueba** en perjuicio del consumidor.
+
+Interpretación **más favorable al consumidor**; en la duda sobre su obligación, **la menos
+gravosa**. Y como la ley es de **orden público** (art. 65), **la conformidad del consumidor no
+las salva**.
+
+### Responsabilidad solidaria
+
+Si el daño viene del **vicio o riesgo** de la cosa o del servicio, responden **el productor, el
+fabricante, el importador, el distribuidor, el proveedor, el vendedor y quien puso su marca**
+(el transportista, por los daños a la cosa en el transporte). Es solidaria **entre los
+proveedores**, no "entre el consumidor y el proveedor". Se libera solo quien
+demuestra que **la causa del daño le fue ajena**.
+
+## 10. Casos: ¿puedo reclamar por la 24.240?
+
+1. ¿Sos **destinatario final**? (lo usás vos, no lo **reintegrás** a la cadena productiva)
+2. ¿El otro es **proveedor** profesional? (y **no** un profesional liberal con **título y
+   matrícula**)
+3. ¿Es una **cosa mueble durable** y estás dentro del **plazo de garantía**?
+
+| Pregunta | Respuesta |
+|---|---|
+| **Filtros de agua: la mitad de los pre-filtros vienen fallados**. ¿24.240? | **No**: los compra para **armar y vender** filtros → los **reintegra** al proceso productivo → no es destinatario final. Reclama por el CCyCN (vicios ocultos, art. 1051) |
+| **100 discos rígidos para armar computadoras, 10 fallados** | **No**, mismo motivo |
+| **Librería compra una computadora para la contabilidad; se rompe a los 3 meses** | **Sí** es consumidora (uso propio, no la revende). **Nueva**: dentro de los 6 meses → reclama. **Usada**: se le venció la garantía legal de 3 meses (salvo que hayan pactado más) |
+| **TV con garantía firmada de 1 mes, se rompe a los 2** | La cláusula es **abusiva** (restringe un derecho del consumidor, art. 37 b) y la ley es de **orden público** → se tiene **por no convenida**. Rige la garantía **legal de 6 meses** → reparación, cambio o devolución (arts. 11 y 17) |
+| **Defina consumidor** | Persona **física o jurídica** que **adquiere o utiliza** bienes o servicios, **gratis u onerosamente**, como **destinatario final**, en beneficio propio o de su grupo familiar o social (art. 1). + el **equiparado**. |
+| **Defina proveedor** | Persona física o jurídica, **pública o privada**, que desarrolla **de manera profesional, aun ocasionalmente**, producción, montaje, creación, construcción, transformación, importación, concesión de marca, distribución y comercialización de bienes y servicios para consumidores (art. 2). Excluye a los **profesionales liberales** con título y matrícula, salvo su publicidad |
+| **Defina relación de consumo** | **Vínculo jurídico entre proveedor y consumidor** (art. 3). Supone desigualdad → libertad de negociación limitada, presunciones a favor del consumidor, duda → a su favor |
+| Tu **contador** olvidó presentar bienes personales y te multaron: ¿reclamás por la 24.240? | **No**: es un profesional liberal con título y matrícula. Va por el CCyCN y el Consejo Profesional |
+| Con la **conformidad del consumidor**, ¿el proveedor puede poner cláusulas abusivas? | **No**: la ley es de orden público (art. 65) |
+| ¿Hay solidaridad **entre consumidor y proveedor**? | **No**: es entre los integrantes de la cadena (art. 40) |
+| ¿La 24.240 protege solo a los nacionales? | **No**: el art. 8 bis prohíbe tratar distinto a los extranjeros |
+| Plazo de garantía de productos **nuevos** y **usados** | **6 meses** y **3 meses** desde la entrega |
+| Si hay que llevar la cosa a un taller, ¿quién paga el transporte? | **El responsable de la garantía** |
+
+## 11. En pocas líneas
 
 - **Relación de consumo** (art. 3) es más amplia que el contrato. Duda → **a favor del
   consumidor**.
@@ -422,7 +479,7 @@ prohibida. Eso está en el **CCyCN** y en la norma de **Lealtad Comercial**:
 **Misma materia (Derecho)**
 
 - [El Derecho constitucional](El%20Derecho%20constitucional.md) — el **art. 42 CN** (derechos de tercera generación) es la base de toda esta ley.
-- [Parcialito Derecho - Unidad 7 Contratos](Parcialito%20Derecho%20-%20Unidad%207%20Contratos.md) — **oferta y aceptación** y **contratos por adhesión**: la LDC da vuelta la regla de la oferta al público del CCyCN y agrega las cláusulas abusivas del art. 37.
+- [Derecho - U7 Contratos, parte general](Derecho%20-%20U7%20Contratos,%20parte%20general.md) — **oferta y aceptación** y **contratos por adhesión**: la LDC da vuelta la regla de la oferta al público del CCyCN y agrega las cláusulas abusivas del art. 37.
 - [Derecho - Casos de Marcas y Patentes](Derecho%20-%20Casos%20de%20Marcas%20y%20Patentes.md) — *Buquebus* es un caso de **publicidad comparativa**, el mismo tema que hoy regulan el DNU 274/2019 y el art. 1101 CCyCN.
 - [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — **persona humana y jurídica** (quién puede ser consumidor) y la **responsabilidad civil** sobre la que se monta el régimen de daños del art. 40 LDC.
 

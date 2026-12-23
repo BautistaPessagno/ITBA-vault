@@ -221,20 +221,11 @@ En septiembre de 2026, Lola Latorre lanzó **Sorbo**, una bebida de electrolitos
 
 ---
 
-## 9. Pendientes
-
-- [ ] Que el grupo apruebe la idea y el nombre
-- [ ] Buscar "Fluir" en el INPI y en NIC Argentina (si está tomado, cambiar el nombre)
-- [ ] Repartir los puntos y reescribir cada uno con palabras propias
-- [x] Borrador de contratos (social, laboral, términos y condiciones, agencia, influencer): [Derecho - TP grupal - Contratos Fluir](Derecho%20-%20TP%20grupal%20-%20Contratos%20Fluir.md). Falta completar datos y reescribir
-- [ ] Verificar los incisos del art. 10 del DNU 274/2019
-- [ ] Armar las diapositivas (Kahoot opcional)
-- [ ] **Mié 11/11:** enviar la presentación a la cátedra
-- [ ] Ensayar el oral: cada uno tiene que poder explicar cualquier parte
+## 9. Fuentes
 
 **Fuentes del caso Sorbo/Rhode:** Fashion Times, Revista Ocio, Ciudad.com e Infoveloz (septiembre de 2026).
 
-Plan y fechas: [Derecho - TP grupal - TODO](Derecho%20-%20TP%20grupal%20-%20TODO.md). Consigna y rúbrica: `_Material/derecho/TP/`.
+Consigna y rúbrica: archivadas en `Pasados/A4C1/Derecho/TP/`.
 
 [Derecho.base](Categories/Derecho.base)
 
@@ -246,9 +237,8 @@ Plan y fechas: [Derecho - TP grupal - TODO](Derecho%20-%20TP%20grupal%20-%20TODO
 
 **Misma materia (Derecho)**
 
-- [Derecho - TP grupal - TODO](Derecho%20-%20TP%20grupal%20-%20TODO.md) — plan, fechas y reparto de este mismo TP
 - [Derecho - TP grupal - Contratos Fluir](Derecho%20-%20TP%20grupal%20-%20Contratos%20Fluir.md) — los contratos completos que se citan en los puntos 2, 5, 6 y 7
-- [Derecho - Segundo Parcial - Resumen y banco de preguntas](Derecho%20-%20Segundo%20Parcial%20-%20Resumen%20y%20banco%20de%20preguntas.md) — cuadro de tipos societarios (U6) usado en la forma jurídica
+- [Derecho - U6 Sociedades](Derecho%20-%20U6%20Sociedades.md) — cuadro de tipos societarios, usado en la forma jurídica
 - [Derecho - U5 Propiedad Intelectual, Marcas y Patentes](Derecho%20-%20U5%20Propiedad%20Intelectual,%20Marcas%20y%20Patentes.md) — sistema atributivo, duración y oposición de marcas, y derechos de autor
 - [Derecho - Casos de Marcas y Patentes](Derecho%20-%20Casos%20de%20Marcas%20y%20Patentes.md) — caso Botox (marca notoria y dilución), la jurisprudencia de la problemática
 - [Derecho - U7 Contratos en particular](Derecho%20-%20U7%20Contratos%20en%20particular.md) — locación, obra y servicios, suministro: los contratos clave

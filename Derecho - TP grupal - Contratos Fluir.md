@@ -329,7 +329,7 @@ Las partes se someten a los tribunales ordinarios de la Ciudad Autónoma de Buen
 **Misma materia (Derecho)**
 
 - [Derecho - TP grupal - Contenido](Derecho%20-%20TP%20grupal%20-%20Contenido.md) — el TP al que pertenecen estos contratos (puntos 2, 5, 6 y 7 y la solución de la problemática)
-- [Derecho - Segundo Parcial - Resumen y banco de preguntas](Derecho%20-%20Segundo%20Parcial%20-%20Resumen%20y%20banco%20de%20preguntas.md) — tipos societarios y contenido del contrato social (U6)
+- [Derecho - U6 Sociedades](Derecho%20-%20U6%20Sociedades.md) — tipos societarios y contenido del contrato social
 - [Derecho - U7 Contratos en particular](Derecho%20-%20U7%20Contratos%20en%20particular.md) — obra y servicios (art. 1251), base del contrato con la agencia
 - [Derecho - U8 Defensa del Consumidor](Derecho%20-%20U8%20Defensa%20del%20Consumidor.md) — información, publicidad, revocación y art. 40, usados en los términos y condiciones
 - [Derecho - U9 Derecho Laboral](Derecho%20-%20U9%20Derecho%20Laboral.md) — período de prueba y presunción del art. 23, usados en el contrato de trabajo y en los vínculos independientes

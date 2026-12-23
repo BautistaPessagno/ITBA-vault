@@ -25,6 +25,10 @@ temas:
   - concurso preventivo
   - quiebra
   - cesación de pagos
+  - historia del derecho comercial
+  - lex mercatoria
+  - acto de comercio
+  - codificación
 ---
 # Derecho - U4 Fondo de Comercio, Seguros, Bolsa y Concursos
 
@@ -34,16 +38,174 @@ Unidad 4 = **derecho comercial en acción**. Arranca con las definiciones básic
 (comercio, empresa, empresario) y después recorre cinco institutos que no tienen mucho
 que ver entre sí salvo que todos son *herramientas del tráfico mercantil*:
 
+Antes de todo eso, la [historia del derecho comercial](#0.%20Origen%20y%20evolución%20del%20derecho%20comercial), que explica por qué es una rama aparte.
+
 1. **Fondo de comercio** y su transferencia (ley 11.867) — el bloque más pesado.
 2. **Seguros** (ley 17.418) — póliza, prima, siniestro.
 3. **Bolsa y mercado de valores** — dónde se juntan empresas y ahorristas.
 4. **Títulos de crédito** — cheque y obligaciones negociables.
 5. **Concursos y quiebras** (LCQ 24.522) — qué pasa cuando el deudor no puede pagar.
 
-> [!tip] Qué entra en el tercer parcialito
-> Solo el **texto de introducción al derecho comercial** (origen y evolución) y la
-> **transferencia de fondo de comercio**. El repaso enfocado está en
-> [Parcialito Derecho - Tercer Parcialito](Parcialito%20Derecho%20-%20Tercer%20Parcialito.md). Esta nota es la teoría completa de la unidad.
+---
+
+## 0. Origen y evolución del derecho comercial
+
+Texto de cátedra tomado del *Manual de Derecho Comercial I* de Sebastián Sánchez Cannavó (Edunpaz, 2017).
+
+### 0.1 Conceptos
+
+| Concepto | Definición del texto |
+|---|---|
+| **Economía** | El conjunto de actividades destinadas a la **producción y al consumo** de bienes propios para satisfacer las necesidades del hombre. |
+| **Trueque** | La **forma más antigua de comercio**. Aparece en cuanto los hombres se agrupan y necesitan intercambiar lo que les sobra por lo que les falta. |
+| **Comercio** | Por esencia, **intermediación en los cambios**. Es una **actividad natural del hombre en cuanto ser social**. |
+| **Normas jurídicas** | Normas de conducta **impuestas por el Estado** con carácter necesario para regir las relaciones de los hombres en su vida social. |
+| **Derecho comercial** | El **conjunto de normas jurídicas que regula la materia comercial**. |
+| **Materia de comercio** | Todo elemento de hecho perteneciente al comercio: sus **negocios, objetos y sujetos**. |
+
+> [!important] La idea que atraviesa todo el texto
+> **La noción económica de comercio NO basta para delimitar la materia comercial.** El derecho
+> comercial regula las relaciones surgidas del comercio **y además** otras actividades que no
+> son comercio pero que la ley declara mercantiles por su **afinidad** con las operaciones
+> comerciales. Por eso el concepto **jurídico** y el **económico** no coinciden.
+
+### 0.2 Línea de tiempo
+
+> [!bug] Alta y Baja Edad Media están invertidas en el apunte de cátedra
+> El apunte llama "Baja" a la etapa de feudalización y "Alta" a la del florecimiento de las ciudades italianas. La periodización estándar es al revés: **Alta = s. V a X**, **Baja = s. XI a XV**. Acá van con el nombre estándar.
+
+#### Antigüedad — no hubo derecho mercantil
+
+- Había transacciones comerciales corrientes, pero **no una rama autónoma**.
+- **Código de Hammurabi** (que el texto fecha 2080 a.C.): preceptos sobre **préstamo con
+  interés**, **contrato de depósito** y **contrato de comisión**.
+- **Derecho griego**: disposiciones aisladas, sobre todo de **derecho marítimo**.
+- Es posible que haya existido un derecho comercial **consuetudinario, no escrito**, pero no se
+  pueden inferir su extensión ni su contenido.
+
+#### Roma — igual que la Antigüedad
+
+- Los romanos **no sistematizaron** el conjunto de normas aplicables al comercio.
+- Hubo **regulaciones fragmentarias**, generalmente sobre **comercio marítimo**.
+- **No** hubo un ordenamiento sistemático de las relaciones mercantiles.
+
+#### Alta Edad Media: la caída (s. V a X)
+
+- La **desaparición de una autoridad imperial fuerte** tras la caída de Roma provoca un período
+  de **desintegración política**.
+- **Migración de las ciudades hacia el campo** → se establece el **sistema económico feudal**.
+- Los caminos quedan **intransitables por los bandoleros** durante mil años.
+
+#### Baja Edad Media y vísperas del Renacimiento: el nacimiento (s. XI a XV)
+
+**Notable florecimiento del comercio**, impulsado por las ciudades italianas de
+**Génova, Venecia, Pisa y Florencia**, que sirven de **puente** en las expediciones a Oriente.
+
+Qué pasa como consecuencia:
+
+| Fenómeno | Qué produjo |
+|---|---|
+| **Celeridad de las operaciones + ferias y mercados + práctica reiterada de ciertos actos** | Nacen **usos y costumbres** → necesidad de una **reglamentación especial** |
+| **Legislación estatutaria** + **jurisdicción consular** (jueces especiales para pleitos mercantiles) | Suplen la insuficiencia del derecho privado y judicial común → **nace y se afirma el derecho comercial como derecho autónomo** |
+| **Riesgos abismales** de las expediciones (ningún patrimonio individual podía afrontarlos) | Unen capitales y toman la idea de **persona jurídica** → nace el **derecho societario** |
+| **Rutas peligrosísimas** (no se podía trasladar el metálico) | Se cursan **letras** a los pares de otras ciudades para que allí acepten la obligación → nacen los **títulos circulatorios** (hoy: títulos de crédito) |
+| **Enriquecimiento de los comerciantes** | Se vuelven la **"clase dominante"** en las ciudades-Estado italianas, aunque formalmente hubiera un príncipe |
+
+> [!note] Bancarrota y persona jurídica
+> **Bancarrota.** En la Edad Media tener dónde sentarse era símbolo de poder: los reyes tenían
+> **trono**, los obispos **cátedra** (de ahí *catedral*), y los ricos comerciantes el derecho a
+> sentarse en **bancas**. Al comerciante que no cumplía sus obligaciones se lo **fulminaba como
+> manzana podrida**: se le **rompía la banca** — la ***banca rota***, la **bancarrota** — como
+> símbolo de expulsión del clan. Si no cumplía con la totalidad, le esperaba **el destino de los
+> criminales: la mazmorra ducal**.
+>
+> **Persona jurídica.** El requisito para crearla es que surja como una **entidad independiente
+> y distinta de los miembros** que la forman, y que el **Estado** le reconozca derechos y
+> obligaciones.
+
+#### Lex mercatoria
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Dónde nació? | En la **Edad Media**, **en las ferias**. |
+| ¿De qué estaba formada? | De los propios **usos y costumbres de los comerciantes**. |
+| ¿Para qué? | Regir las relaciones entre comerciantes **de modo uniforme**, por aplicación **obligatoria** de esos usos. |
+| ¿Qué era? | El **derecho de los contratos**, aplicado **independientemente de la ley del lugar y de la ley personal** de los partícipes, que quedaban **en situación de igualdad**. |
+
+#### Carácter originario del derecho comercial
+
+> **Consuetudinario, profesional y corporativo.**
+
+- Se aplicaba **únicamente a la clase de los comerciantes** — carácter **esencialmente profesional**.
+- Los estatutos y la competencia de los jueces **no se extendían a quienes no formaban parte de
+  las corporaciones de mercaderes**.
+- **Pero poco a poco** las legislaciones fueron sometiendo institutos como la **letra de cambio**
+  y los **seguros**, en los que intervenían **no comerciantes** que, por los **actos** realizados,
+  igual quedaban **sujetos a la jurisdicción mercantil**.
+
+#### Modernidad — los grandes Estados monárquicos
+
+> [!important] Monarquías y fuentes
+> Al formarse los grandes Estados monárquicos **se acrecienta la autoridad legislativa oficial**
+> y eso trae **la DISMINUCIÓN de la productividad de las fuentes** que habían dado nacimiento a
+> aquel derecho (la costumbre, los estatutos corporativos).
+
+| País | Norma |
+|---|---|
+| **Francia** | Bajo **Luis XIV**, por iniciativa de **Colbert**: ordenanza de **1673** (comercio **terrestre**) y de **1681** (comercio **marítimo**). |
+| **España** | **Felipe V** da fuerza de ley general en **1737** a las **ordenanzas de los comerciantes de Bilbao**, que llegaron a ser el código de comercio **de España y de nuestras tierras**. |
+
+#### Edad Contemporánea — la codificación
+
+**Francia, Código de Comercio de 1807** — inicia la codificación del derecho comercial
+**separadamente** del civil, y es la **fuente de la codificación mercantil continental**.
+
+| | **Código Civil francés (1804)** | **Código de Comercio francés (1807)** |
+|---|---|---|
+| Relación con el pasado | **Rompió** con el pasado | **Se inspiró en él** (en las ordenanzas de Colbert) |
+| Principios | **Libertad, igualdad, fraternidad** (los de la Revolución) | Mantuvo el ordenamiento jurídico-mercantil de las ordenanzas de **Colbert / Luis XIV** |
+| Alcance | Rige **todo lo no regulado** por el Código de Comercio | Es una **excepción** a la normativa del Código Civil |
+
+**Los tribunales de comercio.** El Código de Comercio **mantuvo** los tribunales integrados por
+**comerciantes**, que subsisten hasta hoy. Eso fue un **palmario apartamiento del principio de
+igualdad** de la Revolución, porque preservó para los comerciantes un **fuero especial**.
+
+> [!important] La teoría del **acto de comercio**
+> Justamente **para no violar el principio de igualdad**, la normativa se estructuró
+> **objetivamente sobre la base del acto de comercio**: la jurisdicción comercial pasó a ser
+> competente no solo en los pleitos **"entre comerciantes"**, sino en los relativos a los actos
+> de comercio **"entre cualesquiera personas"**.
+>
+> Resultado: **el derecho comercial dejó de ser un derecho profesional para ser también el de
+> ciertas actividades**, y su campo de acción **se amplió considerablemente**.
+
+Ejemplos que da el texto de esa ampliación:
+
+- El **cheque** o la **letra de cambio** emitidos por **no comerciantes** para fines
+  particulares se rigen por la **ley mercantil**.
+- Las **sociedades** constituidas según los tipos de la **ley 19.550** (S.A., S.R.L., S.H.) son
+  **comerciales** aunque tengan por objeto **negocios civiles**.
+
+#### Argentina
+
+```
+Ordenanzas de Bilbao (1737, Felipe V)
+        │
+Código de Comercio francés (1807)
+        │
+Código de Comercio español (1829)   ← una de las fuentes
+        │
+Código de Comercio del ESTADO DE BUENOS AIRES (1859)
+   redactores: VÉLEZ SARSFIELD y ACEVEDO
+        │
+Código NACIONAL de Comercio (1862)
+   tras la reincorporación de Buenos Aires a la República
+```
+
+> [!note] Cierre del texto
+> **La materia de comercio pasó a ser una categoría legislativa.** Su determinación debe hacerse
+> con relación a **cada derecho positivo**: constituye materia comercial **todo supuesto de hecho
+> que la ley considere mercantil**.
 
 ---
 
@@ -222,10 +384,8 @@ La LTFC **no lo regula**. Lo hace la **LCT**:
 | **Plenario "Baglieri"** (CNT en pleno, 8/8/97) | El adquirente responde **incluso por relaciones laborales extinguidas antes** de la transmisión. |
 
 > [!bug] Discrepancia a tener presente
-> La **ley 11.867 en sí misma no obliga** al comprador a nada respecto del personal — por
-> eso el compilado de preguntas contesta *"Falso"* a *"la ley obliga al comprador a
-> mantener los contratos de trabajo"*. Pero por la **LCT** los contratos sí continúan.
-> En el parcialito la pregunta apunta a la **11.867**; en un oral, aclará las dos capas.
+> La **ley 11.867 en sí misma no obliga** al comprador a nada respecto del personal.
+> Pero por la **LCT** los contratos sí continúan: son dos capas distintas.
 
 ### 2.7 Ámbito de aplicación
 
@@ -317,6 +477,9 @@ Y además, **art. 11**: las omisiones o transgresiones hacen **solidariamente re
 al **comprador, vendedor, martillero o escribano** que las hubieran cometido, por el
 importe de los créditos impagos **y hasta el monto del precio de lo vendido**.
 
+> [!bug] Válido no es lo mismo que oponible
+> El art. 7 dice que, cumplido el trámite, "podrá otorgarse válidamente" el documento de venta. La cátedra lo lee al pie de la letra y sostiene que sin inscripción la transferencia no es válida. Molina Sandoval dice lo contrario: la omisión del trámite **no invalida** la enajenación entre las partes, la vuelve **inoponible** a acreedores y terceros.
+
 ### 2.12 Intereses que la ley protege
 
 | Interés | Por qué |
@@ -325,6 +488,16 @@ importe de los créditos impagos **y hasta el monto del precio de lo vendido**.
 | **Vendedor** | Preservar el **mayor valor** que genera la integración de los elementos (el fondo vale más que la suma de sus partes). |
 | **Comprador** | Asegurarse de recibir un conjunto que **funcione cohesivamente** y que el negocio continúe. |
 | **Estado** | Interés general en la **prosperidad y continuidad** de los establecimientos comerciales. |
+
+**Artículos sueltos**
+
+| Art. | Qué dice |
+|---|---|
+| **8** | No puede enajenarse por precio **inferior al pasivo confesado + los créditos no confesados con oposición**, salvo conformidad de **todos** los acreedores |
+| **9** | Se presumen simuladas ***juris et de jure*** las entregas **a cuenta o como seña** que puedan **perjudicar a los acreedores** |
+| **10** | **Remate público**: inventario previo, anuncio del art. 2, y **comisión y gastos ≤ 15%** del producto |
+| **11** | **Responsabilidad solidaria** de **comprador, vendedor, martillero o escribano** por los créditos impagos, **hasta el monto del precio de lo vendido** |
+| **12** | El **Registro Público** lleva los **libros** para inscribir las transmisiones |
 
 ### 2.13 Dos regímenes que corren por afuera
 
@@ -463,7 +636,7 @@ negociables, títulos de deuda, certificados de participación accionaria.
 > Los títulos circulatorios nacen en la Edad Media: como las rutas eran peligrosísimas, en
 > vez de trasladar el metálico de una ciudad a otra, los comerciantes se cursaban **letras**
 > a sus pares para que allí aceptaran la obligación. Ver
-> [Parcialito Derecho - Tercer Parcialito](Parcialito%20Derecho%20-%20Tercer%20Parcialito.md).
+> [la historia del derecho comercial](#0.%20Origen%20y%20evolución%20del%20derecho%20comercial).
 
 ### 5.2 Cheque
 
@@ -572,6 +745,33 @@ Porque **concurren "TODOS"**:
 - Si lo declara **inadmisible**, el acreedor puede iniciar un **incidente de revisión** para
   acreditar las circunstancias faltantes.
 
+### 6.7 Los dos procesos paso a paso
+
+**Concurso preventivo**
+
+**Objetivo.** Que el deudor supere la crisis y conserve la empresa mediante un acuerdo con sus acreedores, homologado por el juez. Solo lo pide el deudor (art. 5).
+
+**Efectos.** El deudor conserva la administración de su patrimonio bajo vigilancia del síndico (art. 15). Tiene prohibidos los actos gratuitos y los que alteren la igualdad de los acreedores; necesita autorización judicial para disponer de bienes registrables o actos que excedan la administración ordinaria (art. 16), y los actos hechos sin ella son ineficaces (art. 17). Se suspenden los intereses de los créditos anteriores, salvo los garantizados con prenda o hipoteca (art. 19). Se suspenden los juicios patrimoniales en su contra, que se atraen al juzgado del concurso (art. 21). Para viajar al exterior debe avisar al juez, y si es por más de 40 días necesita autorización (art. 25).
+
+**Procedimiento.** Presentación con los requisitos del art. 11. El juez abre el concurso, designa síndico y fija fechas (art. 14). Se publican edictos y el síndico envía cartas a los acreedores (arts. 27 a 29). Los acreedores piden verificar sus créditos ante el síndico (art. 32), que presenta el informe individual (art. 35). El juez declara cada crédito verificado, admisible o inadmisible (art. 36). Luego vienen el informe general (art. 39) y la categorización de acreedores (arts. 41 y 42). Se abre el período de exclusividad: 90 días hábiles, ampliables hasta 30 más (art. 43), para obtener la conformidad de la mayoría absoluta de acreedores de cada categoría que representen dos tercios del capital (art. 45). Si lo logra, el juez homologa el acuerdo, que obliga a todos los acreedores quirografarios anteriores (arts. 52 y 56). Si no, se declara la quiebra (art. 46), salvo en sociedades, donde se abre el salvataje o *cramdown* (art. 48).
+
+**Quiebra**
+
+**Objetivo.** Liquidar los bienes del deudor y distribuir lo obtenido entre los acreedores, respetando los privilegios. Puede ser indirecta, por fracaso del concurso, o directa, a pedido de un acreedor o del propio deudor (art. 77).
+
+**Efectos.** El fallido queda desapoderado: pierde la administración y disposición de sus bienes, que pasa al síndico (arts. 106 a 109), salvo los inembargables y derechos personalísimos (art. 108). Todos los acreedores quedan sometidos al proceso y deben verificar (arts. 125 y 126). Las deudas con plazo se tienen por vencidas (art. 128) y se suspenden los intereses (art. 129). Hay fuero de atracción (art. 132). Son ineficaces ciertos actos del período de sospecha (arts. 118 y 119). La persona queda inhabilitada hasta un año después de la sentencia (arts. 234 a 236); la sociedad se disuelve.
+
+**Procedimiento.** Sentencia de quiebra con incautación de bienes y prohibición de pagarle al fallido (art. 88). Verificación de créditos como en el concurso. El síndico puede continuar la explotación si cortarla causa un daño grave a los acreedores o interrumpe un ciclo de producción; también pueden pedirlo dos tercios del personal organizados como cooperativa de trabajo (arts. 189 a 191). Si no, se liquida, prefiriendo la venta de la empresa en marcha (arts. 203 y siguientes). Termina con el informe final y la distribución (arts. 218 a 222), o antes por avenimiento con los acreedores (art. 225) o pago total (art. 228).
+
+### 6.8 Dónde el material de cátedra quedó viejo
+
+| Material de cátedra | Lo vigente (Ley 24.522) |
+| --- | --- |
+| El deudor tiene "de 30 a 60 días" para presentar propuestas | Período de exclusividad de 90 días hábiles, ampliable hasta 30 (art. 43) |
+| En la quiebra "los acreedores hipotecarios o prendarios quedan fuera del proceso" | También deben verificar; pueden cobrar antes por concurso especial (arts. 126 y 209) |
+| PPT: en el concurso preventivo "caducan todos los plazos" | El vencimiento anticipado de las deudas es efecto de la quiebra (art. 128), no del concurso |
+| Reforma de la ley de concursos | No encontré una ley nueva sancionada. En julio de 2026 el Juzgado Comercial 12 seguía aplicando el art. 43 de la Ley 24.522 en el concurso de Los Grobo |
+
 ## Resumen Wispr
 
 Clase de derecho comercial sobre transferencia de fondo de comercio (publicidad, solidaridad, novación), contratos de seguro (literalidad de la póliza, encaje de la prima) y funcionamiento de la bolsa y mercado de valores.
@@ -619,11 +819,9 @@ Clase sobre cheques de pago diferido: elementos obligatorios, validez desde la f
 - "No a la orden" impide endoso; cruzado obliga a depósito en cuenta, útil como prueba de pago (ej. alimentos)
 - Si roban un cheque entregado, la denuncia la hace el tenedor robado, no el librador; caso contrario, falsa denuncia
 
-
-
----
-
 ## Preguntas de repaso
+
+### Para pensar
 
 - ¿Por qué el fondo de comercio es una universalidad **de hecho** y no de derecho? ¿Qué consecuencia práctica tiene?
 - Enumerá el procedimiento de transferencia con sus plazos. ¿Desde cuándo se cuenta cada uno?
@@ -637,6 +835,204 @@ Clase sobre cheques de pago diferido: elementos obligatorios, validez desde la f
 - ¿Quién puede pedir el concurso preventivo? ¿Y la quiebra?
 - ¿Qué juicios **no** son atraídos por el fuero de atracción?
 
+### Historia del derecho comercial
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Cómo define el texto la **economía**? | El conjunto de actividades destinadas a la **producción y consumo de bienes** |
+| ¿Cuál es la **forma más antigua de comercio**? | El **trueque** |
+| ¿Qué es el **derecho comercial**? | Un **conjunto de normas jurídicas que regula la materia comercial** |
+| ¿Cómo era el derecho mercantil en la **Antigüedad**? | **Fragmentario y con disposiciones aisladas** |
+| ¿Qué incluía el **Código de Hammurabi** en relación al comercio? | Preceptos sobre **préstamo con interés** y **contrato de depósito** |
+| ¿Qué **permitió el desarrollo** del derecho comercial en la Edad Media? | La **formación de corporaciones** y la creación de una **jurisdicción especial** |
+| ¿Qué ciudades italianas impulsaron el comercio en la Baja Edad Media? | **Génova, Venecia, Pisa y Florencia** |
+| ¿Qué se exigió debido a las nuevas relaciones y negocios en la Baja Edad Media? | La **regulación de los negocios mercantiles** |
+| ¿Qué **instrumento legal innovador** se menciona en la Baja Edad Media? | La **letra de cambio** |
+| ¿Qué fue la **lex mercatoria**? | Un **sistema de ordenamiento comercial basado en usos y costumbres** |
+| ¿Qué caracterizó a los **estatutos y la competencia de los jueces**? | Se aplicaban **solo a quienes eran parte de las corporaciones de mercaderes** |
+| ¿Qué ocurría con el **comerciante que no cumplía** sus obligaciones? | **Perdía todos sus bienes**, además de que se le rompía la banca |
+| ¿Qué ocurrió con la **banca** de un comerciante fallido? | Su **banca era rota** como símbolo de expulsión |
+| ¿Qué **característica** tiene el derecho comercial en su origen? | Era **consuetudinario, profesional y corporativo** |
+| ¿Qué sucedió con las **personas no comerciantes que realizaban actos comerciales**? | **Estaban sujetas a la jurisdicción mercantil** |
+| ¿Qué efecto tuvo la formación de los **grandes Estados monárquicos**? | **Disminuyó la productividad de las fuentes** del derecho comercial |
+| ¿Cómo se **inició la codificación** del derecho comercial? | Con la promulgación del **Código de Comercio francés de 1807** |
+| ¿Qué **relación** tuvo el Código de Comercio francés con el Código Civil? | El Código de Comercio **se inspiró en las ordenanzas anteriores** (el Civil rompió con el pasado) |
+| ¿Qué **influencia** tuvo la Revolución Francesa en el derecho comercial? | **Estableció nuevos principios** *(el texto matiza: el Código de Comercio conservó el fuero de los comerciantes y, para no violar la igualdad, se estructuró sobre el acto de comercio)* |
+| ¿Qué norma marcó un cambio importante en **España**? | El **Código de Comercio de 1829** |
+| ¿Cuál fue una de las **fuentes del Código Nacional de Comercio** argentino? | El **código de comercio de Bilbao** (las ordenanzas de 1737) |
+| ¿Cómo afectó la codificación a las **relaciones no comerciales**? | Las **sometió parcialmente** a la legislación mercantil |
+| ¿Qué ocurrió con el derecho comercial **después de la codificación**? | **Incluyó nuevas actividades no tradicionales** |
+
+### Fondo de comercio
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué es el **comercio** en sentido jurídico? | Todo **supuesto de hecho al que la ley califica de mercantil** |
+| ¿Qué es la **empresa**? | Conjunto de bienes que **sirve de sostén** para la actividad del empresario |
+| Elementos constitutivos del fondo de comercio (art. 1, ley 11.867) | **Instalaciones · existencias en mercaderías · nombre y enseña comercial · clientela · derecho al local · patentes de invención · marcas de fábrica · dibujos y modelos industriales · distinciones honoríficas · demás derechos derivados de la propiedad comercial, industrial o artística** |
+| ¿Cuáles **no** figuran en el art. 1? | "Clientela **registrada**" · "existencias en mercaderías **adeudadas**" · "instalaciones **no adosadas a la pared**" |
+| ¿Se transmiten las **deudas** con el fondo? | **No**, salvo cesión o asunción expresa |
+| ¿La ley 11.867 obliga al comprador a mantener los contratos de trabajo? | **Falso** en cuanto a la 11.867. Pero por la **LCT** (arts. 225 y 228) los contratos **continúan** y transmitente y adquirente responden **solidariamente** |
+| Plazos del procedimiento | **5** publicación · **10** oposición · **20** retención · **10** inscripción |
+| ¿Qué pasa si no se publican los edictos? | La venta **NO es nula**: es **inoponible** a terceros y acreedores, y el art. 11 hace **solidariamente responsables** a comprador, vendedor, martillero y escribano |
+| ¿A quién protege el precio mínimo del art. 8? | A los **acreedores del vendedor** (no al comprador) |
+| ¿Puede el vendedor reinstalarse enfrente? | Sí, **salvo cláusula de no competencia** válida: limitada **geográficamente**, **en el tiempo** y **razonable** en su contenido |
+| Clientela vs. valor llave | **Clientela** = aptitud del fondo para atraer y mantener clientes (está en el art. 1) · **Valor llave** = "valor actual de las superutilidades futuras más probables" (**no** está en el art. 1) |
+
+**Alcance de la ley**
+
+| Afirmación | |
+|---|---|
+| La ley aplica **exclusivamente** a la transferencia **total** | **FALSO** |
+| La ley aplica **sólo a la venta**, no a transferencias parciales | **FALSO** |
+| En caso de transferencia **parcial**, la ley **no** requiere sus procedimientos | **FALSO** |
+| La ley regula la transmisión **en todos los casos, sin importar la forma** | **FALSO** — la ley fija **formas y procedimientos** determinados |
+| La ley se aplica **sólo a la transmisión definitiva** | **VERDADERO**. Molina Sandoval lo extiende a **locación, comodato y leasing** |
+| El fondo puede transferirse **sin cumplir la ley si es una fusión societaria** | **FALSO** |
+| La ley permite transmitir **inmuebles sin seguir los procedimientos del Código Civil** | **FALSO** — cada bien sigue además su propio régimen |
+
+**Naturaleza del fondo**
+
+| Afirmación | |
+|---|---|
+| El fondo de comercio se considera una **universalidad de hecho** | **V** |
+| En el derecho civil, una universalidad de bienes puede estar agrupada **por imperio de la ley** | **V** |
+| El fondo de comercio y la **empresa** son términos **sin distinción** | **F** |
+
+**Elementos (art. 1)**
+
+| Afirmación | |
+|---|---|
+| Los bienes **no especificados** en el art. 1 **no pueden** incluirse en la transferencia | **F** |
+| El art. 1 especifica que los elementos son **únicamente bienes materiales** | **F** |
+| El art. 1 **sólo** incluye elementos tangibles y **no** derechos intangibles como la clientela | **F** |
+| La ley se aplica **únicamente** a bienes materiales, excluyendo los inmateriales | **F** |
+| La ley establece que los **bienes materiales no se pueden excluir** de la transferencia | **F** |
+| El **valor añadido** por la integración de bienes **no es relevante** según la ley | **F** |
+
+**Clientela y valor llave**
+
+| Afirmación | |
+|---|---|
+| El concepto de **clientela es esencial** para la transferencia según la ley | **V** |
+| La clientela es un elemento **inmaterial que no puede faltar** en una transferencia | **V** |
+| La clientela **debe ser transferida** como parte integral del fondo | **V** |
+| El **valor llave** es el **valor actual de las superutilidades futuras más probables** | **V** |
+| El valor llave **puede ser positivo o negativo** según la situación del negocio | **V** |
+| El valor llave puede ser **negativo** si el negocio está en una **ubicación desfavorable** | **V** |
+| El valor llave **negativo** puede surgir si el local está por ser **desocupado o demolido** | **V** |
+| El valor llave **positivo** se refiere a la **proyección favorable** del negocio y su impacto en el precio | **V** |
+| El concepto de valor llave **no está en el art. 1**, pero es relevante para determinar el precio | **V** |
+| El **vendedor tiene interés** en reflejar el **mayor valor** del fondo en el precio de venta | **V** |
+
+**No competencia y derecho al local**
+
+| Afirmación | |
+|---|---|
+| El vendedor **no puede abrir** un nuevo negocio en la misma área durante un **tiempo razonable** (cláusula de no competencia) | **V** |
+| El vendedor **no puede competir** con el comprador en la misma área **si acordó** la cláusula | **V** |
+| El vendedor puede transferir el fondo y **seguir operando en la misma área sin restricciones** | **F** |
+| El vendedor debe garantizar la continuidad del negocio, **pero no necesariamente en la misma área geográfica** | **F** |
+| El **comprador** tiene derecho a exigir el **derecho al local** (usar el mismo local) | **V** |
+| El derecho al local garantiza que el **vendedor** pueda **reubicar** el negocio en otro local de la misma área | **F** |
+
+**Publicidad, inscripción e inoponibilidad**
+
+| Afirmación | |
+|---|---|
+| El **art. 2** exige que la transmisión se anuncie en el **Boletín Oficial** | **V** |
+| La transferencia se puede realizar **sin necesidad de publicidad** | **F** |
+| La ley **no exige la inscripción** en el registro para que la transferencia sea **válida** | **F** según la cátedra (ver la nota sobre validez y oponibilidad) |
+| El **incumplimiento** puede resultar en la **inoponibilidad** frente a terceros | **V** |
+| Transferir **sin publicar edictos** puede resultar en la **pérdida de validez frente a terceros** | **V** |
+| La ley **aplica sanciones** si no se cumple el procedimiento de transferencia | **V** |
+| La ley incluye disposiciones sobre la **responsabilidad** frente a terceros | **V** |
+
+**Deudas, créditos y personal**
+
+| Afirmación | |
+|---|---|
+| Los créditos y deudas se transmiten **automáticamente** con el fondo | **F** |
+| Las deudas **deben ser transferibles** al comprador salvo pacto en contrario | **F** |
+| La ley obliga al comprador a **mantener todos los contratos de trabajo** | **F** por la 11.867; la LCT sí los hace continuar |
+| La transferencia incluye **automáticamente** todos los contratos laborales vigentes | **F** |
+
+**Finalidad y precio**
+
+| Afirmación | |
+|---|---|
+| El **objetivo de la ley** es proteger los intereses de los **acreedores del vendedor** | **V** |
+| El **Estado** tiene interés en proteger el funcionamiento de los establecimientos comerciales | **V** |
+| La ley protege el valor del fondo en beneficio de los acreedores **del comprador** | **F** |
+| El **art. 8** establece un precio mínimo **para protección del comprador** | **F** |
+| El **precio mínimo** se aplica a la **transferencia total del fondo** y no a valores locativos | **V** |
+| La ley **11.867** fue sancionada cuando la legislación sobre empresas **era más completa** | **F** — es de **1934** y quedó desactualizada |
+| La ley **11.867** tiene un enfoque **más amplio** que la simple transmisión del fondo | **F** — regula específicamente **la transmisión** |
+
+### Seguros
+
+| Pregunta | Respuesta |
+|---|---|
+| La **contraprestación** que recibe la compañía de seguros se llama | **prima** |
+| ¿Cómo se llama el instrumento del contrato de seguro? | **Póliza** |
+| "El pago de la **prima** es requisito para la cobertura y su falta de pago produce la inmediata falta de aseguramiento" | **VERDADERO** |
+| "El pago de la **póliza** es requisito para la cobertura…" | **FALSO** — lo que se paga es la **prima** |
+| La ley de seguros establece que la denuncia de siniestro debe hacerse | **Dentro de las 72 hs** — en el texto legal, **dentro de los 3 días de conocerlo** (art. 46) |
+| "Una compañía de seguros es una sociedad con objeto exclusivo… son las únicas autorizadas por la SSN a celebrar contratos de seguro" | **VERDADERO / Sí** |
+| ¿Qué es el **encaje**? | El porcentaje que se reserva para atender demandas extraordinarias; durante la vigencia de la póliza **la prima queda encajada** |
+| ¿Qué son los productores o agentes de seguro? | **Auxiliares de comercio**: además de vender, **asesoran técnicamente**, cobran primas y reciben denuncias de siniestro |
+
+### Bolsa y títulos
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué se comercializa en la Bolsa? | **Acciones · títulos de la deuda pública · obligaciones negociables** |
+| ¿Cómo se opera? | A través de un **agente de bolsa** |
+| ¿Cuál es la ventaja central del mercado bursátil? | El **mercado secundario**, que da **liquidez** a los títulos ya emitidos |
+| ¿Qué diferencia hay entre un **accionista** y un **obligacionista**? | El accionista es **socio** (parte del capital, derechos políticos); el obligacionista es **acreedor** de la empresa: cobra **capital + intereses** y **no** tiene derechos políticos |
+| ¿Qué es un **título de crédito**? | "El **documento necesario** para ejercer el derecho **literal** y **autónomo** expresado en el mismo" |
+| Los tres caracteres | **Necesariedad · literalidad · autonomía** |
+
+### Cheques
+
+| Pregunta | Respuesta |
+|---|---|
+| ¿Qué es un cheque? | **Título de crédito** por el cual una persona **ordena a su banco** pagar una suma a un tercero |
+| **Común** vs. **de pago diferido** | Común: una fecha, **a la vista**. Diferido: **dos fechas**, con mínimo **1 día** y máximo **1 año** entre ellas |
+| El cheque extendido a favor de una persona determinada es transmisible por | **endoso** |
+| Un cheque **"no a la orden"** | **No se puede endosar**: solo lo cobra el beneficiario |
+| ¿Dónde se inserta la frase "no a la orden"? | En el **cuerpo del cheque, en la línea del beneficiario** ("Páguese a … – No a la orden –") |
+| ¿Dónde se hacen las rayas de un **cheque cruzado**? | **Arriba a la izquierda**, dos líneas paralelas en diagonal, en el **frente** |
+| ¿Qué efecto tiene el cruzado? | **No se cobra en efectivo**: hay que **depositarlo en cuenta**. Sirve como **prueba de pago** |
+| Si letras y números no coinciden | **Valen las letras** ("error de pluma") |
+| Si no tiene nombre del beneficiario | Es **al portador** |
+| ¿Cuántos endosos admite? | **Máximo 2** (Banco Central) |
+| ¿Contra quién puede reclamar el tenedor de un cheque rechazado? | Contra **cualquier endosante o contra el librador** — se **sube** en la cadena, no se baja (responsabilidad **solidaria**) |
+| Si roban un cheque ya entregado, ¿quién denuncia? | El **tenedor** al que se lo robaron, no el librador (si no, es **falsa denuncia**) |
+
+> [!example]- Un cheque para analizar
+> Cheque de **pago diferido** del Banco Comafi, a favor de Juan Carlos de los Altos, con la leyenda **"No a la orden"**, monto en números **157.75,56** y en letras "quince mil setecientos setenta y siete con cincuenta y seis centavos".
+>
+> - **Fechas**: si la de emisión y la de pago coinciden, es **inválido** como diferido. Tiene que haber al menos **1 día** entre las dos.
+> - **Endoso**: no pudo haber sido endosado, porque es "no a la orden".
+> - **Monto**: si letras y números no coinciden, **valen las letras**.
+> - **Cruzado** (dos líneas paralelas arriba a la izquierda): no se cobra en efectivo, solo se deposita en cuenta.
+
+### Concursos y quiebras
+
+| Pregunta | Respuesta |
+|---|---|
+| La **cesación de pagos** se da cuando | **El deudor deja de pagar por falta de liquidez en tiempo y forma** — no es "los pasivos son mayores que los activos" |
+| Definición técnica | **Estado de impotencia patrimonial** para atender el **pago regular** de las obligaciones |
+| ¿Qué sujetos se pueden someter a **concurso**? | Personas humanas (**comerciantes y no comerciantes**) y personas jurídicas **privadas** — sociedades, clubes (**River Plate**), universidades privadas (**UADE**), empresas con participación estatal (**YPF**), el comerciante de la esquina |
+| ¿Quiénes **no**? | **Bancos** (Banco Galicia), **AFJP**, **ART**, **compañías de seguros**, y las personas jurídicas **públicas** (**AFIP**, **ANSeS**) |
+| ¿A quién le puedo pedir la **quiebra**? | A los mismos sujetos concursables |
+| ¿Quién puede pedir el **concurso preventivo**? | **Solo el propio deudor** |
+| ¿Y la quiebra? | El **deudor** o un **acreedor** |
+| Efectos del concurso | **Suspensión del devengamiento de intereses** · **caducidad de los plazos** de las deudas · disposición de bienes **bajo autorización judicial** · actividad **con control judicial** |
+| Efectos de la quiebra | Personas jurídicas: **se disuelven** · el deudor queda **inhabilitado** para su actividad comercial · **no puede administrar ni disponer** de sus bienes |
+| ¿Qué juicios **no** atrae el fuero de atracción? | **De familia · hipotecarios · de expropiación · laborales** |
+
 [Derecho](Categories/Derecho.base)
 
 ---
@@ -647,12 +1043,10 @@ Clase sobre cheques de pago diferido: elementos obligatorios, validez desde la f
 
 **Misma materia (Derecho)**
 
-- [Parcialito Derecho - Tercer Parcialito](Parcialito%20Derecho%20-%20Tercer%20Parcialito.md) — el repaso enfocado de lo que sí entra en el parcialito: origen del derecho comercial y transferencia de fondo de comercio.
-- [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — unidad anterior; la responsabilidad solidaria del art. 11 LTFC y del art. 228 LCT se apoya en las obligaciones solidarias vistas ahí.
-- [Intro Derecho](Intro%20Derecho.md) — pirámide de Kelsen y fuentes; el derecho comercial nació como **costumbre** (lex mercatoria) antes de ser ley.
-
-- [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
-  entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
-  preguntas.
+- [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — unidad anterior; la responsabilidad solidaria del art. 11 LTFC y del art. 228 LCT se apoya en las obligaciones solidarias vistas ahí
+- [Derecho - U5 Propiedad Intelectual, Marcas y Patentes](Derecho%20-%20U5%20Propiedad%20Intelectual,%20Marcas%20y%20Patentes.md) — próxima unidad: marcas, patentes y diseños son elementos del fondo de comercio (art. 1, ley 11.867)
+- [Intro Derecho](Intro%20Derecho.md) — fuentes del derecho: el derecho comercial nació como costumbre (*lex mercatoria*) antes de ser ley
+- [Derecho - U6 Sociedades](Derecho%20-%20U6%20Sociedades.md) — los tipos societarios de la ley 19.550 y la quiebra de la sociedad cuando no alcanza el capital
+- [Derecho - U9 Derecho Laboral](Derecho%20-%20U9%20Derecho%20Laboral.md) — arts. 225 y 228 LCT: qué pasa con los trabajadores cuando se transfiere el fondo
 
 <!-- notas-relacionadas:fin -->

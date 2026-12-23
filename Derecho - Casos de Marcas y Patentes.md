@@ -41,7 +41,7 @@ textual en Boca y en Botox).
 > [!warning] Los tres son de **marcas**, ninguno de **patentes**
 > El tema de la cátedra se llama "marcas y patentes", pero los tres fallos entregados son
 > de la **ley 22.362** (marcas). Las patentes se rigen por la **ley 24.481**, que no aparece
-> en ninguno. Si en la presentación te preguntan por patentes, la comparación mínima:
+> en ninguno. La comparación mínima con patentes:
 >
 > | | **Marca** (ley 22.362) | **Patente** (ley 24.481) |
 > |---|---|---|
@@ -169,7 +169,7 @@ se otorgó.
 > parecen "inconmovibles". **No es anécdota**: es la técnica de blindar el fallo contra la
 > acusación de subjetividad, y muestra que la notoriedad se acredita por experiencia común.
 
-### Guion para exponer (≈2 min)
+### El caso en seis pasos
 
 1. **Enganche** — "En los 90 Boca no podía frenar la venta de camisetas truchas, porque los
    falsificadores no usaban ni el escudo ni el nombre. Solo los colores. Así que Boca fue a
@@ -296,7 +296,7 @@ Albay**. No hay registro de "AMODIL BOTOACTIV".
 > frenaría de oficio un "BOTOACTIV" por el art. 3 inc. b — dependería, más que nunca, de
 > que Allergan se oponga. Refuerza la lógica del caso.
 
-### Guion para exponer (≈2 min)
+### El caso en seis pasos
 
 1. **Enganche** — "Los dos jueces coinciden en que BOTOX y AMODIL BOTOACTIV **no se
    confunden**. Y sin embargo la Cámara le niega el registro. ¿Por qué?"
@@ -451,9 +451,9 @@ $30.000** a integrar antes de diligenciar la medida.
 > maltrato no es una característica "esencial y objetivamente comparable", y menoscaba la
 > reputación sin ser exacta ni verdadera. Buen remate para la exposición.
 
-### Guion para exponer (≈2 min)
+### El caso en seis pasos
 
-1. **Enganche** — Leé el aviso en voz alta (funciona muy bien). "Este comercial **nunca
+1. **Enganche** — "Este comercial **nunca
    dice la palabra Buquebus**. Y aun así lo sacaron del aire."
 2. **Hechos** — Colonia Express entra a una ruta donde Buquebus era el único operador y saca
    este aviso. Buquebus pide una cautelar. Primera instancia se la niega: no te nombran.
@@ -553,9 +553,6 @@ norma en abstracto y miran **cómo percibe el público**.
 - [Derecho - U3 Persona, Obligaciones y Responsabilidad Civil](Derecho%20-%20U3%20Persona,%20Obligaciones%20y%20Responsabilidad%20Civil.md) — el art. 953 del CC de Vélez que cita *Buquebus* es el antecesor del **art. 279 CCyCN**; y el descrédito comercial es un **daño** resarcible en los términos de la responsabilidad civil vista ahí.
 - [Intro Derecho](Intro%20Derecho.md) — jerarquía normativa: el Convenio de París (ley 17.011) y el ADPIC (ley 24.425) son **tratados con jerarquía superior a las leyes** (CN art. 75 inc. 22), y por eso destraban casos que la ley 22.362 sola no resuelve.
 - [El Derecho constitucional](El%20Derecho%20constitucional.md) — *Buquebus* es un caso de **colisión de derechos constitucionales** (art. 14 libertad de expresión vs. art. 42 consumidores) y de la regla de que ningún derecho es absoluto.
-- [Derecho - Resumen Primer Parcial](Derecho%20-%20Resumen%20Primer%20Parcial.md) — el repaso consolidado de las cinco unidades que
-  entran en el primer parcial, con la tabla de números, las trampas verificadas y el banco de
-  preguntas.
 
 **Otras materias**
 
