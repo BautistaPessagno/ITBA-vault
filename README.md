@@ -34,7 +34,7 @@ Cada materia tiene una nota índice. Arrancá por ahí.
 | [Machine Learning](Materia%20-%20Machine%20Learning.md) | 2C 2026 | supervisado, KNN/SVM/árboles, bias-variance, no supervisado |
 | [Proyecto de Aplicaciones Web](Materia%20-%20PAW.md) | 2C 2026 | Spring, Maven, arquitectura web |
 
-La única materia en curso es Proyecto de Aplicaciones Web. En las de 2026 (salvo PAW), la nota índice tiene además un
+La única materia en curso es Proyecto de Aplicaciones Web. En las de 2026 (salvo PAW y Bases de Datos), la nota índice tiene además un
 resumen por tema y una tabla de "qué usar según el problema".
 
 ## Cómo navegarlo
