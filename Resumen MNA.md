@@ -23,7 +23,10 @@ Created: 2026-05-19
 Materia: "[[MNA.base|MNA]]"
 ---
 # Resumen MNA
----
+
+Álgebra lineal de la materia: teoría, recetas y ejercicios resueltos. Fourier y ecuaciones diferenciales están en [Fourier y diferencias finitas](MNA%20-%20Fourier%20y%20diferencias%20finitas.md), y la tabla para elegir factorización, en [Cheatsheet](MNA%20-%20Cheatsheet%20de%20factorizaciones%20y%20scripts.md).
+
+[MNA](Categories/MNA.base)
 
 ## Conceptos
 
@@ -308,7 +311,7 @@ $$A^+ = (A^\top A)^{-1} A^\top, \qquad x^* = A^+ b$$
 
 **Via QR:** con $A = QR$, entonces $R x = Q^\top b$. Resolver por sustitución regresiva.
 
-> [!tip] Cuadrados mínimos via QR (receta de parcial)
+> [!tip] Cuadrados mínimos via QR (receta)
 > 1. Construir $A$ según el modelo (e.g., para $y = a\cos x + b\sin x$: fila $i$ = $[\cos x_i,\ \sin x_i]$).
 > 2. Factorizar $A = QR$.
 > 3. Calcular $c = Q^\top b$.
@@ -316,7 +319,7 @@ $$A^+ = (A^\top A)^{-1} A^\top, \qquad x^* = A^+ b$$
 
 ---
 
-## Práctico
+## Recetas
 
 ### TL en $\mathbb{R}^3$ — Receta
 
@@ -425,11 +428,11 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ---
 
-## Banco de preguntas
+## Ejercicios resueltos
 
 ### TL — Núcleo, imagen e inyectividad
 
-**Ej. — $T(x_1,x_2,x_3) = (x_1-x_2,\, x_2-x_3,\, x_1-x_3)$. Hallar $N(T)$, $R(T)$, inyectividad, sobreyectividad.**
+**$T(x_1,x_2,x_3) = (x_1-x_2,\, x_2-x_3,\, x_1-x_3)$. Hallar $N(T)$, $R(T)$, inyectividad, sobreyectividad.**
 
 > [!success]- Resolución
 > $A = \begin{pmatrix} 1 & -1 & 0 \\ 0 & 1 & -1 \\ 1 & 0 & -1 \end{pmatrix}$. Fila 3 ← F3 - F1: $(0,1,-1)$ = fila 2. Rango 2.
@@ -446,7 +449,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ### Diagonalización con parámetro
 
-**Ej. — $M = \begin{pmatrix} a & 1 & 0 \\ 0 & a & 0 \\ 0 & 0 & 2 \end{pmatrix}$. ¿Para qué valores de $a$ es diagonalizable?**
+**$M = \begin{pmatrix} a & 1 & 0 \\ 0 & a & 0 \\ 0 & 0 & 2 \end{pmatrix}$. ¿Para qué valores de $a$ es diagonalizable?**
 
 > [!success]- Resolución
 > $p_M(\lambda) = (a-\lambda)^2(2-\lambda)$. Autovalores: $\lambda_1 = a$ (mult. alg. 2), $\lambda_2 = 2$ (mult. alg. 1).
@@ -461,7 +464,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ---
 
-**Ej. — Verificar si $(1,2,3)$ es autovector de $A = \begin{pmatrix} 2 & 0 & 1 \\ 0 & k & 0 \\ 1 & 0 & 2 \end{pmatrix}$. Hallar $k$.**
+**Verificar si $(1,2,3)$ es autovector de $A = \begin{pmatrix} 2 & 0 & 1 \\ 0 & k & 0 \\ 1 & 0 & 2 \end{pmatrix}$. Hallar $k$.**
 
 > [!success]- Resolución
 > $A(1,2,3)^\top = (5, 2k, 7)^\top$. Para que sea autovector: $(5,2k,7) = \lambda(1,2,3)$.
@@ -474,7 +477,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ### SVD
 
-**Ej. — Calcular SVD de $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ 1 & 0 \end{pmatrix}$.**
+**Calcular SVD de $A = \begin{pmatrix} 1 & 1 \\ 0 & 1 \\ 1 & 0 \end{pmatrix}$.**
 
 > [!success]- Resolución
 > $A^\top A = \begin{pmatrix} 2 & 1 \\ 1 & 2 \end{pmatrix}$. Autovalores: $\lambda_1 = 3$, $\lambda_2 = 1$. Valores singulares: $\sigma_1 = \sqrt{3}$, $\sigma_2 = 1$.
@@ -491,7 +494,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ### QR
 
-**Ej. — Factorizar $A = \begin{pmatrix} 1 & 1 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}$.**
+**Factorizar $A = \begin{pmatrix} 1 & 1 \\ 1 & 0 \\ 0 & 1 \end{pmatrix}$.**
 
 > [!success]- Resolución
 > $a_1 = (1,1,0)^\top$: $\|a_1\| = \sqrt{2}$, $q_1 = \tfrac{1}{\sqrt{2}}(1,1,0)^\top$.
@@ -506,7 +509,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ### PLU
 
-**Ej. — Descomponer $A = \begin{pmatrix} 0 & 2 & 1 \\ 1 & 0 & 3 \\ 2 & 1 & 0 \end{pmatrix}$.**
+**Descomponer $A = \begin{pmatrix} 0 & 2 & 1 \\ 1 & 0 & 3 \\ 2 & 1 & 0 \end{pmatrix}$.**
 
 > [!success]- Resolución
 > Pivote $a_{11} = 0$: intercambiar F1 ↔ F2. $P = E_{12}$.
@@ -523,7 +526,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ### Cuadrados mínimos
 
-**Ej. — Ajustar $y = a\cos x + b\sin x$ a los datos $(0,1)$, $(\pi/2, 0)$, $(\pi, -1)$.**
+**Ajustar $y = a\cos x + b\sin x$ a los datos $(0,1)$, $(\pi/2, 0)$, $(\pi, -1)$.**
 
 > [!success]- Resolución
 > $A = \begin{pmatrix} \cos 0 & \sin 0 \\ \cos\frac{\pi}{2} & \sin\frac{\pi}{2} \\ \cos\pi & \sin\pi \end{pmatrix} = \begin{pmatrix} 1 & 0 \\ 0 & 1 \\ -1 & 0 \end{pmatrix}$, $b = (1,0,-1)^\top$.
@@ -534,9 +537,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 ---
 
-## Trampas y Errores Recurrentes
-
-> [!danger] Errores que aparecen en todos los parciales
+## Errores comunes
 
 1. **Mult. geométrica $\leq$ mult. algebraica siempre.** Para diagonalizar se necesita igualdad en **todos** los autovalores, no solo en uno.
 2. **Columnas de $Q$ deben normalizarse.** Gram-Schmidt sin normalizar da vectores ortogonales, no ortonormales: $Q^\top Q \neq I$ y $R \neq Q^\top A$.
@@ -561,6 +562,7 @@ $T: V \to W$, $B_V = \{v_1,\ldots,v_n\}$, $B_W = \{w_1,\ldots,w_m\}$:
 
 **Misma materia (MNA)**
 
-- [GUIA ESTUDIO FINAL MNA](GUIA%20ESTUDIO%20FINAL%20MNA.md) — guía de estudio del final
+- [MNA - Fourier y diferencias finitas](MNA%20-%20Fourier%20y%20diferencias%20finitas.md) — la otra mitad de la materia
+- [MNA - Cheatsheet de factorizaciones y scripts](MNA%20-%20Cheatsheet%20de%20factorizaciones%20y%20scripts.md) — qué factorización usar y scripts para verificar
 
 <!-- notas-relacionadas:fin -->

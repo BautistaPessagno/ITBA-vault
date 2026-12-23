@@ -144,4 +144,4 @@ Además, todos compilan con un heap de 32 KB en una máquina de 64 bits, que usa
 - Demostraciones formales, protocolos, MAC-forge, CPA/CCA y V/F de Cripto: no son cuentas.
 - Completar tablas de costos o de producción (GP2 ej 7 y 9): son restas y divisiones directas.
 - Suma de demandas individuales distintas con quiebre (Néstor y Cristina, GP2 ej 1). Sí se pueden sumar agentes idénticos con "x cuantos agentes".
-- Los scripts de MNA de [GUIA ESTUDIO FINAL MNA](GUIA%20ESTUDIO%20FINAL%20MNA.md) (`TL.py`, `EIG.py`, …) no están ni en el vault ni en `proyectos_itba`.
+- Los scripts de MNA (`TL.py`, `EIG.py`, …): están en `~/Desktop/proyectos_itba/casio-mna/`, y qué hace cada uno, en [MNA - Cheatsheet de factorizaciones y scripts](MNA%20-%20Cheatsheet%20de%20factorizaciones%20y%20scripts.md#Scripts%20para%20verificar).
