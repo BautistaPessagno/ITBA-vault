@@ -18,4 +18,6 @@ Arquitectura de Computadoras: assembler x86/Intel e interoperación ASM-C, modo 
 
 → [Resumen Arqui](Resumen%20Arqui.md)
 
+→ [Codigos Assembler, con compilación y ejemplos](Codigos%20Assembler.md)
+
 [Materias.base](Categories/Materias.base)

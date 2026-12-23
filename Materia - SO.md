@@ -17,4 +17,6 @@ Sistemas Operativos: estructura del SO, syscalls, procesos, scheduling, threads 
 
 → [Resumen SO](Resumen%20SO.md)
 
+→ [SO - Cheatsheet de syscalls y shell](SO%20-%20Cheatsheet%20de%20syscalls%20y%20shell.md)
+
 [Materias.base](Categories/Materias.base)

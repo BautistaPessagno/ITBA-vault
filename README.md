@@ -17,16 +17,16 @@ Cada materia tiene una nota índice. Arrancá por ahí.
 | Materia | Cursada | Temas |
 |---|---|---|
 | [Matemática Discreta](Materia%20-%20Discrete%20Math.md) | 1C 2024 | grafos, caminos, árboles, planaridad, coloreo |
+| [Programación Imperativa](Materia%20-%20PI.md) | 1C 2024 | C, punteros, listas, recursividad, TADs |
 | [Programación Orientada a Objetos](Materia%20-%20POO.md) | 2C 2024 | Java, herencia, generics, colecciones, streams, Ruby |
-| [Química](Materia%20-%20Quimica.md) | 2C 2024 | uniones, cinética, equilibrio, buffers, titulación, electroquímica |
 | [Arquitectura de Computadoras](Materia%20-%20Arqui.md) | 1C 2025 | assembler x86, ASM y C, interrupciones, caché, paginación, ARM |
 | [Estructuras de Datos y Algoritmos](Materia%20-%20EDA.md) | 1C 2025 | complejidad, árboles, grafos, hashing, técnicas algorítmicas |
-| [Bases de Datos](Materia%20-%20BD.md) | 2C 2025 | E/R, álgebra relacional, SQL, normalización, triggers |
 | [Interacción Humano-Computadora](Materia%20-%20HCI.md) | 2C 2025 | diseño centrado en el usuario, usabilidad, heurísticas |
 | [Sistemas Operativos](Materia%20-%20SO.md) | 2C 2025 | procesos, scheduling, IPC, memoria, file system |
-| [Métodos Numéricos](Materia%20-%20MNA.md) | 1C 2026 | álgebra lineal, diagonalización, LU/QR/SVD, cuadrados mínimos |
-| [Programación Imperativa](Materia%20-%20PI.md) | 1C 2026 | C, punteros, listas, recursividad, TADs |
+| [Bases de Datos](Materia%20-%20BD.md) | 1C 2026 | E/R, álgebra relacional, SQL, normalización, triggers |
+| [Métodos Numéricos](Materia%20-%20MNA.md) | 1C 2026 | álgebra lineal, diagonalización, LU/QR/SVD, cuadrados mínimos, Fourier |
 | [Protocolos de Comunicación](Materia%20-%20Protos.md) | 1C 2026 | HTTP, DNS, mail, TCP/UDP, IP, routing, SSH, sockets |
+| [Química](Materia%20-%20Quimica.md) | 1C 2026 | uniones, cinética, equilibrio, buffers, titulación, electroquímica |
 | [Teoría de Lenguajes y Autómatas](Materia%20-%20TLA.md) | 1C 2026 | autómatas, gramáticas, parsing LL/LR, Turing |
 | [Criptografía y Seguridad](Materia%20-%20Criptografía%20y%20Seguridad.md) | 2C 2026 | cifrado simétrico y asimétrico, MACs, firma digital |
 | [Derecho](Materia%20-%20Derecho.md) | 2C 2026 | fuentes, persona, obligaciones, responsabilidad civil, derecho comercial, marcas y patentes |
@@ -34,7 +34,8 @@ Cada materia tiene una nota índice. Arrancá por ahí.
 | [Machine Learning](Materia%20-%20Machine%20Learning.md) | 2C 2026 | supervisado, KNN/SVM/árboles, bias-variance, no supervisado |
 | [Proyecto de Aplicaciones Web](Materia%20-%20PAW.md) | 2C 2026 | Spring, Maven, arquitectura web |
 
-Las materias de 2C 2026 están en curso, así que todavía se van completando.
+La única materia en curso es Proyecto de Aplicaciones Web. En las de 2026 (salvo PAW), la nota índice tiene además un
+resumen por tema y una tabla de "qué usar según el problema".
 
 ## Cómo navegarlo
 

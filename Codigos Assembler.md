@@ -54,13 +54,13 @@ categories:
 >         ;mas codigo ...
 > 
 > print:
->         mov eax, 4              ; FileDescriptor (STDOUT)
->         mov ebx, 1              ; ID del Syscall WRITE
+>         mov eax, 4              ; ID del Syscall WRITE
+>         mov ebx, 1              ; FileDescriptor (STDOUT)
 > 			  int 80h                 ;Ejecucion de la llamada
 >         ret
 > 
 > end:
->         mov eax, 0              ; ID del Syscall EXIT
+>         mov eax, 1              ; ID del Syscall EXIT
 >         mov ebx, 0              ; Valor de Retorno
 >         int 80h                 ; Ejecucion de la llamada
 > 

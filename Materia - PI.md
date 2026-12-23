@@ -3,7 +3,7 @@ categories:
   - "[[ITBA.base|ITBA]]"
 Materia: "[[PI.base|PI]]"
 Cuatrimestre: "1C"
-Año: 2026
+Año: 2024
 temas:
   - C
   - Punteros

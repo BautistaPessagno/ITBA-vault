@@ -83,6 +83,10 @@ verificar una nota contra lo que dio la cátedra.
 - Los nombres de las subcarpetas son heredados y **no coinciden** con los `.base`
   (p. ej. `criptografia_&_seguridad/` ↔ `Criptografía y Seguridad.base`). Resolvé la
   materia por similitud, no por igualdad exacta.
+- Sólo queda acá el material de lo que está en uso. El de las materias terminadas está en el
+  pendrive `KINGSTON`, en `/Volumes/KINGSTON/ITBA/Pasados/A<año>C<cuatri>/` (p. ej. `A4C1` =
+  2C 2026, `A3C2` = 1C 2026). Cada nota `Materia - <Nombre>.md` dice dónde está el suyo. Si el
+  pendrive no está conectado, avisá en vez de asumir que el material no existe.
 - No está versionado (está en `.gitignore`): lo que se borre o pise acá no se recupera con
   git. No borres ni renombres archivos de `_Material/` sin pedirlo.
 - Puede haber archivos que están solo en la nube (no descargados). Si uno no se puede
@@ -130,6 +134,21 @@ temas:
 4. **Escribir en español**, salvo que estés editando una nota que ya está en inglés.
 5. Linkear al `.base` de la materia en el cuerpo para que aparezca en esa vista.
 6. Agregar el bloque de notas relacionadas (abajo).
+
+## Organizar por contenido, no por examen
+
+Las notas permanentes se ordenan por **tema**. No crees notas permanentes por parcial, final o
+defensa: la teoría va a la nota del tema, los ejercicios a la práctica (agrupados por tipo) y los
+V/F a un bloque "Preguntas de repaso" del tema. Los planes de estudio y fechas no se guardan.
+
+Al terminar una materia:
+
+1. Integrar lo que quedó en notas de examen y archivar los originales en `notas-parciales/`,
+   dentro de la carpeta de la materia en el Kingston.
+2. Completar `Materia - <Nombre>.md`: resumen por tema, índice de clases, "Qué usar según el
+   problema" y "Material archivado". Molde: `Materia - TLA.md`.
+3. Si la materia tiene muchos comandos o fórmulas, armar una nota de cheatsheet
+   (molde: `Protos - Cheatsheet de comandos.md`).
 
 ## Notas relacionadas
 
