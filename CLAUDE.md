@@ -83,7 +83,9 @@ verificar una nota contra lo que dio la cátedra.
 - Los nombres de las subcarpetas son heredados y **no coinciden** con los `.base`
   (p. ej. `criptografia_&_seguridad/` ↔ `Criptografía y Seguridad.base`). Resolvé la
   materia por similitud, no por igualdad exacta.
-- Sólo queda acá el material de lo que está en uso. El de las materias terminadas está en el
+- Los libros, lecturas y apuntes de referencia de cada materia quedan siempre acá, en
+  `<materia>/bibliografia/`, aunque la materia haya terminado. No se borran al archivar.
+- Del resto, sólo queda acá el material de lo que está en uso. El de las materias terminadas está en el
   pendrive `KINGSTON`, en `/Volumes/KINGSTON/ITBA/Pasados/A<año>C<cuatri>/` (p. ej. `A4C1` =
   2C 2026, `A3C2` = 1C 2026). Cada nota `Materia - <Nombre>.md` dice dónde está el suyo. Si el
   pendrive no está conectado, avisá en vez de asumir que el material no existe.

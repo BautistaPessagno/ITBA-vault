@@ -117,6 +117,16 @@ La versión larga, protocolo por protocolo, está en [Resumen Protos](Resumen%20
 
 Proxy **SOCKS5** concurrente en C, con un protocolo propio de administración: [Protos TP](Protos%20TP.md) (con la teoría aplicada), [Diseño de protocolos](Diseño%20de%20protocolos.md) y [spec](spec.md).
 
+## Libros y fuentes
+
+Los RFC que cita la guía práctica, en `_Material/protos/bibliografia/RFC/`:
+
+- **DNS:** [RFC 1034](_Material/protos/bibliografia/RFC/RFC%201034.pdf) (conceptos), [RFC 1035](_Material/protos/bibliografia/RFC/RFC%201035.pdf) (implementación), [RFC 1033](_Material/protos/bibliografia/RFC/RFC%201033.pdf) (administración), [RFC 819](_Material/protos/bibliografia/RFC/RFC%20819.pdf) (nombres de dominio), [RFC 2181](_Material/protos/bibliografia/RFC/RFC%202181.pdf) (aclaraciones), [RFC 2308](_Material/protos/bibliografia/RFC/RFC%202308.pdf) (caché negativa), [RFC 4033](_Material/protos/bibliografia/RFC/RFC%204033.pdf) (DNSSEC), [RFC 6672](_Material/protos/bibliografia/RFC/RFC%206672.pdf) (DNAME), [RFC 7719](_Material/protos/bibliografia/RFC/RFC%207719.pdf) (terminología; reemplazada por la 8499)
+- **HTTP:** [RFC 7230](_Material/protos/bibliografia/RFC/RFC%207230.pdf) (HTTP/1.1; reemplazada por la 9110 y la 9112), [RFC 2616](_Material/protos/bibliografia/RFC/RFC%202616.pdf) (HTTP/1.1 original; reemplazada), [RFC 7540](_Material/protos/bibliografia/RFC/RFC%207540.pdf) (HTTP/2; reemplazada por la 9113), [RFC 6585](_Material/protos/bibliografia/RFC/RFC%206585.pdf) (códigos de estado), [RFC 6266](_Material/protos/bibliografia/RFC/RFC%206266.pdf) (Content-Disposition)
+- **Mail:** [RFC 5321](_Material/protos/bibliografia/RFC/RFC%205321.pdf) (SMTP), [RFC 5322](_Material/protos/bibliografia/RFC/RFC%205322.pdf) (formato del mensaje), [RFC 1939](_Material/protos/bibliografia/RFC/RFC%201939.pdf) (POP3), [RFC 2045](_Material/protos/bibliografia/RFC/RFC%202045.pdf) (MIME, parte 1), [RFC 2046](_Material/protos/bibliografia/RFC/RFC%202046.pdf) (MIME, parte 2), [RFC 7208](_Material/protos/bibliografia/RFC/RFC%207208.pdf) (SPF)
+- **URI y formatos:** [RFC 3986](_Material/protos/bibliografia/RFC/RFC%203986.pdf) (URI), [RFC 3987](_Material/protos/bibliografia/RFC/RFC%203987.pdf) (IRI), [RFC 6570](_Material/protos/bibliografia/RFC/RFC%206570.pdf) (URI Template), [RFC 5234](_Material/protos/bibliografia/RFC/RFC%205234.pdf) (ABNF), [RFC 4648](_Material/protos/bibliografia/RFC/RFC%204648.pdf) (Base64), [RFC 3629](_Material/protos/bibliografia/RFC/RFC%203629.pdf) (UTF-8), [RFC 20](_Material/protos/bibliografia/RFC/RFC%2020.pdf) (ASCII)
+- **Otros:** [RFC 1928](_Material/protos/bibliografia/RFC/RFC%201928.pdf) (SOCKS5), [RFC 854](_Material/protos/bibliografia/RFC/RFC%20854.pdf) (Telnet), [RFC 3912](_Material/protos/bibliografia/RFC/RFC%203912.pdf) (WHOIS), [RFC 2453](_Material/protos/bibliografia/RFC/RFC%202453.pdf) (RIPv2), [RFC 1812](_Material/protos/bibliografia/RFC/RFC%201812.pdf) (routers IPv4)
+
 ## Material archivado
 
 En el Kingston, carpeta `ITBA/Pasados/A3C2/protos/`. Las notas de defensa del TP y el resumen original están en `notas-parciales/`. La guía de ejercicios y el PDF de laboratorio de IP siguen en `_Material/protos/`.

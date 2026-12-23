@@ -254,6 +254,10 @@ Lo primero a mirar en cada uno es **qué recibe** el adversario.
 
 **stegobmp**: programa en C que oculta y recupera archivos en imágenes BMP con LSB1, LSB4 y LSBI, con cifrado opcional, más el estegoanálisis de cuatro imágenes de la cátedra. Código: repo `proyectos_itba/stegobmp`.
 
+## Libros y fuentes
+
+Los PDF de los libros, las lecturas recomendadas y los manuales están enlazados en [Cripto - Bibliografía](Cripto%20-%20Bibliograf%C3%ADa.md#PDF%20disponibles).
+
 ## Material archivado
 
-En el Kingston, carpeta `ITBA/Pasados/A4C1/Criptografia_y_Seguridad/`: teóricas, prácticas, guías, exámenes, libros y el TP. Los resúmenes y guías de estudio originales de los parciales y el final están en `notas-parciales/`.
+En el Kingston, carpeta `ITBA/Pasados/A4C1/Criptografia_y_Seguridad/`: teóricas, prácticas, guías, exámenes y el TP. Los resúmenes y guías de estudio originales de los parciales y el final están en `notas-parciales/`.

@@ -154,6 +154,16 @@ Todas las unidades cierran con **Preguntas de repaso** con respuesta.
 - [Contenido del TP: Fluir S.A.S.](Derecho%20-%20TP%20grupal%20-%20Contenido.md): un emprendimiento analizado con todas las unidades y un conflicto por una campaña copiada.
 - [Contratos de Fluir](Derecho%20-%20TP%20grupal%20-%20Contratos%20Fluir.md): instrumento constitutivo, contrato de trabajo, términos y condiciones, agencia e influencer.
 
+## Libros y fuentes
+
+En `_Material/derecho/bibliografia/`:
+
+- **Libro de la materia:** [Nociones de Derecho para estudiantes de otras carreras universitarias](_Material/derecho/bibliografia/Libro%20de%20derecho.pdf), escaneado y sin texto buscable. Los recortes de [contratos](_Material/derecho/bibliografia/Nociones%20de%20Derecho%20-%20Recorte%20Unidad%206%20%28contratos%29.pdf) y [derecho laboral](_Material/derecho/bibliografia/Nociones%20de%20Derecho%20%28Recorte%20Unidad%209%29.pdf) sí permiten buscar.
+- **Responsabilidad civil y persona:** [Picasso](_Material/derecho/bibliografia/Picasso,%20Sebasti%C3%A1n.pdf), [sentencia de daños y perjuicios](_Material/derecho/bibliografia/SENTENCIA%20DA%C3%91OS%20Y%20PERJUICIOS%20%28RUBROS%20ACEPTADOS%20Y%20RUBROS%20RECHAZADOS=%20%281%29.pdf), [sentencia de restricción de capacidad](_Material/derecho/bibliografia/SENTENCIA%20RESTRICCION%20DE%20CAPACIDAD%20%281%29.pdf)
+- **Comercial:** [introducción al derecho comercial](_Material/derecho/bibliografia/Introduccion%20al%20Derecho%20Comercial%20-%20Transferencia%20de%20Fondo%20de%20Comercial.pdf), [transferencia de fondo de comercio (Molina Sandoval)](_Material/derecho/bibliografia/Transferencia%20de%20Fondo%20de%20Comercio%20-%20Sandoval.pdf)
+- **Marcas:** [caso Botox](_Material/derecho/bibliografia/BOTOX%20CASO%20MARCA%20DILUCION%20MARCA%20NOTORIA.pdf), [caso Buquebus](_Material/derecho/bibliografia/BUQUEBUS%20PUBLICIDAD%20.pdf), [caso Boca Juniors](_Material/derecho/bibliografia/Caso%20BOCA%20JUNIORS%20MARCAS.docx)
+- **Contratos:** [la forma en los contratos (Padilla)](_Material/derecho/bibliografia/FORMA%20DE%20LOS%20CONTRATOS%20-%20Sobre%20la%20forma%20y%20la%20labor%20de%20los%20notarios.pdf)
+
 ## Material archivado
 
-Las diapositivas, el libro, los modelos de examen y las notas de estudio de cada parcial están en el Kingston, en `ITBA/Pasados/A4C1/Derecho/`.
+Las diapositivas, los modelos de examen y las notas de estudio de cada parcial están en el Kingston, en `ITBA/Pasados/A4C1/Derecho/`.

@@ -150,6 +150,15 @@ Cada nota de clase termina con preguntas de repaso y verdaderos o falsos de su t
 | Cuota, saldo, refinanciar, comparar financiaciones | [Práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md), secciones 1 y 3 |
 | VAN de un proyecto, reemplazo de máquina | [Práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md), secciones 2 y 4 |
 
+## Libros y fuentes
+
+En `_Material/economia/bibliografia/`:
+
+- [Apunte de Economía para Ingenieros](_Material/economia/bibliografia/13-03-06%20APUNTE%20EPI.pdf) (Dreizzen, Filgueira, Ventura y Yáñez, 2013)
+- [La empresa y la información contable](_Material/economia/bibliografia/2_LA%20EMPRESA%20Y%20LA%20INFORMACION%20CONTABLE%20%28actualizado%29.pdf)
+
+La cátedra también cita *Economía para Ingenieros* (Cepeda, en el cronograma; Lacalle, caps. IX a XII, en macro) y el apunte remite a *Finanzas* (Bodie y Merton). Son libros comerciales y no tengo el PDF.
+
 ## Material archivado
 
-Los PDF de teóricas, las guías, los libros, los parciales y finales viejos y los apuntes originales que se integraron en estas notas están en el Kingston: `ITBA/Pasados/A4C1/Economia/`. La clase del 6 de octubre tiene [grabación en Wispr Flow](https://notes.wisprflow.ai/shared/TZp3NQYIsCsw7L2L0Jyvhr1VKUL81m6R2aol_7egJSM).
+Los PDF de teóricas, las guías, los parciales y finales viejos y los apuntes originales que se integraron en estas notas están en el Kingston: `ITBA/Pasados/A4C1/Economia/`. La clase del 6 de octubre tiene [grabación en Wispr Flow](https://notes.wisprflow.ai/shared/TZp3NQYIsCsw7L2L0Jyvhr1VKUL81m6R2aol_7egJSM).

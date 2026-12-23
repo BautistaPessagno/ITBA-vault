@@ -28,6 +28,41 @@ La bibliografía oficial de 72.44 tiene 2 libros **básicos** y 5 **de consulta*
 > Para **toda la materia**: **Bishop**. Cubre casi todo el 2do parcial y tiene criptografía introductoria.
 > Para la **parte de criptografía**: **Katz & Lindell**. Las clases 2–4 siguen su enfoque (experimentos EAV/CPA/CCA, PRF/PRP, definiciones formales).
 
+## PDF disponibles
+
+Los archivos están en `_Material/criptografia_&_seguridad/bibliografia/`. No se versionan, así que en GitHub estos links no abren.
+
+**Libros**
+
+- [Katz & Lindell, *Introduction to Modern Cryptography* (3ª ed.)](_Material/criptografia_&_seguridad/bibliografia/Introduction%20to%20Modern%20Cryptography;%20Third%20Edition%20.pdf)
+- [Anderson, *Security Engineering* (3ª ed., 2020)](_Material/criptografia_&_seguridad/bibliografia/Anderson%20-%20Security%20Engineering%20%283a%20ed,%202020%29.pdf): edición gratuita del autor. Los capítulos citados en esta nota son de la 2ª ed. y la numeración cambia.
+- [Menezes, van Oorschot y Vanstone, *Handbook of Applied Cryptography*](_Material/criptografia_&_seguridad/bibliografia/Menezes,%20van%20Oorschot%20y%20Vanstone%20-%20Handbook%20of%20Applied%20Cryptography.pdf): los 15 capítulos y el índice, del sitio de los autores. La licencia permite una copia para uso personal.
+
+**Lecturas que recomiendan las clases**
+
+| Lectura | Clase |
+|---|---|
+| [RFC 8446 - TLS 1.3](_Material/criptografia_&_seguridad/bibliografia/RFC%208446%20-%20TLS%201.3.pdf) | 5 |
+| [Zoller - TLS renegotiation vulnerability](_Material/criptografia_&_seguridad/bibliografia/Zoller%20-%20TLS%20renegotiation%20vulnerability.pdf) | 5 |
+| [Bell y LaPadula (1976) - Unified Exposition and Multics Interpretation](_Material/criptografia_&_seguridad/bibliografia/Bell%20y%20LaPadula%20%281976%29%20-%20Unified%20Exposition%20and%20Multics%20Interpretation.pdf) | 6 (práctica) |
+| [Biba (1975) - Integrity Considerations for Secure Computer Systems](_Material/criptografia_&_seguridad/bibliografia/Biba%20%281975%29%20-%20Integrity%20Considerations%20for%20Secure%20Computer%20Systems.pdf) | 6 (práctica) |
+| [Clark y Wilson (1987) - A Comparison of Commercial and Military Computer Security Policies](_Material/criptografia_&_seguridad/bibliografia/Clark%20y%20Wilson%20%281987%29%20-%20A%20Comparison%20of%20Commercial%20and%20Military%20Computer%20Security%20Policies.pdf) | 6 (práctica) |
+| [RFC 4226 - HOTP](_Material/criptografia_&_seguridad/bibliografia/RFC%204226%20-%20HOTP.pdf) | 7 |
+| [RFC 6238 - TOTP](_Material/criptografia_&_seguridad/bibliografia/RFC%206238%20-%20TOTP.pdf) | 7 |
+| [NIST SP 800-207 - Zero Trust Architecture](_Material/criptografia_&_seguridad/bibliografia/NIST%20SP%20800-207%20-%20Zero%20Trust%20Architecture.pdf) | 10 |
+| [CISA (2024) - Framing Software Component Transparency (SBOM)](_Material/criptografia_&_seguridad/bibliografia/CISA%20%282024%29%20-%20Framing%20Software%20Component%20Transparency%20%28SBOM%29.pdf) | 10 |
+| [OSSTMM 3 - Open Source Security Testing Methodology Manual](_Material/criptografia_&_seguridad/bibliografia/OSSTMM%203%20-%20Open%20Source%20Security%20Testing%20Methodology%20Manual.pdf) | 10b |
+| [Ley 25.326 - Proteccion de datos personales](_Material/criptografia_&_seguridad/bibliografia/Ley%2025.326%20-%20Proteccion%20de%20datos%20personales.pdf) | 11 |
+
+**Apuntes y manuales**
+
+- Matemática: [cuerpos finitos](_Material/criptografia_&_seguridad/bibliografia/Cuerpos%20Finitos%20-%20ITBA%202021%281%29.pdf), [teoría de números](_Material/criptografia_&_seguridad/bibliografia/DirtyGuidToNumberTheory.pdf), [probabilidad y criptografía](_Material/criptografia_&_seguridad/bibliografia/probabilidad%20y%20criptografia%281%29.pdf), [teoría de la información (Stone)](_Material/criptografia_&_seguridad/bibliografia/informationtheory.pdf)
+- Algoritmos: [descripción de DES](_Material/criptografia_&_seguridad/bibliografia/des.pdf)
+- OpenSSL y Java: [manual de OpenSSL](_Material/criptografia_&_seguridad/bibliografia/Manual%20para%20programar%20con%20Openssl.pdf), [anexo para OpenSSL 1.1](_Material/criptografia_&_seguridad/bibliografia/Anexo.pdf), [OpenSSL y JCA](_Material/criptografia_&_seguridad/bibliografia/apunte_openssl_jca.pdf), [criptografía en Java](_Material/criptografia_&_seguridad/bibliografia/Manual%20de%20Criptografia%20en%20entornos%20Java.pdf), [PBKDF2 en Java](_Material/criptografia_&_seguridad/bibliografia/Apunte%20PBKDF2%20Java.pdf)
+- Esteganografía (TP): [LSB con inversión de bits](_Material/criptografia_&_seguridad/bibliografia/16Vol80No2.pdf)
+
+**Sin PDF gratuito:** Bishop, Schneier, Pfleeger y *24 Deadly Sins*.
+
 ## Ranking
 
 | # | Libro | Tipo | Para qué sirve |

@@ -122,6 +122,15 @@ No hay apunte ni teórica de las clases 5, 10 y 13.
 
 Código: repo `proyectos_itba/machine_learining/TP/machine-learning`.
 
+## Libros y fuentes
+
+En `_Material/machine_learining/bibliografia/`, las lecturas que cita la clase 3:
+
+- [Zinkevich, *Rules of Machine Learning*](_Material/machine_learining/bibliografia/Zinkevich%20-%20Rules%20of%20Machine%20Learning.pdf)
+- [Sculley et al., *Hidden Technical Debt in Machine Learning Systems* (2015)](_Material/machine_learining/bibliografia/Sculley%20et%20al%20%282015%29%20-%20Hidden%20Technical%20Debt%20in%20ML%20Systems.pdf)
+
+La cátedra también cita *Hands-On Machine Learning* (Géron) y *Designing Machine Learning Systems* (Huyen), que son comerciales. *Deep Learning* (Goodfellow, Bengio y Courville), mencionado en la clase 2, se lee gratis en [deeplearningbook.org](https://www.deeplearningbook.org/).
+
 ## Material archivado
 
 En el Kingston, carpeta `ITBA/Pasados/A4C1/Machine_Learning/`: teóricas en `teoricas/`, consignas y datos de los TPs en `TP/`, y los guiones de defensa originales en `notas-parciales/`.
