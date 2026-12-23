@@ -5,9 +5,12 @@ Tags: []
 Created: 2026-05-1517:09
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - Electroquimica
-  - celdas galvanicas
-  - redox
+  - Electroquímica
+  - Redox
+  - Celdas galvánicas
+  - Potencial de reducción
+  - Ecuación de Nernst
+  - Celdas de concentración
 ---
 # Electroquímica Primera Parte: Condiciones estándar
 ![](Attachments/Pasted%20image%2020260515171147.png)
@@ -206,6 +209,86 @@ se puede ver la fora de recta que tiene
 
 ---
 
+## Resumen
+
+### Balancear por ion-electrón
+
+En una reacción **redox** una especie se **oxida** (pierde $e^-$, sube su número de oxidación) y otra
+se **reduce** (gana $e^-$). Para balancear:
+1. Separar en dos **hemirreacciones** (oxidación y reducción).
+2. Balancear el átomo que cambia, luego **O con $H_2O$**, **H con $H^+$** (medio ácido). En medio
+   básico, agregar $OH^-$ a ambos lados para neutralizar los $H^+$.
+3. Balancear carga con $e^-$.
+4. Multiplicar cada hemirreacción para **igualar los $e^-$** y sumar.
+
+### Celda galvánica
+
+Aprovecha una reacción **espontánea** para producir electricidad. Componentes: dos electrodos, dos
+electrolitos y un **puente salino**.
+
+> [!important] Ánodo vs Cátodo
+> - **Ánodo** → ocurre la **oxidación** → polo **negativo** (–).
+> - **Cátodo** → ocurre la **reducción** → polo **positivo** (+).
+> - Los electrones van del ánodo al cátodo por el cable.
+
+**Notación de celda:** `Ánodo / ion (c) // ion (c) / Cátodo`. La doble barra `//` es el puente salino;
+la simple `/` una interfaz. El **ánodo va a la izquierda**.
+
+### Potencial y espontaneidad
+
+$$\Delta E^\circ = E^\circ_{\text{cátodo}} - E^\circ_{\text{ánodo}}\quad(\text{ambos como potenciales de reducción})$$
+$$\Delta G = -n F\,\Delta E$$
+
+| $\Delta E$ | $\Delta G$ | Reacción |
+|---|---|---|
+| $> 0$ | $< 0$ | **espontánea** (pila funciona) |
+| $= 0$ | $= 0$ | equilibrio |
+| $< 0$ | $> 0$ | no espontánea (necesita electrólisis) |
+
+### Nernst
+
+$$\boxed{\Delta E = \Delta E^\circ - \frac{0{,}059}{n}\log Q}\qquad Q=\frac{[\text{productos}]}{[\text{reactivos}]}$$
+- **Constante de equilibrio:** en el equilibrio $\Delta E=0$ y $Q=K$:
+  $$\log K = \frac{n\,\Delta E^\circ}{0{,}059}$$
+- **Dependencia con el pH:** si en la reacción aparecen $H^+$/$OH^-$, $\Delta E$ depende del pH (relación lineal con el pH). Sirve para hallar el pH al que la reacción se invierte ($\Delta E=0$).
+- **Celdas de concentración:** $\Delta E^\circ=0$ (mismo electrodo en ambos lados); el potencial nace solo de la diferencia de concentraciones.
+
+> [!tip] Truco para hallar $n$
+> Planteá el balance redox completo: la cantidad de electrones intercambiados es el $n$ de Nernst.
+
+---
+
+## Receta
+
+1. Identificar quién se oxida y quién se reduce (mayor $E^\circ$ de reducción → es el cátodo).
+2. $\Delta E^\circ = E^\circ_{cát}-E^\circ_{án}$. Si $>0$, espontánea como está escrita.
+3. Si las concentraciones ≠ 1 M, aplicar Nernst con el $Q$ y el $n$ del balance.
+
+---
+
+## Ejercicios resueltos
+
+### Ejemplo 1: fem de una pila Zn / H⁺
+`Zn / Zn²⁺(0,1 M) // H⁺(0,05 M) / H₂(0,2 atm) / Pt`. Ánodo: $Zn\to Zn^{2+}+2e^-$; cátodo: $2H^++2e^-\to H_2$.
+Global: $Zn + 2H^+ \to Zn^{2+}+H_2$, $n=2$, $\Delta E^\circ=0-(-0{,}76)=0{,}76$ V:
+$$\Delta E = 0{,}76-\frac{0{,}059}{2}\log\frac{P_{H_2}\,[Zn^{2+}]}{[H^+]^2}=0{,}76-\frac{0{,}059}{2}\log\frac{0{,}2\cdot0{,}1}{(0{,}05)^2}=\boxed{0{,}73\ \text{V}}$$
+
+### Ejemplo 2: K y pH de inversión
+`Ag/Ag⁺(0,01) // MnO₄⁻(0,01); H⁺(x); Mn²⁺(0,01)/Pt`. Reducción $MnO_4^-$ ($n=5$), oxidación Ag.
+$E^\circ=E^\circ_{MnO_4^-/Mn^{2+}}-E^\circ_{Ag^+/Ag}=1{,}51-0{,}80=0{,}71$ V.
+$$\log K=\frac{n\,E^\circ}{0{,}059}=\frac{5\cdot0{,}71}{0{,}059}=60{,}17\Rightarrow K=10^{60{,}17}$$
+**b)** Se invierte cuando $\Delta E=0$, es decir $Q=K$. Con $5\,Ag+MnO_4^-+8H^+\to5\,Ag^++Mn^{2+}+4H_2O$:
+
+$$Q=\frac{[Ag^+]^5[Mn^{2+}]}{[MnO_4^-][H^+]^8}=\frac{10^{-10}}{[H^+]^8}=10^{60{,}17}\Rightarrow [H^+]=10^{-8{,}77}\Rightarrow\boxed{pH=8{,}77}$$
+
+### Ejemplo 3: Espontaneidad y pH de equilibrio
+$Br^- + MnO_4^- + H_2O \rightleftharpoons BrO_3^- + MnO_2(s) + OH^-$, con todas las [especies]=1 M y $[OH^-]=1{,}7\times10^{-7}$.
+Balanceada ($n=6$), $\Delta E^\circ=0{,}59-0{,}61=-0{,}02$… se calcula
+$\Delta E=-0{,}02-\frac{0{,}059}{6}\log[OH^-]^2 = 0{,}11$ V $>0$ → **espontánea** en esas condiciones.
+**b)** Equilibrio ($\Delta E=0$): $[OH^-]=0{,}096$ M. **c)** $\log K=\frac{6(-0{,}02)}{0{,}059}\Rightarrow K=9{,}2\times10^{-3}$.
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -213,7 +296,7 @@ se puede ver la fora de recta que tiene
 **Misma materia (Química)**
 
 - [Equilibrio Quimico](Equilibrio%20Quimico.md) — espontaneidad y equilibrio
-- [Resumen Segundo Parcial Química](Resumen%20Segundo%20Parcial%20Química.md) — resumen del segundo parcial
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
+- [Electrólisis](Electrólisis.md) — el proceso inverso: forzar una reacción no espontánea
+- [Química - Formulario](Química%20-%20Formulario.md) — tabla de potenciales estándar
 
 <!-- notas-relacionadas:fin -->

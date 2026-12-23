@@ -9,7 +9,10 @@ Tags:
 Created: 2026-03-2010:18
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - Estados de Agregacion
+  - Estados de agregación
+  - Fuerzas intermoleculares
+  - Tipos de sólidos
+  - Punto de ebullición
 ---
 # Sólidos y Líquidos
 
@@ -92,6 +95,40 @@ sustanicias polares se mezclan bien entre si, y no polares prefieren otras no po
 
 ---
 
+## Fuerzas intermoleculares, de más débil a más fuerte
+
+| Fuerza | Entre qué | Fuerza relativa |
+|---|---|---|
+| **London / dispersión** | *Todas* las moléculas (única en las **no polares**). Dipolos instantáneos; crece con la **masa molar / polarizabilidad** | Más débil |
+| **Debye** (dipolo–dipolo inducido) | Molécula polar induce dipolo en una no polar | ↓ |
+| **Keesom** (dipolo–dipolo) | Entre moléculas **polares** | ↑ |
+| **Puente de hidrógeno** | H unido a **F, O o N** con otro F/O/N | Más fuerte (de las intermol.) |
+| Ión–dipolo | Ión + molécula polar (soluciones) | Muy fuerte |
+
+Más fuerza intermolecular significa más energía para separar las moléculas: **mayor punto de ebullición** y menor volatilidad.
+
+---
+
+## Tipos de sólidos
+
+| Sólido | Unión | Propiedades |
+|---|---|---|
+| **Iónico** | Iónica (red de iones) | Duros, frágiles, alto punto de fusión |
+| **Metálico** | Metálica | Conductores, maleables |
+| **Covalente / red** | Covalente en toda la red (diamante, $SiO_2$) | Muy duros, altísimo p. de fusión |
+| **Molecular** | London / dipolo / puente H | Blandos, bajo p. de fusión |
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| Las moléculas no polares siempre tienen menor punto de ebullición que las polares | **F**: sólo a igual masa molar. London crece con la masa, así que una no polar grande puede superar a una polar chica |
+| Los sólidos iónicos conducen sólo disueltos en agua | **F**: también conducen **fundidos**. No conducen en estado sólido porque los iones están fijos |
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -100,6 +137,5 @@ sustanicias polares se mezclan bien entre si, y no polares prefieren otras no po
 
 - [Cambios de Estados](Cambios%20de%20Estados.md) — transiciones entre estados
 - [Uniones Químicas](Uniones%20Químicas.md) — fuerzas intermoleculares
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

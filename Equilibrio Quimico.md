@@ -5,11 +5,11 @@ Tags: []
 Created: 2026-04-1612:44
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - endotermica
-  - exotermica
-  - equilibrio
-  - constante de equilibrio
-  - cociente de reaccion
+  - Equilibrio químico
+  - Constante de equilibrio
+  - Kc y Kp
+  - Cociente de reacción
+  - Le Chatelier
 ---
 # Equilibrio Químico
 mas haya de que algunas reacciones las consideramos completas. 
@@ -86,7 +86,7 @@ se usa para saber si esta en equilibrio o no
 - temperatura
 
 >[!important]
->solo la temperatura cambia el equilibrio
+>solo la temperatura cambia el **valor de la constante**. La concentración y la presión desplazan el equilibrio sin cambiar $K$
 
 
 ![](Attachments/Pasted%20image%2020260416143225.png)
@@ -100,6 +100,43 @@ en el dos por ejemplo si disminuye la presion va a productos y en la segunda no 
 
 ---
 
+## Resumen
+
+### Operar con constantes
+
+- **$K_p$** (gases, con presiones parciales): $K_p=K_c\,(RT)^{\Delta n}$, con $\Delta n=$ (moles gas productos − reactivos).
+- **Relación con velocidades:** $K=\dfrac{k_{directa}}{k_{inversa}}$.
+- Manipular reacciones: invertir → $1/K$; multiplicar por $n$ → $K^n$; sumar → se multiplican las $K$.
+
+### Cociente de reacción $Q$
+
+Mismo formato que $K$ pero con concentraciones **de cualquier momento**:
+- $Q<K$ → avanza hacia **productos**. $Q=K$ → equilibrio. $Q>K$ → avanza hacia **reactivos**.
+
+### Le Chatelier
+
+Si se perturba un sistema en equilibrio, este responde **contrarrestando** la perturbación:
+
+| Perturbación | Desplazamiento |
+|---|---|
+| ↑ reactivo (o ↓ producto) | hacia **productos** |
+| ↑ producto (o ↓ reactivo) | hacia **reactivos** |
+| ↑ presión (↓ volumen) | hacia el lado con **menos moles de gas** |
+| ↑ temperatura | hacia donde **absorbe** calor (endo: →productos; exo: →reactivos) |
+
+> [!important] Solo la **temperatura** cambia el valor de $K$. Concentración, presión y volumen desplazan el equilibrio pero **no** cambian $K$. Agregar/quitar un **sólido o líquido puro** no desplaza nada (actividad = 1).
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| Agregar más de un sólido puro desplaza el equilibrio | **F**: su actividad vale 1 y no aparece en $K$ |
+| Aumentar la presión cambia el valor de $K$ | **F**: puede desplazar el equilibrio, pero $K$ sólo cambia con la **temperatura** |
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -109,6 +146,5 @@ en el dos por ejemplo si disminuye la presion va a productos y en la segunda no 
 - [Cinetica Quimica](Cinetica%20Quimica.md) — velocidad de reacción
 - [Equilibrio de precipitacion](Equilibrio%20de%20precipitacion.md) — equilibrio heterogéneo
 - [Hidrólisis](Hidrólisis.md) — equilibrio ácido-base
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

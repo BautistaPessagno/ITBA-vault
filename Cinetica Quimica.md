@@ -5,7 +5,13 @@ Tags: []
 Created: 2026-04-1014:00
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - cinetica quimica
+  - Velocidad de reacción
+  - Ley de velocidad y orden
+  - Método integral
+  - Vida media
+  - Arrhenius
+  - Catalizadores
+  - Mecanismos de reacción
 ---
 # Cinetica Quimica
 ![](Attachments/Pasted%20image%2020260410140241.png)
@@ -122,7 +128,7 @@ para B cambia tan poco que podemos considerar B constante entonces
 $$
 k = Ae^{-(\frac{E_a}{RT})}
 $$
-$E_a =8.314J/K.mol$
+$R = 8{,}314\ J/(K\cdot mol)$ y $E_a$ es la energía de activación
 ![](Attachments/Pasted%20image%2020260410180549.png)
 ### Ecuacion de Arrhenius
 ![](Attachments/Pasted%20image%2020260410180955.png)
@@ -148,6 +154,40 @@ una etapa tiene que cumplir la ley de velocidades
 
 ---
 
+## Resumen del método integral
+
+Para un solo reactivo de coeficiente $a$, con la convención de la cátedra ($a\cdot k$):
+
+| Orden | Ley integrada | Recta ($y$ vs $t$) | $t_{1/2}$ |
+|:--:|:--|:--|:--|
+| **0** | $[A]=[A]_0-a k\,t$ | $[A]$ vs $t$ | $\dfrac{[A]_0}{2ak}$ |
+| **1** | $\ln[A]=\ln[A]_0-a k\,t$ | $\ln[A]$ vs $t$ | $\dfrac{\ln 2}{ak}$ |
+| **2** | $\dfrac{1}{[A]}=\dfrac{1}{[A]_0}+a k\,t$ | $\dfrac1{[A]}$ vs $t$ | $\dfrac{1}{ak\,[A]_0}$ |
+
+> [!tip] ¿Qué orden es? Se prueba con cuál de las tres columnas de $y$ da una **recta**. La pendiente vale $\pm ak$ (para orden 2 es $+ak$; orden 0 y 1, $-ak$).
+
+---
+
+## Arrhenius con dos temperaturas
+
+$$\ln\frac{k_2}{k_1}=\frac{E_a}{R}\left(\frac{1}{T_1}-\frac{1}{T_2}\right)$$
+
+Sirve para sacar $E_a$ si se sabe cómo cambia $k$, y al revés. La temperatura va **en Kelvin**.
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| $A+2B\to P$ es siempre de orden 3 | **F**: el orden sale del experimento. Coincide con los coeficientes sólo si la reacción es **elemental** |
+| Un catalizador acelera porque disminuye el número de etapas | **F**: ofrece un mecanismo alternativo con **menor $E_a$**, que puede tener incluso más etapas |
+| Un catalizador cambia la constante de equilibrio | **F**: se llega a la misma meseta, más rápido. Tampoco cambia $\Delta H$ |
+| ¿Qué etapa del mecanismo determina la velocidad? | La **lenta** |
+| ¿Qué es pseudo-orden? | El orden que se observa cuando un reactivo está en gran exceso y su concentración se absorbe en $k$ |
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -155,6 +195,5 @@ una etapa tiene que cumplir la ley de velocidades
 **Misma materia (Química)**
 
 - [Equilibrio Quimico](Equilibrio%20Quimico.md) — de la velocidad al equilibrio
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

@@ -7,8 +7,11 @@ Tags:
 Created: 2026-03-2708:23
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - solidos y liquidos
-  - cambios de estados
+  - Cambios de estado
+  - Presión de vapor
+  - Punto de ebullición
+  - Diagrama de fases
+  - Gas ideal
 ---
 # Cambios de Estados
 
@@ -66,6 +69,24 @@ tienen bajas fuerzas de atracción. se le es facil pasar a la fase vapor
 
 ---
 
+## Gas ideal
+
+$$PV=nRT \qquad n=\frac{m}{M_r}$$
+- **Presiones parciales (Dalton):** $P_{tot}=\sum P_i$, con $P_i=x_i\,P_{tot}$.
+
+---
+
+## Recipiente cerrado con una gota de líquido
+
+Recipiente cerrado de volumen $V$ a T, se mete una masa $m$ de líquido:
+1. Calcular $P_f$ **suponiendo que todo se evapora**: $n=m/M_r$, $P_f=nRT/V$.
+2. Comparar con $P_v(T)$:
+   - Si $P_f \le P_v$ → **se evapora todo**, no hay equilibrio L–V, $P_{sistema}=P_f$.
+   - Si $P_f > P_v$ → **queda líquido**, hay equilibrio L–V y $\boxed{P_{sistema}=P_v}$.
+3. Masa en fase vapor: $n_{vap}=\dfrac{P_v\,V}{RT}$ → $m_{vap}=n_{vap}\,M_r$; **masa líquida** = $m-m_{vap}$.
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -74,6 +95,5 @@ tienen bajas fuerzas de atracción. se le es facil pasar a la fase vapor
 
 - [Solidos y Liquidos](Solidos%20y%20Liquidos.md) — estados de la materia
 - [Uniones Químicas](Uniones%20Químicas.md) — fuerzas intermoleculares
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

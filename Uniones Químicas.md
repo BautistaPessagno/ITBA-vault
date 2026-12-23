@@ -9,7 +9,11 @@ Tags:
 Created: 2026-03-0813:29
 Materia: "[[Quimica.base|Quimica]]"
 temas:
-  - Uniones Quimicas
+  - Uniones químicas
+  - Configuración electrónica y Lewis
+  - Polaridad
+  - Geometría molecular (TRPECV)
+  - Hibridación
 ---
 # Uniones Químicas
 la union química es la fuerza que mantiene los atomos en una sustancia
@@ -210,10 +214,35 @@ dado que los orbitales atomicos del atomo central no tienen los ángulos necesar
 ## Hibridacion para 3 grupos
 ![](Attachments/Pasted%20image%2020260313084039.png)
 
+---
 
-## Preguntas
+## Configuración electrónica y Lewis
 
--
+- **Configuración electrónica:** orden de llenado $1s\,2s\,2p\,3s\,3p\,4s\,3d\dots$ Los **electrones de valencia** (última capa) son los que arman uniones.
+  - Ej: $H=1s^1$ · $C=1s^2\,2s^2\,2p^2$ (4 val.) · $N=1s^2\,2s^2\,2p^3$ (5 val.) · $O$ (6 val.) · halógenos (7 val.).
+- **Estructura de Lewis:** dibujar átomos con sus electrones de valencia, unir compartiendo pares y completar **octeto** (H con 2). El átomo central suele ser el menos electronegativo (nunca el H).
+  - Contar: pares enlazantes (uniones) y **pares libres** (no enlazantes) del átomo central → definen la geometría (ver TRPECV).
+
+---
+
+## Cómo saber si una molécula es polar
+
+1. Configuración electrónica del átomo central: cuántos electrones de valencia tiene.
+2. Estructura de Lewis.
+3. Contar los grupos alrededor del central: uniones más pares libres.
+4. Con eso, la geometría (tabla de [Resumen Grupos](#Resumen%20Grupos)).
+5. Sumar los vectores de momento dipolar. Si se cancelan, es **no polar**; si no, es **polar**.
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| Una molécula con todas sus uniones covalentes polares siempre es polar | **F**: depende de la geometría. En $CO_2$, $CCl_4$, $BF_3$ y $SF_6$ los momentos se cancelan |
+| Todas las moléculas lineales son no polares | **F**: $HCN$ es lineal y polar |
+| ¿Cuándo se forman moléculas? | Sólo con uniones covalentes. Las iónicas y las metálicas forman redes |
+| ¿Qué diferencia hay entre geometría electrónica y molecular? | La electrónica cuenta también los pares libres; la molecular, sólo la posición de los núcleos |
 
 ---
 
@@ -225,6 +254,5 @@ dado que los orbitales atomicos del atomo central no tienen los ángulos necesar
 
 - [Uniones Multiples](Uniones%20Multiples.md) — enlaces múltiples
 - [Solidos y Liquidos](Solidos%20y%20Liquidos.md) — cómo el enlace determina el estado
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

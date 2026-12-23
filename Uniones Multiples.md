@@ -26,6 +26,18 @@ la doble union es un pi y un sigma
 
 ---
 
+## Resumen
+
+| Enlace | Composición |
+|---|---|
+| Simple | 1 σ |
+| Doble | 1 σ + 1 π |
+| Triple | 1 σ + 2 π |
+
+La σ se solapa de frente, sobre el eje internuclear. La π se solapa de costado, por fuera del eje, y refuerza a la σ.
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -33,6 +45,5 @@ la doble union es un pi y un sigma
 **Misma materia (Química)**
 
 - [Uniones Químicas](Uniones%20Químicas.md) — tema principal
-- [Resumen Final Química](Resumen%20Final%20Química.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->
