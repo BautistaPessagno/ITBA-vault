@@ -92,7 +92,6 @@ Esto es **maleabilidad** (*malleability*): la propiedad de que modificar el ciph
 ![](Attachments/Pasted%20image%2020260828133346.png)
 se hace el XOR de cada uno para obtener el valor y eso hace que sepas el valor
 
-
 ![](Attachments/Pasted%20image%2020260828133456.png)
 
 El ataque necesita conocer el criptosistema y el **formato del mensaje**:
@@ -311,7 +310,7 @@ Formalmente, sea $F$ una función pseudoaleatoria. **CBC-MAC (tamaño fijo de me
   $$
 - **Vrfy:** $Vrfy_k(m,t) = 1 \iff t = Mac_k(m)$
 
-> [!warning] Diferencias con el cifrado CBC (fáciles de confundir en el parcial)
+> [!warning] Diferencias con el cifrado CBC (fáciles de confundir)
 > | | Cifrado CBC | CBC-MAC |
 > | --- | --- | --- |
 > | IV | aleatorio y público | **fijo en cero**, nunca aleatorio |
@@ -701,6 +700,26 @@ Clase de criptografía sobre ataques de texto cifrado escogido (CCA): se mostró
 
 - Verificación no puede recalcular el MAC; se invierte descifrando la etiqueta y comparando con |M|
 - Es falsificable: cualquier M' de la misma longitud que M pasa la verificación con la misma etiqueta
+
+# Preguntas de repaso
+
+> [!question]- ¿Por qué CPA no alcanza? Definir CCA.
+> Porque un esquema CPA puede ser **maleable**: en flujo, $c \oplus x$ se descifra como $m \oplus x$, y el atacante cambia el plano sin leerlo. CCA le da al adversario, además del oráculo de cifrado, uno de **descifrado** que puede usar con todo salvo el desafío. Ningún esquema de las Clases 1 y 2 es CCA-secure.
+
+> [!question]- ¿Qué da un MAC y qué no?
+> Da integridad y autenticación de origen entre quienes comparten la clave. No da confidencialidad (el mensaje va en claro), ni no repudio (los dos tienen $k$), ni protección contra replay (un mensaje repetido tiene tag válido).
+
+> [!question]- ¿Por qué CBC-MAC con largo variable es inseguro? ¿Cómo se arregla?
+> Porque el tag de un prefijo es el estado intermedio de la cadena: con $t = Mac(m)$, el mensaje $m \,\|\, (m \oplus t)$ tiene el mismo tag. Arreglos: anteponer la longitud, derivar $k' = F_k(\lvert m\rvert)$, o recifrar el tag con otra clave. La longitud como sufijo **no** sirve.
+
+> [!question]- Ordenar las propiedades de un hash. ¿Por qué 256 bits?
+> Colisión ⇒ segunda preimagen ⇒ preimagen: la más fuerte es la de colisiones. Con $\ell$ bits de salida, una preimagen cuesta $\sim 2^\ell$ y una colisión $\sim 2^{\ell/2}$ (cumpleaños). Para 128 bits de seguridad contra colisiones hacen falta 256 bits de salida.
+
+> [!question]- ¿Por qué $H(k\,\|\,m)$ no es un buen MAC y HMAC sí?
+> Con Merkle-Damgård, quien conoce $H(k \,\|\, m)$ puede extender la cadena y calcular $H(k \,\|\, m \,\|\, pad \,\|\, m')$ sin la clave (*length extension*). HMAC anida dos hashes con $k \oplus ipad$ y $k \oplus opad$: el atacante nunca ve el hash interno.
+
+> [!question]- ¿En qué orden se combinan cifrado y MAC?
+> **Encrypt-then-MAC**: $c = Enc_{k_1}(m)$, $t = Mac_{k_2}(c)$, con claves **independientes**, verificando **antes** de descifrar. Con Enc CPA-secure y un MAC (fuertemente) infalsificable, el resultado es CCA-secure. Encrypt-and-MAC puede filtrar información de $m$ por el tag; MAC-then-Encrypt requiere prueba caso por caso.
 
 ---
 

@@ -212,9 +212,6 @@ donde $C'_X$ es el certificado propio de $X$ y $CA3$ está firmada por $CA2$, qu
 ## Validaciones entre C.A
 ![](Attachments/Pasted%20image%2020260918171506.png)
 
-
-
-
 - **Opción 1**: $A$ confía directamente en la CA de $B$ (la agrega a su almacén).
 - **Opción 2 — certificación cruzada**: cada CA emite un certificado con la identidad de la otra. El ejercicio de abajo es exactamente esto: *Amazon Root CA 1* aparece firmada por una raíz más vieja (*Starfield Services G2*), para que clientes que todavía no tenían a Amazon en su almacén igual pudieran validar.
 - **En la práctica**: listas de CAs reconocidas en el sistema operativo, en los navegadores y en runtimes como la JVM.
@@ -429,7 +426,6 @@ Es configuración extra: es típico en sitios de mucho tráfico; el sitio de cin
 | ¿Quién los garantiza? | Otra entidad, formando **cadenas de confianza** hasta una raíz preinstalada |
 | ¿Qué hay que cuidar? | La revocación: configurar la validación para que no la chequee y sea siempre offline es asumir un riesgo |
 
-
 # Intercambio Simetrico 
 
 En la clase 4 vimos el **KDC** (*Key Distribution Center*) como tercero de confianza que ayuda a establecer la comunicación segura. Es la solución a un problema más general: el intercambio de claves también tiene solución usando **solo criptografía simétrica**. El problema ya lo conocemos (hasta vimos una prueba de seguridad y Diffie-Hellman como implementación); el interés acá está en desarmar el protocolo y sacar **cuatro recursos** que sirven para diseñar cualquier comunicación segura.
@@ -474,7 +470,6 @@ El problema es que es demasiado simple y tiene veinte mil problemas de seguridad
 > Por eso es grave que un protocolo permita **forzar** la repetición de una clave que debería ser de vida corta.
 
 ## segunda aproximacion 
-
 
 ![](Attachments/Pasted%20image%2020260918173643.png)
 
@@ -591,7 +586,7 @@ Todo lo que se llama "SSL algo" tiene problemas graves de seguridad y no deberí
 > - **SSL vs TLS** = versiones del **protocolo** (TLS es el sucesor de SSL 3.0).
 > - **Puerto dedicado vs STARTTLS** = **cómo se arranca**: desde el primer byte en un puerto propio (HTTPS 443, SMTPS 465, IMAPS 993) o actualizando una conexión que empezó en claro (STARTTLS, por ejemplo en SMTP por el 587). Hoy se usa TLS **de las dos formas**.
 >
-> La asociación "SSL = puerto dedicado" es histórica, no una definición. Para el parcial de Protos vale lo que dio esa cátedra; acá, SSL y TLS son versiones del mismo protocolo.
+> La asociación "SSL = puerto dedicado" es histórica, no una definición. En Protos vale lo que dio esa cátedra; acá, SSL y TLS son versiones del mismo protocolo.
 
 ## Concepto
 
@@ -667,7 +662,7 @@ Las claves por dirección y los números de secuencia no son un detalle: si las 
 
 ## TLS Handshake
 
-> [!important] Qué hay que saber para el parcial (según la clase)
+> [!important] Qué es lo importante (según la clase)
 > **No** los pasos al detalle ni los IDs: el handshake tiene una familia infernal de combinaciones y acá se vio el caso feliz, el de las cipher suites más usadas. **Sí** hay que entender la idea: poder explicar, por ejemplo, **para qué un servidor pediría un certificado** (para autenticar al cliente: mTLS, típicamente servidor a servidor) o **por qué el cliente sugiere una versión y el servidor la elige** (el cliente ofrece todo lo que sabe hablar; el servidor, que conoce su propia política, elige lo mejor que tienen en común). Y poder decir si en un escenario TLS está bien usado: si lo que se necesita no tiene nada que ver con confidencialidad e integridad, TLS no es la respuesta; y al revés, si hay TLS, ¿tengo garantía de detectar si modifican lo que mandé?
 
 El caso completo (TLS 1.2), con las piezas opcionales en línea punteada:
@@ -966,77 +961,33 @@ $$s = P(0) = 7 \;\checkmark$$
 
 La clase dejó claro que no importa tanto saberse el algoritmo: se va a jugar con esto en las prácticas (Guía 6).
 
-## Ejercicios de la Guía 6
+# Ejercicios
 
-Estos dos aparecen resueltos en *Cripto - Primeros Parciales.pdf* (carpeta `examenes`).
+- Protocolos resueltos paso a paso (Needham-Schroeder, handshake tipo TLS, autenticación con MACs y otros): [Análisis de protocolos](Práctica%20-%20Criptografía%20-%20Análisis%20de%20protocolos.md).
+- Shamir, con los ejercicios 14 y 15 de la Guía 6: [Secreto compartido de Shamir](Práctica%20-%20Criptografía%20-%20Secreto%20compartido%20de%20Shamir.md).
 
-**Ejercicio 14.** Cuatro personas en una habitación, **una es un agente extranjero**. A las otras tres se les dieron sus pares de un esquema de Shamir en el que **cualquier par** de personas determina el secreto. Pares (mod 11): $A(1,4)$, $B(3,7)$, $C(5,1)$, $D(7,2)$. ¿Quién es el agente y cuál es el mensaje?
+# Preguntas de repaso
 
-Cualquier par alcanza → umbral 2 → polinomio de grado 1, una **recta** $f(x) = ax + s$. Las tres sombras legítimas están sobre la misma recta; la del espía, no. Con $A$ y $B$:
+> [!question]- ¿Qué es un certificado y qué se verifica al validarlo?
+> La clave pública del titular + su identidad + validez + uso + emisor, firmado con la **privada de la CA**. Se verifica: la firma de la CA (subiendo por la cadena hasta una raíz local), la vigencia, la identidad esperada, el uso y que no esté revocado. Nunca contiene claves privadas.
 
-$$a = \frac{7 - 4}{3 - 1} = \frac{3}{2} \equiv 3 \cdot 6 = 18 \equiv 7 \pmod{11} \qquad\qquad s = 4 - 7 \cdot 1 \equiv 8$$
+> [!question]- ¿Para qué sirve la revocación y qué problema trae?
+> Para invalidar un certificado antes de que venza (privada comprometida, empleado que se fue). Rompe la validación offline: hay que consultar una CRL u OCSP. OCSP Stapling traslada el costo al servidor, que abrocha una respuesta firmada reciente.
 
-$f(x) = 7x + 8$. Chequeo: $f(5) = 43 \equiv 10 \neq 1$ → $C$ **no** está en la recta; $f(7) = 57 \equiv 2$ ✓ → $D$ sí. **$C$ es el agente**, y el mensaje es $f(0) = \mathbf{8}$.
+> [!question]- Needham-Schroeder: ¿para qué $r_1$, para qué los nombres en el mensaje 2, para qué 4 y 5, qué problema tiene?
+> $r_1$: que el mensaje 2 sea fresco (evita key reuse). Los nombres adentro de 2: que no se cambie $B$ por $E$ en el mensaje 1, que viaja en claro. 4 y 5: *challenge-response*, prueba de que el otro conoce $k_s$ y de frescura. Problema (Denning-Sacco): $B$ no puede saber si el **token** es fresco; con una $k_s$ vieja se reinyecta el mensaje 3. Arreglo: timestamp en el token (o un nonce de $B$ que viaje al KDC).
 
-> [!bug] La resolución del PDF de parciales tiene mal la cuenta
-> Plantea bien el sistema, pero despeja $s = 3$ y $a = 1$: esa recta pasa por $A$ ($1 + 3 = 4$) pero **no por $B$** ($3 + 3 = 6 \neq 7$). El error está en $1 - 2s = 7$: de ahí sale $-2s \equiv 6$, o sea $s \equiv 8$, no 3. La conclusión ($C$ es el espía) sale igual, pero **el mensaje es 8**, no 3.
-> Verificado probando las 6 rectas posibles: solo $7x + 8$ contiene tres de los puntos ($A$, $B$ y $D$).
+> [!question]- ¿Nonce o timestamp?
+> Nonce: no necesita relojes, pero exige una ida y vuelta (quien verifica tiene que haberlo generado antes). Timestamp: sirve en un solo mensaje, pero necesita relojes sincronizados y una tolerancia.
 
-**Ejercicio 15.** Un cuartel con un general, dos coroneles y cinco suboficiales. El misil se lanza si lo decide **el general**, o **los dos coroneles**, o **los cinco suboficiales**, o **un coronel y tres suboficiales**. *Pista: una persona puede tener más de un par de claves.*
+> [!question]- TLS: ¿qué da, por qué deriva el master y para qué sirve el Finished?
+> Confidencialidad, integridad y autenticación del servidor (el cliente, opcional) con PKI; no da no repudio ni usa KDC. El master sale del pre-master **y de los nonces de los dos lados**: clave fresca en cada handshake y separada por uso. El Finished es un MAC de todo el handshake con el master: confirma que los dos derivaron la misma clave y detecta cualquier manipulación de los mensajes que viajaron en claro.
 
-Dos formas de armarlo:
+> [!question]- ¿Qué es forward secrecy y cómo se logra?
+> Que comprometer una clave de largo plazo **después** no permita descifrar sesiones **pasadas**. Se logra con DH **efímero**: los exponentes se descartan. Con intercambio RSA no hay forward secrecy, porque el pre-master viaja cifrado con la clave del certificado. TLS 1.3 solo acepta (EC)DHE.
 
-- **Por composición** (la del PDF, que está bien): cuatro caminos independientes al secreto. El general lo recibe directo; los coroneles, un $(2,2)$; los suboficiales, un $(5,5)$; y el cuarto camino se parte en dos mitades con un $(2,2)$: una mitad va a los coroneles con un $(1,2)$ (cada coronel la tiene entera) y la otra a los suboficiales con un $(3,5)$.
-- **Por pesos** (la idea de la clase: "al de más jerarquía le doy más claves"): un solo Shamir con umbral **10** y 30 sombras — **10 al general, 5 a cada coronel, 2 a cada suboficial**. General: 10 ✓. Dos coroneles: 10 ✓. Cinco suboficiales: 10 ✓. Un coronel y tres suboficiales: 11 ✓. Y los que **no** tienen que poder: un coronel y dos suboficiales suman 9 ✗; cuatro suboficiales, 8 ✗; un coronel solo, 5 ✗.
-
-> [!success] Verificado
-> Revisé los $2^8 = 256$ subconjuntos de personas: el esquema por pesos autoriza **exactamente** a los que autoriza la consigna.
-
-# Preguntas de parciales anteriores
-
-Lo que corresponde a esta clase en *Cripto - Primeros Parciales.pdf*.
-
-**1C-2018, ejercicio 1 — Needham-Schroeder.**
-
-$$\begin{aligned}
-&(1.1)\ A \rightarrow T: && A, B, N_A\\
-&(1.2)\ A \leftarrow T: && E_{K_{AT}}\big(N_A, B, k, E_{K_{BT}}(k, A)\big)\\
-&(1.3)\ A \rightarrow B: && E_{K_{BT}}(k, A)\\
-&(1.4)\ A \leftarrow B: && E_k(N_B)\\
-&(1.5)\ A \rightarrow B: && E_k(N_B - 1)
-\end{aligned}$$
-
-- *¿Para qué está el nombre del destinatario en 1.1 y 1.2?* En 1.1, para que el KDC sepa **con quién** armar la clave (y con qué $K_{BT}$ cifrar el token). En 1.2, porque 1.1 viaja **en claro**: un atacante podría cambiar $B$ por $E$, y el KDC le armaría a $A$ un token **para $E$**. Si 1.2 no repitiera $B$ adentro del cifrado, $A$ creería hablar con $B$ y le estaría entregando la clave a $E$. Repetirlo cifrado con $K_{AT}$ le permite a $A$ **detectar** el cambio.
-- *¿Qué problema tiene el protocolo?* **Denning-Sacco**: $B$ no tiene cómo saber si el token de 1.3 es fresco. Con una $k$ vieja, un atacante reinyecta 1.3 y contesta el desafío.
-- *Denning-Sacco agrega timestamps a 1.2 y 1.3: ¿con qué objetivo?* Que $B$ pueda verificar **cuándo** se generó el token y rechazar uno viejo: $\lvert \text{Clock} - T \rvert < \Delta t_1 + \Delta t_2$.
-
-**1C-2018, ejercicio 2.1 — "La validación de un certificado digital incluye..."** La correcta es la **(c)**: verificar que sea válida la firma de la CA incluida en el certificado. Las otras dos hablan de una clave **privada** "contenida en el certificado" o que la pública "encripte adecuadamente" a la privada: un certificado nunca contiene una clave privada.
-
-**1C-2018, ej. 3 y 1C-2023, ej. 3 — Confidencialidad e integridad sobre un canal inseguro.**
-
-| | Afirmación | |
-|---|---|---|
-| a | SSL ofrece integridad y autenticación de los participantes mediante un **KDC centralizado** | **Falso**: usa PKI (certificados), no un KDC |
-| b | SSL ofrece confidencialidad, integridad y **no repudio** mediante PKI | **Falso**: no hay no repudio. Los datos se protegen con MACs o AEAD de clave **compartida**, así que cualquiera de las dos puntas pudo haberlos generado |
-| c | TLS ofrece confidencialidad, integridad y autenticación de los participantes bajo un esquema PKI | **Verdadero** |
-
-**1C-2023, ejercicio 1 — un handshake tipo TLS.** $E$ es cifrado simétrico y $\text{Sgn}$, firma digital.
-
-| | Mensaje | Del lado del receptor |
-|---|---|---|
-| 1.1 | $C \rightarrow S$: $C, C\#, N_C$ | |
-| 1.2 | $C \leftarrow S$: $S, S\#, N_S, \text{Cert}(S, \text{Sgn}_{kS}(S))$ | verificar el certificado |
-| 1.3 | $C \rightarrow S$: $E_{K_0}(kS), N$ | $k_1 = H(K_0, N_C, N_S)$ |
-| 1.4 | $C \rightarrow S$: $E_{K_{cs}}(\text{finished}, \text{MAC}_{k_1}(\text{timestamp}))$ | $K_{cs} = H(N, k_1)$ |
-| 1.5 | $C \leftarrow S$: $E_{K_{cs}}(\text{finished}, \text{MAC}_{k_1}(\text{timestamp}))$ | |
-| 1.6 y 1.7 | $E_{K_{cs}}(\text{data})$ en los dos sentidos | |
-
-- *¿Qué tipo de protocolo es?* Un intercambio de claves **autenticado** (el servidor, con certificado) para construir un **canal seguro**: la misma estructura que el handshake de TLS.
-- *¿Para qué sirven 1.4 y 1.5?* Son los **Finished**: cada lado prueba que derivó **la misma** $K_{cs}$ y que conoce $k_1$ antes de mandar datos (confirmación de clave), y el timestamp los hace frescos.
-- *¿Por qué se deriva $K_{cs}$ y no se usa $K_0$?* Es la pregunta pre-master → master: $K_{cs}$ depende de los nonces **de las dos partes** ($N_C$ y $N_S$) y de $N$, así que cada sesión tiene una clave **fresca** aunque $K_0$ se repita. Si un atacante repite el 1.3 de una sesión vieja, el servidor genera otro $N_S$ y la clave derivada es otra: no sirve ni para replay ni para *key reuse*. Y $K_0$ queda como secreto "largo", que solo se usa para derivar.
-
-> [!warning] La resolución del PDF para (c) no cierra
-> Responde que no se usa $K_0$ *"porque es la clave pública del servidor"*. Si $K_0$ fuera pública, como $N_C$, $N_S$ y $N$ viajan en claro, **cualquiera** podría calcular $K_{cs}$ y el protocolo no protegería nada. $K_0$ es el secreto que elige el cliente (el pre-master). El enunciado escribe $E_{K_0}(kS)$, muy probablemente con los subíndices invertidos: $K_0$ cifrado con la clave $kS$ del servidor que vino en el certificado.
+> [!question]- Shamir $(t, n)$: ¿por qué grado $t-1$ y por qué es seguro?
+> Un polinomio de grado $d$ queda determinado por $d+1$ puntos: para que $t$ sombras alcancen, el grado es $t-1$. Con $t-1$ sombras, cada valor posible del secreto corresponde a exactamente un polinomio compatible: todos siguen igual de probables. Es secreto perfecto, incondicional.
 
 # Lectura recomendada
 
@@ -1061,6 +1012,8 @@ $$\begin{aligned}
 - [Clase 4 - Criptografía - Cifrado asimétrico y Firma digital](Clase%204%20-%20Criptografía%20-%20Cifrado%20asimétrico%20y%20Firma%20digital.md) — clase anterior: el MITM sobre Diffie-Hellman que resuelve la PKI, la firma digital sobre la que se arman los certificados, el KDC que formaliza Needham-Schroeder, y el mini-resumen de la Guía 4 (ataques a protocolos, certificados con openssl y TLS)
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — el HMAC con ipad/opad que reaparece en el Finished y en el master secret, y el cifrado autenticado (AEAD/GCM), lo único que admite TLS 1.3
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — los cifrados de bloque y modos (DES, 3DES, AES-CBC/GCM) que forman el menú de cipher suites
+- [Análisis de protocolos](Práctica%20-%20Criptografía%20-%20Análisis%20de%20protocolos.md) — los protocolos de esta clase resueltos, con fichas, ataques y arreglos
+- [Secreto compartido de Shamir](Práctica%20-%20Criptografía%20-%20Secreto%20compartido%20de%20Shamir.md) — reparto, reconstrucción y los ejercicios de la Guía 6
 
 **Otras materias**
 

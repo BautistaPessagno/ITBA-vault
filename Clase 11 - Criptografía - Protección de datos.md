@@ -30,12 +30,9 @@ temas:
 
 La clase arranca con una pregunta: si la política dice "un empleado no puede ver los sueldos de otros", ¿alcanza con el control de acceso del sistema de RR.HH.? No, porque el dato **sale** del sistema (backups, Excel, Drive, mail, la nube). Para protegerlo hay que seguirlo en todo su recorrido. Eso ordena la clase en un **ciclo de seis etapas**: **gobierno** (quién decide y qué regulaciones aplican), **descubrimiento** (qué datos hay, dónde y cómo se clasifican), **protección** (cifrado en reposo, en tránsito y en uso, y *enforcement*), **cumplimiento** (auditoría y retención), **detección** (DLP) y **respuesta** ante incidentes.
 
-> [!tip] Qué preguntaron los parciales de esto
-> Protección de datos sumó **3 ítems en 6 parciales** (fuera del núcleo): **cifrado homomórfico** (2C2025), **Ley 25.326** (2C2025, opción múltiple) e **interceptar TLS** de una app (1C2024). Están resueltos en la §4.4 de la [guía 2P](Cripto%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md). Ojo: la fórmula de homomórfico de la slide está mal (ver §4.6).
-
 ## Fuentes y alcance
 
-- Slides: `_Material/criptografia_&_seguridad/teoricas/Clase 11 - Protección de datos.pdf` (50 slides). Clase del 05/11/2026.
+- Slides: `Pasados/A4C1/Criptografia_y_Seguridad/teoricas/Clase 11 - Protección de datos.pdf` (50 slides). Clase del 05/11/2026.
 - **No hay grabación**: el conector de Wispr Flow volvió a devolver vacío el 06/11 (ni reuniones, ni notas, ni carpetas). Si aparece el link compartido o la transcripción, se suma acá.
 - Lo que no está en las slides es desarrollo propio, verificado contra la fuente que se cita, y está marcado.
 
@@ -52,7 +49,7 @@ El dato nace en la **base de RR.HH.**, lo usa la **app de RR.HH.**, se exporta a
 > [!important] Idea central de la clase
 > "Los controles de acceso en un sistema **son parte de la solución, pero no son suficientes**." Hay que proteger el dato en **cada lugar y cada estado** por el que pasa.
 
-Respuesta tipo parcial (propia): clasificar el dato como confidencial; cifrar la base y los backups (reposo); TLS en la app y en el mail (tránsito); etiquetar el Excel para que el Drive y el mail lo reconozcan (DLP); restringir quién puede exportar; registrar accesos y alertar (detección).
+Una respuesta completa: clasificar el dato como confidencial; cifrar la base y los backups (reposo); TLS en la app y en el mail (tránsito); etiquetar el Excel para que el Drive y el mail lo reconozcan (DLP); restringir quién puede exportar; registrar accesos y alertar (detección).
 
 ### 2. Ciclo de la protección de la información
 
@@ -171,7 +168,7 @@ Ejemplo: **AWS Tag Policy**, una política que da acceso según la etiqueta del 
 Es **ABAC** (control de acceso basado en atributos): la decisión depende de un atributo del objeto, no de una lista por objeto. Ver [Clase 6](Clase%206%20-%20Criptograf%C3%ADa%20-%20Pol%C3%ADticas%20y%20control%20de%20acceso.md).
 
 > [!note] Un detalle del JSON
-> En una política real de AWS la clave `Principal` va en las *resource-based policies* (por ejemplo, la política del bucket), no en las políticas asignadas a un rol. Para el parcial alcanza con identificar sujeto, objeto y etiqueta.
+> En una política real de AWS la clave `Principal` va en las *resource-based policies* (por ejemplo, la política del bucket), no en las políticas asignadas a un rol. Lo importante es identificar sujeto, objeto y etiqueta.
 
 ### 5. Protect
 
@@ -264,7 +261,7 @@ $$Dec\big(f(Enc(x))\big) = f(x) \qquad \text{(o, equivalente: } f(Enc(x)) = Enc(
 Sirve para **delegar el cómputo** sobre datos sensibles: la nube calcula sin ver los datos (estadísticas médicas, analítica financiera, voto electrónico). Contra: es **muy lento** comparado con operar en claro. Ejemplo conocido: RSA "de libro" es homomórfico para la **multiplicación** ($Enc(a)\cdot Enc(b) = Enc(a\cdot b)$).
 
 > [!bug] La fórmula de la slide 38 está mal
-> La slide dice `f(x)=y ⇒ f(Enc(x)) = f(Dec(y))`. Eso no tiene sentido: `y` está en claro, así que `Dec(y)` no es nada. La propiedad correcta es **`f(Enc(x)) = Enc(y)`**, es decir, `Dec(f(Enc(x))) = y = f(x)`. Usá esta en el parcial (2C2025 preguntó en qué escenario sirve).
+> La slide dice `f(x)=y ⇒ f(Enc(x)) = f(Dec(y))`. Eso no tiene sentido: `y` está en claro, así que `Dec(y)` no es nada. La propiedad correcta es **`f(Enc(x)) = Enc(y)`**, es decir, `Dec(f(Enc(x))) = y = f(x)`.
 
 #### SoC, IoT y sistemas embebidos
 
@@ -296,7 +293,7 @@ Según la slide **no son un control preventivo ni correctivo, sino detectivo**: 
 **DLP hoy:** todas las empresas que nacieron haciendo DLP **fueron compradas** e incorporadas a otros productos. Las funciones de DLP vienen hoy **dentro de los productos que se usan a diario** (mail, suite de oficina, nube).
 
 > [!note] DLP: ¿detectivo o preventivo?
-> Para el parcial, respondé como la slide: **detectivo**. Pero en la práctica muchas DLP también **bloquean** (frenan un mail con números de tarjeta), y la misma clase pone a DLP como *enforcement* en ejecución (§5). Si te lo preguntan abierto, decí que es principalmente detectivo y que puede actuar como preventivo.
+> Según la slide es **detectivo**. Pero en la práctica muchas DLP también **bloquean** (frenan un mail con números de tarjeta), y la misma clase pone a DLP como *enforcement* en ejecución (§5). Es principalmente detectivo y que puede actuar como preventivo.
 
 ### 8. Respond: respuesta ante un incidente
 
@@ -335,6 +332,22 @@ Checklist del artículo de Comodo que usa la slide:
 | 38 | `f(Enc(x)) = f(Dec(y))` | **`f(Enc(x)) = Enc(f(x))`** |
 | 49 | Identity | Identify |
 
+## Interceptar el TLS de una app Android
+
+Un proxy MITM (mitmproxy o Burp) en un equipo que controlás; tu DNS resuelve el dominio de la app hacia el proxy; instalás **tu propia CA** en el dispositivo para que el certificado X.509 falso valide. En Android 7 o más nuevo las apps ignoran las CA del usuario, así que hace falta ponerla como CA de sistema (dispositivo rooteado) o reempaquetar la app. Si la app hace *certificate pinning*, hay que saltearlo (Frida). Se verifica viendo el tráfico en claro y modificando una respuesta. Lo mismo muestra la defensa: **pinning**.
+
+## Normas: qué regula cada una
+
+| Norma | Qué es | Dato clave |
+|---|---|---|
+| **HIPAA** (1996) | Ley de EE.UU. | Datos de **salud** (PHI). Retención **6 años** |
+| **SOX** (Sarbanes-Oxley, 2002) | Ley de EE.UU. | Información **financiera** de empresas que **cotizan en bolsa**. Retención de auditoría **7 años** |
+| PCI DSS | **No es una ley**: estándar contractual de las marcas de tarjetas | Datos de **tarjetas**; obliga a guardar **lo mínimo** |
+| GDPR | Reglamento de la **UE**, no de EE.UU. | Datos personales; aplica desde 25/5/2018 |
+| Ley 25.326 | **Argentina** | Bancos de datos públicos y privados (art. 1); art. 9 medidas de seguridad |
+
+Confusiones típicas: tomar PCI DSS o GDPR como leyes de EE.UU. (no lo son) y cruzar salud ↔ finanzas entre HIPAA y SOX.
+
 ## Preguntas de repaso
 
 1. ¿Por qué el control de acceso de la app de RR.HH. no alcanza para proteger los sueldos? ¿Dónde pondrías controles?
@@ -354,6 +367,14 @@ Checklist del artículo de Comodo que usa la slide:
 15. ¿Qué es una DLP? ¿Es un control preventivo, detectivo o correctivo?
 16. ¿Qué se hace en las primeras 24 horas después de una filtración?
 
+### Afirmaciones para corregir
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| La Ley 25.326 regula… | los bancos de datos **públicos y privados** (art. 1) |
+| En BYOK solo el cliente tiene la clave | **F**: eso es HYOK |
+| Cifrado homomórfico | $f(Enc_k(x)) = Enc_k(f(x))$: delegar el cómputo sin mostrar los datos |
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -362,11 +383,11 @@ Checklist del artículo de Comodo que usa la slide:
 
 **Misma materia (Criptografía y Seguridad)**
 
-- [Cripto - 2P - Guía de estudio y parciales](Cripto%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) — §4.4: homomórfico, Ley 25.326 e interceptar TLS, resueltos.
 - [Clase 10 - Seguridad en la empresa y pentesting](Clase%2010%20-%20Criptograf%C3%ADa%20-%20Seguridad%20en%20la%20empresa%20y%20pentesting.md) — gobernanza y gestión de riesgos; CSPM/CWPP para la nube.
 - [Clase 9 - Flujo de información y malware](Clase%209%20-%20Criptograf%C3%ADa%20-%20Flujo%20de%20informaci%C3%B3n%20y%20malware.md) — el *enforcement* en compilación es control de flujo de información.
 - [Clase 8 - Principios de diseño y vulnerabilidades](Clase%208%20-%20Criptograf%C3%ADa%20-%20Principios%20de%20dise%C3%B1o%20y%20vulnerabilidades.md) — responsabilidad compartida en la nube.
 - [Clase 6 - Políticas y control de acceso](Clase%206%20-%20Criptograf%C3%ADa%20-%20Pol%C3%ADticas%20y%20control%20de%20acceso.md) — la tag policy es ABAC.
 - [Clase 4 - Cifrado asimétrico y firma digital](Clase%204%20-%20Criptograf%C3%ADa%20-%20Cifrado%20asim%C3%A9trico%20y%20Firma%20digital.md) — GPG y RSA (homomórfico para el producto).
+- [Práctica 9 - Vulnerabilidades y pentest](Práctica%209%20-%20Criptografía%20-%20Vulnerabilidades%20y%20pentest.md) — secretos mal guardados e interceptar TLS como hipótesis de falla
 
 <!-- notas-relacionadas:fin -->

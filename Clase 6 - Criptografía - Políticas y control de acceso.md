@@ -35,7 +35,7 @@ Bell-LaPadula protege la confidencialidad, Biba la integridad y Clark-Wilson la 
 
 ## Fuentes y alcance
 
-- [Diapositivas de la clase 6](_Material/criptografia_%26_seguridad/teoricas/Clase%2006%20-%20Politicas%20y%20Control%20de%20acceso.pdf), 66 páginas.
+- Diapositivas de la clase 6 (archivado en `Pasados/A4C1/Criptografia_y_Seguridad/teoricas/Clase 06 - Politicas y Control de acceso.pdf`), 66 páginas.
 - [Grabación de Wispr Flow: Access Control and Bell-LaPadula Model](https://notes.wisprflow.ai/shared/ThjjELdD4bHLHmZ0ngw59Tn0yI5WFkX9hfXjX4D_T_E), 8 de octubre de 2026, 14:10 a 15:37, hora argentina. Se usó la transcripción completa, además del resumen.
 - Lectura indicada por la cátedra: Matt Bishop, *Computer Security: Art and Science*, capítulo 4; secciones 5.1–5.4, 6.1–6.2, 7.1 y 8.1.
 
@@ -346,6 +346,7 @@ OAuth es autorización. Que una interacción incluya identificar al usuario no c
 - [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) — TLS aporta el canal protegido sobre el que se apoya el flujo OAuth presentado.
 
 - [Bibliografía de Criptografía](Cripto%20-%20Bibliograf%C3%ADa.md) — ubica los capítulos de Bishop sobre políticas y modelos de seguridad.
+- [Práctica 6 - Políticas, modelos y control de acceso](Práctica%206%20-%20Criptografía%20-%20Políticas,%20modelos%20y%20control%20de%20acceso.md) — ejercicios resueltos de BLP, Biba, ACL, Clark-Wilson y RBAC
 
 **Otras materias**
 

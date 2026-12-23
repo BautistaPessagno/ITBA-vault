@@ -44,7 +44,6 @@ de esta forma no se puede acceder al mensaje sin la clave
 # Historia
 ![](Attachments/Pasted%20image%2020260806164710.png)
 
-
 # Cifrado por rotacion
 ![](Attachments/Pasted%20image%2020260806165127.png)
 ![imagen|651](Attachments/Pasted%20image%2020260806165901.png)
@@ -80,7 +79,6 @@ cuanto mas largo el mensaje mayor facilidad para encontrar el mensaje
 
 # Sustitucion polialfabetica
 ![](Attachments/Pasted%20image%2020260806183655.png)
-
 
 # Criptosistema (Definicion)
 
@@ -489,7 +487,6 @@ Conecta directo con los "límites de la fuerza bruta" (sección 5): si todo desc
 
 **Misma materia (Criptografía y Seguridad)**
 
-- [Guia 1 - criptografia y seguridad](Guia%201%20-%20criptografia%20y%20seguridad.md) — guía de ejercicios sobre estos cifrados clásicos
-- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada a esta clase
+- [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — práctica asociada a esta clase, con la Guía 1 resuelta y las recetas de criptoanálisis
 
 <!-- notas-relacionadas:fin -->

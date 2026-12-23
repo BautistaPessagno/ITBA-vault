@@ -329,7 +329,7 @@ todo criptosistema asimetrico tiene que ser **no** deterministico, si pasa la pr
 ![imagen|580](Attachments/Clase%204%20-%20Consecuencias%20CPA-Secure.png)
 
 > [!bug] Corregido respecto de lo que estaba anotado
-> Estaba escrito "tiene que ser determinístico". Es exactamente **al revés**: la slide dice *"CPA-Secure REQUIERE cifrado no determinístico"*, y este es el error que más caro sale en un parcial.
+> Estaba escrito "tiene que ser determinístico". Es exactamente **al revés**: la slide dice *"CPA-Secure REQUIERE cifrado no determinístico"*.
 >
 > El razonamiento es de una línea: el atacante **tiene** $pk$, así que puede cifrar por su cuenta. Si el cifrado fuera determinístico, ante el desafío $c$ calcula $e_{pk}(m_0)$ y compara — gana con probabilidad 1. Por eso **todo** criptosistema asimétrico necesita aleatoriedad en el `Enc` (el padding $r$ de PKCS#1, el exponente $y$ de ElGamal).
 
@@ -470,7 +470,7 @@ El nivel de seguridad es relativo al tamaño de los conjuntos involucrados: en R
 | Curvas elípticas | $\ge 320$ bits | **256 bits** ya dan 128 bits de seguridad (P-256, Curve25519) |
 
 > [!warning] Números desactualizados
-> Las cifras de la slide son de otra época. RSA-1024 está **prohibido** por NIST desde 2013 (SP 800-131A); el piso hoy es 2048 y lo recomendado para 128 bits de seguridad es 3072. La cuenta importante para el parcial es la **asimetría de crecimiento**: para pasar de 112 a 128 bits de seguridad, RSA necesita saltar de 2048 a 3072 bits mientras que ECC pasa de 224 a 256. Ese es el argumento de por qué ECC ganó en dispositivos chicos.
+> Las cifras de la slide son de otra época. RSA-1024 está **prohibido** por NIST desde 2013 (SP 800-131A); el piso hoy es 2048 y lo recomendado para 128 bits de seguridad es 3072. La cuenta importante es la **asimetría de crecimiento**: para pasar de 112 a 128 bits de seguridad, RSA necesita saltar de 2048 a 3072 bits mientras que ECC pasa de 224 a 256. Ese es el argumento de por qué ECC ganó en dispositivos chicos.
 
 El ejemplo de la slide *Tamaño de claves* es el módulo del desafío **RSA-2048**: 617 dígitos decimales, 2048 bits exactos (verificado contando los dígitos del PDF). Nunca fue factorizado.
 
@@ -726,6 +726,26 @@ Los cuatro ataques del ejercicio 1 son el vocabulario de todo el bloque:
 | c | TLS 1.3 tiene 37 cipher suites | **Falso** — RFC 8446 define **5** (las de AES-GCM, ChaCha20-Poly1305 y AES-CCM). Justamente una de las mejoras de 1.3 fue **podar** la explosión combinatoria de 1.2, sacando el intercambio de claves y la autenticación de la suite |
 | d | TLS usa DH con autenticación | **Verdadero** — TLS 1.3 usa exclusivamente **(EC)DHE** (efímero, para *forward secrecy*) autenticado con el certificado del servidor. Es exactamente el ejercicio 7 de esta guía |
 
+# Preguntas de repaso
+
+> [!question]- ¿Qué resuelve Diffie-Hellman, sobre qué supuesto y qué problema tiene?
+> Permite **acordar** una clave sobre un canal público sin secreto previo. Es seguro contra atacantes **pasivos** si DDH es difícil. No autentica a nadie: cae con un MITM. Se arregla firmando $(g^x, g^y)$ con las identidades y certificados.
+
+> [!question]- ¿Por qué no alcanza con que el logaritmo discreto sea difícil?
+> Porque el atacante no necesita $x$: le alcanza con sacar **información** de $g^{xy}$ (aunque sea un bit) para ganar el experimento $KE$. Lo que hace falta es que $g^{xy}$ sea **indistinguible** de un valor al azar (DDH). DL difícil es necesario pero no suficiente.
+
+> [!question]- Problemas de textbook RSA. ¿Para qué es el padding de PKCS#1 v1.5?
+> Es determinístico (no CPA), $m^e < n$ se invierte con una raíz entera, el módulo compartido expone las privadas, y es maleable ($c \cdot r^e \mapsto m \cdot r$, no CCA). El padding aleatorio lo hace **no determinístico** → CPA. No lo hace CCA (Bleichenbacher); para eso está OAEP.
+
+> [!question]- ¿Por qué ElGamal es CPA-secure y por qué no es CCA-secure?
+> CPA: $h^y = g^{xy}$ es indistinguible de un elemento al azar (DDH), así que $h^y \cdot m$ funciona como un OTP en el grupo, con $y$ nuevo en cada cifrado. No CCA: $(c_1, c_2 \cdot r)$ se descifra como $m \cdot r$; el oráculo lo descifra y se divide por $r$.
+
+> [!question]- Firma vs MAC. ¿Por qué solo la firma da no repudio?
+> Los dos dan integridad y autenticación. La firma además es verificable por cualquiera y transferible, y da **no repudio** porque solo el firmante tiene $sk$; con un MAC la clave la tienen las dos partes y cualquiera pudo generar el tag. Ninguno frena el replay.
+
+> [!question]- ¿Por qué Hashed RSA y no textbook RSA para firmar?
+> Textbook RSA permite forjar sin ver firmas ($s$ al azar, $m = s^e$) y combinar firmas ($s_1 s_2$ firma $m_1 m_2$). Con $H(m)^d$: la primera exige una preimagen de $s^e$ y la segunda se rompe porque $H(m_1)H(m_2) \neq H(m_1 m_2)$. Además permite firmar mensajes de cualquier largo. Requiere $H$ resistente a colisiones.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -737,6 +757,7 @@ Los cuatro ataques del ejercicio 1 son el vocabulario de todo el bloque:
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — clase anterior: define Mac-forge (molde de Sig-forge), la maleabilidad que reaparece en RSA, y las funciones de hash que hacen falta para Hashed RSA y DSS
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — define CPA y el rol del IV, que es lo que el padding de PKCS#1 y el $y$ de ElGamal replican en el mundo asimétrico; además $GF(2^8)$ de AES es el campo de Galois del repaso
 - [Criptografia y seguridad intro](Criptografia%20y%20seguridad%20intro.md) — define criptosistema como terna de algoritmos; acá la terna se repite dos veces, con claves separadas (Gen/Enc/Dec) y para firma (Gen/Sign/Vrfy)
+- [Cheatsheet OpenSSL](Cripto%20-%20Cheatsheet%20OpenSSL.md) — los comandos de claves, firmas, CSR y certificados de la Guía 4 y la Guía 5
 
 **Otras materias**
 

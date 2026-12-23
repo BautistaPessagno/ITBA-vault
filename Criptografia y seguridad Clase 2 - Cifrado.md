@@ -326,7 +326,7 @@ Es una red de Feistel de 16 rondas. En cada ronda se divide el estado en dos mit
 
 La función de ronda expande 32 bits a 48, aplica cajas de sustitución de 6 a 4 bits y luego una permutación. Las sustituciones aportan no linealidad; las permutaciones y expansiones difunden la influencia de cada bit.
 
-> [!question]- Pregunta de examen: ¿Base64 es un algoritmo de cifrado?
+> [!question]- ¿Base64 es un algoritmo de cifrado?
 > No. Base64 es una **codificación** reversible y no utiliza clave. Cualquiera que conozca el formato puede recuperar los bytes originales.
 
 > [!question]- ¿Qué significa ofuscar código?
@@ -403,7 +403,6 @@ En particular, RC4 está prohibido en TLS por sus sesgos y ataques prácticos ([
 - El cifrado protege confidencialidad, no disponibilidad, identidad ni integridad salvo que la construcción lo incluya explícitamente.
 
 La elección práctica no termina en “AES”: también hay que definir modo, manejo de nonces, autenticación, derivación y rotación de claves, almacenamiento y tratamiento de errores.
-
 
 ## Ejercicios de la clase
 
@@ -493,6 +492,116 @@ Si $b=0$, $x=0^\ell\oplus0^\ell=0^\ell$; si $b=1$, $x=0^\ell\oplus1^\ell=1^\ell$
 
 La slide hace notar que es el mismo problema que reutilizar la clave del OTP. Y el ataque funciona contra cualquier cifrado determinístico: alcanza con pedir el mismo mensaje dos veces en una secuencia y dos distintos en la otra, y comparar si los cifrados son iguales. De ahí la necesidad del cifrado probabilístico.
 
+# Demostrar (o refutar) secreto perfecto
+
+$$\Pr[M=m \mid C=c] = \Pr[M=m] \qquad \text{para toda distribución de } M,\ \forall m,\ \forall c \text{ con } \Pr[C=c]>0$$
+
+Hay cuatro formas equivalentes (la Guía 2, ej 1, pide demostrarlo "de las cuatro maneras"):
+
+| # | Condición | Para qué conviene |
+|---|---|---|
+| 1 | $\Pr[M=m \mid C=c] = \Pr[M=m]$ | la definición; se calcula con Bayes |
+| 2 | $\Pr[C=c \mid M=m] = \Pr[C=c]$ | la misma, del otro lado |
+| 3 | $\Pr[C=c \mid M=m_0] = \Pr[C=c \mid M=m_1]$ para todo $m_0, m_1, c$ | **la más rápida**: no depende de la distribución de $M$ |
+| 4 | $\Pr[\text{PrivK}^{eav}_{A,\Pi}=1] = \tfrac12$ exacto, para todo $A$ | para **refutar**: mostrar un adversario que gana con $\neq \tfrac12$ |
+
+**Condiciones necesarias** (Shannon): $\lvert K\rvert \ge \lvert M\rvert$, clave uniforme, **una clave por mensaje**. Si $\lvert M\rvert = \lvert K\rvert = \lvert C\rvert$: hay secreto perfecto si y solo si cada clave tiene probabilidad $1/\lvert K\rvert$ y para cada par $(m,c)$ hay **exactamente una** clave que lleva $m$ a $c$.
+
+> [!example] Receta
+> 1. Armar la **tabla** $(m,k)\mapsto c$, o escribir $c = f(m,k)$.
+> 2. Para cada $c$ y cada $m$: $\Pr[C=c \mid M=m] = \sum_{k:\,Enc_k(m)=c}\Pr[K=k]$.
+> 3. Si ese número **no depende de $m$** → secreto perfecto (forma 3). Si depende → no.
+> 4. **Atajo para refutar**: buscar una relación entre partes de $c$ que **no dependa de la clave** (dos letras iguales, una resta que cancela $k$). Filtra información de $m$ → no hay secreto perfecto. Convertirlo en un adversario de $\text{PrivK}^{eav}$ que gana con más de $\tfrac12$.
+> 4b. Cómo armar ese argumento paso a paso, con la tabla de invariantes por esquema: [mostrar que se filtra información sin la clave](#Mostrar%20que%20se%20filtra%20información%20sin%20la%20clave).
+> 5. **Atajo para confirmar**: si para cada $(m,c)$ hay una única clave y las claves son uniformes, $\Pr[C=c \mid M=m] = \Pr[K=k_{m,c}]$ es constante → sí.
+
+## Un bit: $c = (m\oplus k_0)\oplus f(k_1)$, un bit
+
+$f$ es la identidad, $k = k_0k_1 \leftarrow \{0,1\}^2$ uniforme, $\Pr[m=0] = 0{,}9$.
+
+Queda $c = m\oplus(k_0\oplus k_1)$, y $k_0\oplus k_1$ es un bit uniforme (vale 0 para $k \in\{00, 11\}$, 1 para $k\in\{01, 10\}$): es un **OTP de un bit**.
+
+$$\Pr[C=0\mid M=0] = \Pr[k\in\{00,11\}] = \tfrac12 = \Pr[k\in\{01,10\}] = \Pr[C=0\mid M=1]$$
+
+e igual para $C=1$ → **secreto perfecto**. Con Bayes: $\Pr[C=0] = \tfrac12$ y $\Pr[M=0\mid C=0] = 0{,}9 = \Pr[M=0]$. La distribución sesgada de $M$ es un distractor. Verificado.
+
+## Vigenère con clave de largo $l$ y mensaje de largo $n$
+
+$c_j = \big(m_j + k_{((j-1)\bmod l)+1}\big) \bmod 26$.
+
+- **$l < n$**: la clave se repite y $c_j - c_{j+l} \equiv m_j - m_{j+l}$ **no depende de la clave** → **no hay secreto perfecto**. Adversario: $m_0 = \texttt{a}^{l+1}$, $m_1 = \texttt{a}^{l}\texttt{b}$; dice 0 si $c_1 = c_{l+1}$. Gana siempre.
+- **$l \ge n$**: cada letra usa una clave distinta, uniforme e independiente. Para cada $(m,c)$ hay una sola clave útil, $k_j = c_j - m_j$, así que $\Pr[C=c\mid M=m] = (1/26)^n$ para todo $m$ → **hay secreto perfecto** (es un OTP mod 26).
+
+> [!warning] La condición es $l \ge n$, no solo $l = n$
+> Si la clave es más larga, sobran letras que no se usan y el argumento es el mismo. Y hay que decir las **tres** condiciones: clave uniforme, $l \ge n$ y una sola vez.
+
+## Otros para practicar
+
+- **Guía 2, ej 1** (la tabla de $a,b$ y $k_1,k_2,k_3$): $\Pr[C=1,2,3,4] = \tfrac18, \tfrac{7}{16}, \tfrac14, \tfrac{3}{16}$. Como $\Pr[C=1\mid M=b] = 0 \neq \tfrac12 = \Pr[C=1\mid M=a]$, no hay secreto perfecto. El adversario "$m_0=a$, $m_1=b$, digo 0 si veo 1" gana con $\tfrac34$. Verificado.
+- **Clase 2, OTP con clave sesgada**: $\Pr[M=00\mid C=01] = 0{,}06/0{,}185 \approx 0{,}32 \neq 0{,}6$. La clave tiene que ser uniforme. Verificado.
+- **Cifrado homofónico**: repartir cada vocal en varios símbolos, en proporción a su frecuencia, **aplana** el histograma y el índice de coincidencia deja de servir. No es un Vigenère: ese depende de la **posición** con una clave periódica; el homofónico elige el símbolo al azar. Tampoco da secreto perfecto: las consonantes siguen siendo monoalfabéticas y el espacio de claves es muchísimo más chico que el de mensajes.
+
+# Mostrar que se filtra información sin la clave
+
+Es el argumento para los ejercicios donde no hay probabilidades que calcular: **encontrar algo que se calcula sobre el cifrado, donde la clave se cancela, y que depende del mensaje.**
+
+> [!example] Receta del invariante
+> 1. **Buscar** una función del cifrado $f(c)$ que sea igual a una función del mensaje $g(m)$ **para toda clave**. Dónde mirar: restas o XOR entre posiciones que usan la misma parte de la clave, igualdades entre bloques, histogramas, largos.
+> 2. **Demostrarlo** con álgebra: escribir $c$ en función de $m$ y $k$ y mostrar que $k$ desaparece. Por ejemplo, $c_j - c_{j+l} = (m_j + k) - (m_{j+l} + k) = m_j - m_{j+l}$.
+> 3. **Elegir** $m_0$ y $m_1$ del mismo largo con $g(m_0) \neq g(m_1)$.
+> 4. **Adversario**: calcula $f(c)$ y responde 0 si coincide con $g(m_0)$. Gana con probabilidad 1.
+> 5. **Concluir según el modelo**:
+>    - si alcanza con **un** cifrado → no hay secreto perfecto (forma 4 de la tabla de arriba) y tampoco es EAV-secure;
+>    - si hacen falta **dos cifrados con la misma clave** → no es seguro para múltiples cifrados;
+>    - si hace falta el **oráculo** → no es CPA-secure.
+> 6. **Decir en palabras qué se filtra**: "qué posiciones son iguales", "la diferencia entre letras", "el XOR de los dos planos".
+
+| Esquema | Invariante (no depende de $k$) | Qué revela |
+|---|---|---|
+| Sustitución monoalfabética | $c_i = c_j \iff m_i = m_j$; las alturas del histograma | patrón de repeticiones, frecuencias |
+| Transposición | el histograma de $c$ es **idéntico** al de $m$ | qué letras tiene el mensaje |
+| César / rotación | $c_i - c_j \equiv m_i - m_j$ | el mensaje, salvo una rotación |
+| Vigenère de período $l < n$ | $c_j - c_{j+l} \equiv m_j - m_{j+l}$ | igualdades y diferencias entre letras a distancia $l$ |
+| Afín $c = am+b$ | $c_i = c_j \iff m_i = m_j$; $\frac{c_1-c_2}{c_3-c_4} \equiv \frac{m_1-m_2}{m_3-m_4}$ (si el denominador es invertible mod 26) | cocientes de diferencias |
+| Hill o cualquier cifrado lineal $c = Km$ | $Enc(m_1+m_2) = Enc(m_1)+Enc(m_2)$; $m = 0 \Rightarrow c = 0$ | relaciones lineales; con pocos pares sale $K$ |
+| XOR con la misma clave (OTP reusado, CTR u OFB con nonce repetido) | $c\oplus c' = m\oplus m'$ | el XOR de los planos; con uno conocido sale el otro |
+| ECB o cualquier esquema determinístico | bloques iguales → cifrados iguales; mismo $m$ → mismo $c$ | repeticiones |
+| Cualquier esquema | $\lvert c\rvert$ depende de $\lvert m\rvert$ | el largo (por eso EAV exige $\lvert m_0\rvert = \lvert m_1\rvert$) |
+| Textbook RSA *(extra)* | determinístico; $(m_1m_2)^e = m_1^e\,m_2^e$; símbolo de Jacobi $\left(\frac{c}{N}\right) = \left(\frac{m}{N}\right)$ porque $e$ es impar | un bit de $m$ sin factorizar |
+| DH en $\mathbb{Z}_p^*$ completo *(extra)* | $g^{xy}$ es residuo cuadrático $\iff$ $g^x$ o $g^y$ lo es | distingue $g^{xy}$ de un valor al azar → DDH falla ahí; por eso se usa un **subgrupo de orden primo** |
+
+> [!success] Verificado con Python
+> Los invariantes del afín, Vigenère, XOR reusado, Jacobi en RSA y residuo cuadrático en DH, sobre 2000 casos aleatorios cada uno con claves y primos al azar.
+
+> [!example] Modelo de respuesta completa (Vigenère con $l < n$)
+> *"Si $l < n$, las letras $j$ y $j+l$ usan la misma letra de la clave, entonces $c_j - c_{j+l} \equiv (m_j + k) - (m_{j+l} + k) \equiv m_j - m_{j+l} \pmod{26}$, que no depende de la clave. Tomo $m_0 = \texttt{a}^{l+1}$ y $m_1 = \texttt{a}^{l}\texttt{b}$. El adversario recibe $c$ y responde 0 si $c_1 = c_{l+1}$ y 1 si no. Si $b = 0$ la diferencia es 0 y acierta; si $b = 1$ la diferencia es $-1 \neq 0$ y también acierta. $\Pr[\text{PrivK}^{eav}_{A,\Pi} = 1] = 1 \neq \tfrac12$, así que no hay secreto perfecto. Se filtra la diferencia entre letras a distancia $l$."*
+
+> [!note] Cuándo el invariante **no** existe
+> Si cada símbolo usa una parte de la clave distinta, uniforme y usada una sola vez (OTP, Vigenère con $l \ge n$, el esquema $(r, ar+b+m)$ con un solo cifrado), cualquier resta o XOR entre posiciones sigue teniendo clave adentro. Ahí no se busca un invariante: se prueba el secreto perfecto con la forma 3.
+
+# Preguntas de repaso
+
+> [!question]- ¿Por qué el OTP tiene secreto perfecto y qué pasa si se reusa la clave?
+> Para cada par $(m, c)$ hay **una sola** clave compatible, $k = m \oplus c$, y todas las claves son equiprobables: $\Pr[C=c \mid M=m] = 2^{-n}$ para todo $m$, que es la forma 3. Si se reusa, $c_1 \oplus c_2 = m_1 \oplus m_2$: la clave desaparece y queda una relación entre planos (y un par conocido revela el otro). Además la clave tiene que ser uniforme, del largo del mensaje y secreta.
+
+> [!question]- ¿Por qué el secreto perfecto es impráctico?
+> Porque exige $\lvert K\rvert \ge \lvert M\rvert$: si hubiera menos claves que mensajes, dado un $c$ algún $m$ sería imposible y la posterior de ese $m$ sería 0. Para proteger $n$ bits hay que haber compartido $n$ bits secretos antes, y usarlos una sola vez. Por eso se pasa a seguridad computacional.
+
+> [!question]- ¿Qué relaja la seguridad computacional? ¿$1/n^{100}$ es despreciable?
+> Limita al adversario a tiempo polinomial probabilístico y acepta una ventaja despreciable. $1/n^{100}$ **no** es despreciable: es la inversa de un polinomio, y la definición pide ser menor que $1/p(n)$ para **todo** polinomio a partir de algún $n$. $2^{-n}$ sí lo es.
+
+> [!question]- Un cifrado de flujo con un PRG seguro, ¿es CPA-secure?
+> Así como está ($G(k) \oplus m$), es EAV-seguro para **un** mensaje, pero no MUL ni CPA: es determinístico y $c_1 \oplus c_2 = m_1 \oplus m_2$. Se arregla metiendo un IV/nonce que no se repite para la misma clave (modo sincronizado o no sincronizado).
+
+> [!question]- ¿Por qué un esquema determinístico no puede ser CPA-secure? ¿Y en asimétrico?
+> Con el oráculo de cifrado el adversario calcula $e_k(m_0)$ y lo compara con el desafío: gana con probabilidad 1. En asimétrico ni siquiera hace falta el oráculo: el adversario tiene $pk$ y cifra solo. Por eso todo asimétrico seguro es probabilístico (PKCS#1, el $y$ de ElGamal), y por eso en asimétrico EAV ⇒ CPA.
+
+> [!question]- ¿Toda primitiva de bloque tiene que ser reversible?
+> No. ECB y CBC usan $D_k$ y necesitan una permutación. CFB, OFB y CTR solo usan $E_k$ para generar un keystream que se XORea: alcanza con una PRF.
+
+> [!question]- ¿Qué pide cada modo de su IV? ¿Y CBC-MAC?
+> CBC: aleatorio e **impredecible**. OFB/CFB: aleatorio, no repetido. CTR: que $(k, \text{nonce})$ **no se repita** (puede ser un contador). CBC-MAC: al revés, IV **fijo** en 0; si fuera aleatorio y viajara con el tag, se cambia el IV y el primer bloque a la vez y el tag sigue valiendo.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -504,6 +613,7 @@ La slide hace notar que es el mismo problema que reutilizar la clave del OTP. Y 
 - [Criptografia y seguridad intro](Criptografia%20y%20seguridad%20intro.md) — clase anterior: define criptosistema y secreto perfecto, que acá se retoman como repaso
 
 - [Practica 1 - criptografia y seguridad](Practica%201%20-%20criptografia%20y%20seguridad.md) — Retoma los ataques de texto plano elegido que la práctica introduce y esta clase formaliza con CPA.
+- [Práctica 3 - Seudoaleatoriedad, CPA y DES](Práctica%203%20-%20Criptografía%20-%20Seudoaleatoriedad,%20CPA%20y%20DES.md) — modos de operación inventados, propagación de errores y experimentos CPA resueltos
 
 **Otras materias**
 

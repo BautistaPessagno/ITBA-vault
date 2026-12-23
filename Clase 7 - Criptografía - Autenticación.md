@@ -34,7 +34,7 @@ La clase distingue factores de conocimiento, posesión, biometría y contexto. C
 
 ## Fuentes y alcance
 
-- [Diapositivas de la clase 7](_Material/criptografia_%26_seguridad/teoricas/Clase%2007%20-%20Autenticaci%C3%B3n.pdf), 39 páginas.
+- Diapositivas de la clase 7 (archivado en `Pasados/A4C1/Criptografia_y_Seguridad/teoricas/Clase 07 - Autenticación.pdf`), 39 páginas.
 - [Grabación de Wispr Flow: Authentication and Access Control](https://notes.wisprflow.ai/shared/FHjtisShLIOUG-ZN69DIzizhIqYPGhJfTFufA0A-UCA), 8 de octubre de 2026, 16:02 a 17:02, hora argentina. Se usó la transcripción completa.
 - Lectura indicada por la cátedra: Matt Bishop, *Computer Security: Art and Science*, capítulos 12 y 13.
 
@@ -402,6 +402,7 @@ La conexión con la clase anterior es la distinción entre problemas: OAuth trat
 - [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) — conecta desafíos, frescura, replay y protección del canal con autenticación remota.
 - [Clase 4 - Cifrado asimétrico y firma digital](Clase%204%20-%20Criptograf%C3%ADa%20-%20Cifrado%20asim%C3%A9trico%20y%20Firma%20digital.md) — ofrece mecanismos criptográficos para demostrar posesión de claves y construir relaciones de confianza.
 - [Bibliografía de Criptografía](Cripto%20-%20Bibliograf%C3%ADa.md) — ubica las lecturas de Bishop sobre identidad y autenticación.
+- [Práctica 7 - Autenticación](Práctica%207%20-%20Criptografía%20-%20Autenticación.md) — cuentas con la fórmula de Anderson, salt y multifactor
 
 **Otras materias**
 

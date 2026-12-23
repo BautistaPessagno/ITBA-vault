@@ -155,7 +155,6 @@ Catálogo de 24 errores de programación que generan vulnerabilidades. Para cada
 
 **Misma materia (Criptografía y Seguridad)**
 
-- [Cripto - Resumen Teórico Primer Parcial](Cripto%20-%20Resumen%20Teórico%20Primer%20Parcial.md) — la teoría de la 1ª mitad, basada en los caps. de Katz del mapa de arriba
 - [Protocolos](Clase%205%20-%20Criptograf%C3%ADa%20-%20Protocolos.md) — Clase 5, que cita Bishop cap. 11 y el RFC 8446 como bibliografía
 - [Criptografia y seguridad Clase 2 - Cifrado](Criptografia%20y%20seguridad%20Clase%202%20-%20Cifrado.md) — Clase 2, correspondiente a Katz caps. 2–3
 - [Clase 3 - Criptografia - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — Clase 3, correspondiente a Katz caps. 4–6

@@ -39,7 +39,7 @@ La idea que une los tres bloques: los principios dicen *cómo* diseñar, los cat
 
 ## Fuentes y alcance
 
-- [Diapositivas de la clase 8](_Material/criptografia_%26_seguridad/teoricas/Clase%2008%20-%20Principios%20de%20Dise%C3%B1o%20de%20Seguridad%20y%20Vulnerabilidades.pdf), 54 páginas.
+- Diapositivas de la clase 8 (archivado en `Pasados/A4C1/Criptografia_y_Seguridad/teoricas/Clase 08 - Principios de Diseño de Seguridad y Vulnerabilidades.pdf`), 54 páginas.
 - Lectura indicada por la cátedra: Matt Bishop, *Computer Security: Art and Science* (ver la aclaración sobre capítulos en la sección 10).
 - Fuente original de los principios: J. Saltzer y M. Schroeder, *The Protection of Information in Computer Systems*, Proceedings of the IEEE, 1975.
 
@@ -452,5 +452,7 @@ La slide indica Bishop, *Computer Security: Art and Science*, "capítulos 12-13"
 - [Clase 4 - Cifrado asimétrico y firma digital](Clase%204%20-%20Criptograf%C3%ADa%20-%20Cifrado%20asim%C3%A9trico%20y%20Firma%20digital.md) — la firma digital da el no repudio que ataca la R de STRIDE.
 - [Clase 3 - MACs y modo autenticado](Clase%203%20-%20Criptografia%20-%20MACs%20y%20modo%20autenticado.md) — los MACs detectan el *tampering*.
 - [Bibliografía de Criptografía](Cripto%20-%20Bibliograf%C3%ADa.md) — Bishop caps. 14 y 24 y *24 Deadly Sins of Software Security* para esta clase.
+- [Práctica 8 - Principios de diseño y flujo de información](Práctica%208%20-%20Criptografía%20-%20Principios%20de%20diseño%20y%20flujo%20de%20información.md) — reconocer qué principio se viola, con los ejercicios de la Guía 8
+- [Práctica 9 - Vulnerabilidades y pentest](Práctica%209%20-%20Criptografía%20-%20Vulnerabilidades%20y%20pentest.md) — las CWE de esta clase como hipótesis con prueba y mitigación
 
 <!-- notas-relacionadas:fin -->
