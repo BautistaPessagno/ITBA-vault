@@ -5,7 +5,7 @@ Tags: []
 Created: "2026-06-15"
 Materia: "[[TLA.base|TLA]]"
 temas:
-  - Guía de resolución Parcial 2
+  - Práctica paso a paso
   - Forma Normal de Greibach
   - Lema de Bombeo CFL
   - Autómatas de Pila
@@ -14,32 +14,13 @@ temas:
   - Análisis Sintáctico Descendente LL(1)
   - Análisis Sintáctico Ascendente
 ---
-# TLA - Guía de Resolución del Parcial 2 (paso a paso)
+# TLA - Práctica de gramáticas, AP, MT y análisis sintáctico (paso a paso)
 
-Guía práctica armada a partir de los parciales 2 de **Autómatas, Teoría de Lenguajes y Compiladores (72.39)** entre 2016 y 2023. La idea no es repetir la teoría, sino darte un **algoritmo simple a seguir** para cada tipo de ejercicio, el **paso a paso** de cómo armarlo, y las **variaciones** que aparecen.
+Un **algoritmo** para cada tipo de ejercicio, con el paso a paso y las variaciones. Sigue los algoritmos de la cátedra: hay que escribir la **definición formal completa** y **justificar cada paso**.
 
-Materia: [TLA](Categories/TLA.base) · Pertenece a [ITBA](Categories/ITBA.base)
+[TLA](Categories/TLA.base)
 
-> [!tip] Regla de oro del parcial
-> Todos los enunciados repiten la misma advertencia: *"todos los ejercicios deben resolverse utilizando los algoritmos vistos en clase"* y *"se evalúa por lo que está escrito, no por lo que se quiso poner"*. Por eso esta guía sigue los algoritmos de la cátedra y siempre te pide **escribir la definición formal completa** y **justificar cada paso**. La condición mínima de aprobación es **acumular 6 puntos**.
-
----
-
-## Mapa: qué ejercicio es cada uno
-
-Casi siempre el parcial es la misma combinación de 5 (o 4) ejercicios. Si reconocés el "tipo", ya sabés el algoritmo:
-
-| Parcial | Ej. 1 | Ej. 2 | Ej. 3 | Ej. 4 | Ej. 5 |
-|---|---|---|---|---|---|
-| 2016 2Q | FNG | AP | Bombeo | MT reconocedora | MT calculadora |
-| 2017 1Q | FNG | AP | Bombeo | MT reconocedora | MT calculadora |
-| 2017 2Q | FNG | AP | Bombeo | LL(1) descendente | — |
-| 2019 1Q | FNG | Bombeo | AP | Escribir gramática | MT serie |
-| 2019 2Q | FNG | Bombeo | AP | Escribir gramática | MT serie |
-| 2022 2Q | Bombeo | Gramática + FNG | AP | Ascendente (LR) | MT calculadora |
-| 2023 1Q | Bombeo | Gramática + FNG | AP | Ascendente (LR) | — |
-
-> [!info] Las 8 familias de ejercicio
+> [!info] Tipos de ejercicio
 > 1. [Forma Normal de Greibach](#1.%20Pasar%20una%20gramática%20a%20Forma%20Normal%20de%20Greibach%20%28FNG%29) (transformar una gramática)
 > 2. [Demostrar que un lenguaje NO es libre de contexto](#2.%20Demostrar%20que%20un%20lenguaje%20NO%20es%20libre%20de%20contexto%20%28Lema%20de%20Bombeo%29) (Lema de Bombeo)
 > 3. [Autómata de Pila por pila vacía](#3.%20Autómata%20de%20Pila%20que%20acepta%20por%20pila%20vacía)
@@ -48,6 +29,8 @@ Casi siempre el parcial es la misma combinación de 5 (o 4) ejercicios. Si recon
 > 6. [Máquina de Turing calculadora](#6.%20Máquina%20de%20Turing%20calculadora%20%28transductora%29)
 > 7. [Análisis sintáctico descendente LL(1)](#7.%20Análisis%20sintáctico%20descendente%20LL%281%29)
 > 8. [Análisis sintáctico ascendente (LR/SLR)](#8.%20Análisis%20sintáctico%20ascendente%20%28LR%20/%20SLR%29)
+> 9. [Corregir un autómata o completar una MT](#9.%20Corregir%20un%20autómata%20de%20pila%20o%20completar%20una%20MT)
+> 10. [Ejercicios de los TPs para practicar](#10.%20Ejercicios%20de%20los%20TPs%20para%20practicar)
 
 ---
 
@@ -91,8 +74,8 @@ Resultado: `P4`.
 
 ### Variaciones
 
-- **Solo transformar** (2016, 2017, 2019): te dan `G` y la convertís. *Ojo*: a veces un paso "no hace falta" (ej.: no hay anulables) → **aclaralo explícitamente**, lo piden.
-- **Generar + normalizar** (2022 2Q ej.2, 2023 1Q ej.2): primero [escribís una gramática](#4.%20Escribir%20una%20gramática%20que%20genere%20un%20lenguaje) que genere el lenguaje y *recién después* la pasás a la forma pedida.
+- **Solo transformar**: te dan `G` y la convertís. *Ojo*: a veces un paso "no hace falta" (ej.: no hay anulables) → **aclaralo explícitamente**.
+- **Generar + normalizar**: primero [escribís una gramática](#4.%20Escribir%20una%20gramática%20que%20genere%20un%20lenguaje) que genere el lenguaje y *recién después* la pasás a la forma pedida.
 
 > [!warning] Errores comunes
 > - Cambiar el orden de los 5 pasos.
@@ -128,11 +111,11 @@ La parte difícil es **elegir `ω`**. Según el patrón del lenguaje:
 | Patrón de `L` | Palabra `ω` que conviene | Por qué se rompe al bombear |
 |---|---|---|
 | `aⁿ`, `n = 2ᵏ` (potencias de 2) | `ω = a^(2^N)` | `2^N + |xz|` queda entre `2^N` y `2^(N+1)` |
-| `aⁿ`, `n` primo (2017 1Q) | `ω = aᵖ`, `p > N` primo | con `i = p+1`, la longitud `p(1+|xz|)` es compuesta |
-| `aⁿ`, `n` cubo perfecto (2017 2Q) | `ω = a^(N³)` | `N³ < N³+|xz| < (N+1)³` |
-| `aⁿ`, `n = x!` (2019 1Q) | `ω = a^(N!)` | `N!+|xz|` no llega al siguiente factorial |
-| espejo con tamaño atado `ωγωʳ`, `|γ|=|ω|²` (2022 2Q) | palabra que fuerce las 3 zonas | al bombear se descompensan los bloques |
-| `|x| = n ∧ |y| = 2ⁿ` (2016 2Q) | `ω = 0^(N+2^N)` con `x=0^N`, `y=0^(2^N)` | `|xz|` empuja fuera del intervalo válido |
+| `aⁿ`, `n` primo | `ω = aᵖ`, `p > N` primo | con `i = p+1`, la longitud `p(1+|xz|)` es compuesta |
+| `aⁿ`, `n` cubo perfecto | `ω = a^(N³)` | `N³ < N³+|xz| < (N+1)³` |
+| `aⁿ`, `n = x!` | `ω = a^(N!)` | `N!+|xz|` no llega al siguiente factorial |
+| espejo con tamaño atado `ωγωʳ`, `|γ|=|ω|²` | palabra que fuerce las 3 zonas | al bombear se descompensan los bloques |
+| `|x| = n ∧ |y| = 2ⁿ` | `ω = 0^(N+2^N)` con `x=0^N`, `y=0^(2^N)` | `|xz|` empuja fuera del intervalo válido |
 
 **Receta concreta (caso "cubo perfecto", como referencia):**
 1. Supongo `L` libre de contexto, constante `N`.
@@ -149,7 +132,7 @@ La parte difícil es **elegir `ω`**. Según el patrón del lenguaje:
 - En lenguajes de **espejo** (`ωγωʳ`, `ααα ʳ`) la idea es que al bombear se rompe la simetría o la relación de tamaños entre bloques.
 
 > [!warning] Errores comunes
-> - Elegir `ω` "fácil" pero que **no** se rompe al bombear (perdés el ejercicio).
+> - Elegir `ω` "fácil" pero que **no** se rompe al bombear.
 > - Olvidar las condiciones `|xyz| ≤ N` y `|xz| ≥ 1`.
 > - No cerrar con el "entre dos valores consecutivos": la cota es lo que demuestra el absurdo.
 
@@ -188,15 +171,15 @@ $$A = \langle Q,\ \Sigma,\ \Gamma,\ \delta,\ q_0,\ z_0,\ F \rangle$$
 $$[q_0, z_0, \omega] \vdash [q_1, Az_0, \dots] \vdash \dots \vdash [q_f, \lambda, \lambda]$$
 La palabra se acepta si llegás a **pila vacía** habiendo consumido toda la entrada. Usá `⊢` entre pasos y `⊢*` para varios pasos iguales.
 
-> [!example] Idea típica (2016 2Q, `#ab(α) = #ab(β)`)
+> [!example] Idea típica (`#ab(α) = #ab(β)`)
 > Apilo una marca cada vez que detecto una subcadena `ab` en `α`; al pasar el separador `c`, por cada `ab` en `β` desapilo una marca. Si terminé con la pila vacía, los conteos coincidían.
 
 ### Variaciones
 
-- **Conteos con factor** (`|α|ₐ = 2|β|_b`, 2017): apilás/desapilás en proporción 2:1.
-- **Contar subcadenas** (`#ab`, 2016): apilás al cerrar el patrón `ab`.
-- **Relaciones de orden** (`n > 2m > 0`, 2019 2Q; `aⁿ⁺ᵐbᵐ⁺ᵗaᵗbⁿ`, 2022): combinás marcas distintas para varias variables ligadas.
-- **Mezcla con `1ⁿ` u otra cola** (2019 1Q): una fase cuenta y otra verifica la longitud final.
+- **Conteos con factor** (`|α|ₐ = 2|β|_b`): apilás/desapilás en proporción 2:1.
+- **Contar subcadenas** (`#ab`): apilás al cerrar el patrón `ab`.
+- **Relaciones de orden** (`n > 2m > 0`; `aⁿ⁺ᵐbᵐ⁺ᵗaᵗbⁿ`): combinás marcas distintas para varias variables ligadas.
+- **Mezcla con `1ⁿ` u otra cola**: una fase cuenta y otra verifica la longitud final.
 
 > [!warning] Errores comunes
 > - No vaciar `z₀` al final (no aceptás por pila vacía).
@@ -229,7 +212,7 @@ Apoyo teórico: [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) (equ
 - **Relación con desigualdad** (`m ≥ n`): generás el bloque igualado y agregás "extra" de un lado: `S → aSb | T`, `T → Tb | λ` (más `b` que `a`).
 - **Separadores fijos** (`#c(α)=2`, posiciones de `c`): poné los `c` explícitos en `S` y dejá las variables generando lo demás entre medio.
 
-> [!example] Ejemplo (2019 1Q ej.4): `L = {0ⁿ ω 1ᵐ / ω ∈ {2,3}*, #2(ω)=#3(ω), m ≥ n ≥ 0}`
+> [!example] Ejemplo: `L = {0ⁿ ω 1ᵐ / ω ∈ {2,3}*, #2(ω)=#3(ω), m ≥ n ≥ 0}`
 > - `0ⁿ … 1ᵐ` con `m ≥ n`: `S → 0S1 | A1 | A` (apareás `0` con `1` y dejás `1` de más).
 > - `ω` con igual `2` y `3`: `A → 2A3 | 3A2 | AA | λ`.
 > Después escribís `G = ⟨{S, A}, {0,1,2,3}, S, P⟩`.
@@ -260,8 +243,8 @@ Apoyo teórico: [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) y [T
 
 - Notación de transición: `a/X, R` = "si leo `a`, escribo `X`, muevo a la **derecha**". `L` = izquierda.
 - **Técnica de marcado**: reemplazás los símbolos ya contados por marcas (`X`, `Y`) para no recontarlos; al final podés (o no) restaurarlos.
-- Para relaciones tipo `|ω|ₐ = 2|ω|_b` (2016 2Q ej.4): por cada `b`, marcás 2 `a`. Al terminar, si no quedan `a` ni `b` sin marcar, aceptás.
-- Para lenguajes con **separador** `αcβ` (2017 1Q ej.4): la MT compara las dos mitades alrededor de `c`.
+- Para relaciones tipo `|ω|ₐ = 2|ω|_b`: por cada `b`, marcás 2 `a`. Al terminar, si no quedan `a` ni `b` sin marcar, aceptás.
+- Para lenguajes con **separador** `αcβ`: la MT compara las dos mitades alrededor de `c`.
 - **Traza formal** (si la piden): secuencia de configuraciones instantáneas mostrando cinta + estado + cabezal, hasta `qf`.
 
 ### Variaciones
@@ -296,12 +279,12 @@ Apoyo teórico: [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) y [T
 
 - **Sumar** `x + y`: borrás el separador o juntás los bloques de `1`.
 - **Multiplicar por 2** (`2·x`): por cada `1` del origen, escribís **dos** `1` en el resultado.
-- **Restar / valor absoluto** (`|x − y|`): apareás un `1` de `x` con uno de `y` y los cancelás; lo que sobra es la diferencia (2016 2Q ej.5: `2·|x−y|`, primero diferencia y después duplicar).
-- **Dividir entre 2** (`/2`, división entera, 2017 1Q ej.5): apareás de a dos `1` y escribís uno en el resultado.
-- **Cuadrado** (`n²`, 2022 2Q ej.5): por cada `1` de `n`, copiás `n` unos en el resultado (suma repetida `n` veces).
-- **Series** `{2i+1}` o `{3i}` (2019): generás cada término en unario y los separás con `.` (punto); el `n` inicial te dice cuántos términos.
+- **Restar / valor absoluto** (`|x − y|`): apareás un `1` de `x` con uno de `y` y los cancelás; lo que sobra es la diferencia (`2·|x−y|`, primero diferencia y después duplicar).
+- **Dividir entre 2** (`/2`, división entera): apareás de a dos `1` y escribís uno en el resultado.
+- **Cuadrado** (`n²`): por cada `1` de `n`, copiás `n` unos en el resultado (suma repetida `n` veces).
+- **Series** `{2i+1}` o `{3i}`: generás cada término en unario y los separás con `.` (punto); el `n` inicial te dice cuántos términos.
 
-> [!example] Ejemplo de lectura de los ejemplos (2017 1Q, `(2x+y)/2`)
+> [!example] Ejemplo de lectura de los ejemplos (`(2x+y)/2`)
 > `Bq0 11*11B → qf *111`: hay `x=2`, `y=2` → `(2·2+2)/2 = 3` → resultado `111`. Eso te confirma el formato: resultado precedido por `*`.
 
 ### Variaciones
@@ -310,7 +293,7 @@ Apoyo teórico: [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) y [T
 - **Generar una serie**: ciclo que produce términos crecientes separados por `.`, usando `n` (en unario) como contador.
 
 > [!tip] Cómo "explicar brevemente el algoritmo"
-> Alcanza con 3–5 renglones describiendo el ciclo: qué marcás, a dónde copiás, cuándo parás. La cátedra valora la explicación clara tanto como el diagrama.
+> Alcanza con 3–5 renglones describiendo el ciclo: qué marcás, a dónde copiás, cuándo parás.
 
 ---
 
@@ -341,7 +324,7 @@ Apoyo teórico: [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md).
 
 **Paso 5 — Reconocimiento.** Con pila (`$` al fondo, `S` arriba): si el tope es terminal, debe matchear la entrada; si es no terminal, lo reemplazás por la producción que indica la tabla. Aceptás cuando pila y entrada quedan vacías. Mostralo como tabla **Entrada | Pila**.
 
-> [!example] Ejemplo (2017 2Q ej.4)
+> [!example] Ejemplo
 > `E → (L) | id`, `L → L;E | intE`. Transformada: `E → (L) | id`, `L → intEM`, `L' → ;EM`, `M → λ | L'`. Después PRIMEROS/SIGUIENTES, tabla y seguimiento de `(int id;id;(int id))`.
 
 > [!warning] Errores comunes
@@ -374,7 +357,7 @@ Apoyo teórico: [TLA -Análisis Ascendente](TLA%20-Análisis%20Ascendente.md) y 
 - **Tabla**: `ACCION` (shift `sN` / reduce `rk` / `aceptar`) y `IR-A` (goto). En conflictos, usá SIGUIENTES para decidir las reducciones (eso es lo SLR).
 - **Seguimiento**: columnas típicas **Pila | Entrada | Acción**, hasta reducir a `S'`.
 
-> [!example] Ejemplo (2022 2Q ej.4)
+> [!example] Ejemplo
 > `S → Ma | bMc | db | bdb`, `M → d`. Construís el grafo LR(0), marcás dónde se cruzan shift y reduce, resolvés con SIGUIENTES, y seguís el reconocimiento de `bdb` y `bdc` (esta última debe **rechazar**).
 
 > [!warning] Errores comunes
@@ -384,28 +367,57 @@ Apoyo teórico: [TLA -Análisis Ascendente](TLA%20-Análisis%20Ascendente.md) y 
 
 ---
 
-## Checklist final antes de entregar
+## 9. Corregir un autómata de pila o completar una MT
 
-> [!check] Revisá esto en cada ejercicio
-> - ¿Usé **el algoritmo de la cátedra** (no un atajo propio)? Si no, vale 0.
-> - ¿Escribí la **definición formal completa** del autómata / gramática / MT?
-> - ¿**Justifiqué** cada paso y, donde un paso "no hacía falta", lo aclaré?
-> - En AP/MT: ¿hice la **traza** completa hasta el estado/condición de aceptación?
-> - En bombeo: ¿la palabra elegida **realmente se rompe** y cerré con la cota?
-> - ¿Está todo **en orden y claro**? Se corrige lo escrito, no la intención.
+> [!abstract] Cómo lo reconocés
+> "Este autómata **no** reconoce $L$, ¿por qué? ¿Qué transiciones están mal o faltan?" No se agregan estados ni se cambian símbolos: sólo se corrige o completa $\delta$.
+
+### Corregir un AP
+
+1. **Leé bien $L$** e identificá la relación que hay que forzar (p. ej. igualdad/doble de conteos, orden de los bloques, un único separador).
+2. **Trazá** el AP dado sobre un par de cadenas de $L$ y de $L^c$ y detectá el modo de falla típico:
+   - **Cuenta lo que no debe** (apila/desapila el símbolo equivocado): corregí qué se apila/saca en cada transición.
+   - **No fuerza el orden** de los bloques (deja mezclar): falta un estado/transición que separe fases.
+   - **No puede aceptar** (falta llegar a $q_f$ / falta vaciar $Z_0$): agregá la transición $\lambda$ final que vacía la pila o va al estado final.
+3. **Justificá** cada cambio con la condición de $L$ que restaura.
+
+**Ejemplos:**
+- $L=\{\omega=\alpha c\beta : \#_c(\omega)=1 \land 2\,\#_a(\alpha)=\#_b(\beta)\}$ — hay que apilar **2 marcas por cada $a$** en $\alpha$ y desapilar una por cada $b$ en $\beta$; corregir las transiciones que contaban mal y el vaciado con $Z_0$.
+- $L=\{\omega=\alpha 1^n 2^n \alpha^R \dots\}$ — el AP **no garantiza** que los $1$ vayan antes que los $2$ y **nunca reconstruye** $\alpha^R$; faltan transiciones en $q_2$.
+- $L=\{a,b\}^+$ con $\omega=\alpha\delta 0^r\beta$ y $|\alpha|_0=|\beta|_0$ — estaba **contando los $1$** en lugar de los $0$; se corrigen qué símbolos se apilan.
+
+### Completar una MT: $L=\{a^{2^n} : n\ge0\}$
+
+Idea del algoritmo (longitudes $1,2,4,8,\dots$): en cada pasada **tachá una $a$ de cada dos** (reemplazá por $X$); si en una pasada la cantidad de $a$ es **impar y $>1$**, **rechazá**; si terminás con **una sola $a$**, **aceptá** (fue potencia de 2). Repetir el "dividir por 2" verifica la potencia.
+
+**Lo que suele faltar:** la **transición de aceptación** (al leer blanco $B$ tras la última pasada, ir a $q_f$) y/o el **retorno al inicio** para la siguiente pasada. Se completa $\delta$ con esos arcos sin tocar los símbolos.
 
 ---
 
-## Enlaces a los resúmenes de teoría
+## 10. Ejercicios de los TPs para practicar
 
-- [TLA -Formas Normales y Lema de Bombeo CFL](TLA%20-Formas%20Normales%20y%20Lema%20de%20Bombeo%20CFL.md) — FNG, FNC, Lema de Bombeo
-- [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — AP, aceptación por pila vacía, equivalencia con GLC
-- [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) · [TLA -Máquina de Turing (Parte 2)](TLA%20-Máquina%20de%20Turing%20%28Parte%202%29.md) — MT reconocedoras y calculadoras
-- [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — descendente LL(1), PRIMEROS/SIGUIENTES
-- [TLA -Análisis Ascendente](TLA%20-Análisis%20Ascendente.md) — LR(0), SLR, conflictos
-- [TLA -Lenguajes Regulares](TLA%20-Lenguajes%20Regulares.md) · [TLA -Expresiones Regulares](TLA%20-Expresiones%20Regulares.md) — base de la jerarquía
+| Tema | TP | Ejercicios | Qué se practica |
+|---|---|---|---|
+| Introducción | TP01 | 4, 5, 9, 12 | Cadenas, lenguajes, definiciones recursivas |
+| Gramáticas | TP02 | 1, 2, 8, 11, 12 | Tipos de gramática y derivaciones |
+| AFD y AFND | TP03 | 3, 6, 10, 13 | Construir, transformar, minimizar y decidir si es regular |
+| Expresiones regulares | TP04 | 3, 4, 6 | Identidades y equivalencias |
+| Gramáticas regulares | TP05 | 9, 10 | Pasar entre gramática y autómata |
+| GLC y autómatas de pila | TP06 | 1, 4, 7, 8, 9, 10 | FNG, diseñar AP, lema de bombeo |
+| Análisis descendente | TP07 | 2, 3 | Transformar a LL(1) y armar la tabla |
+| Análisis ascendente | TP08 | 1 a 5 | LR(0), SLR(1), LR(1) y tablas |
+| Máquinas de Turing | TP09 | 1, 2, 4 a 8 | MT reconocedoras y calculadoras |
+| Gramáticas con atributos | TP10 | 1 a 5 | Sintetizados y heredados |
 
-Vista del curso: [TLA.base](Categories/TLA.base)
+---
+
+## Checklist para revisar un ejercicio
+
+- ¿Usé el algoritmo de la cátedra y no un atajo?
+- ¿Escribí la **definición formal completa** del autómata, la gramática o la MT?
+- ¿Justifiqué cada paso y aclaré los que no hacían falta?
+- En AP y MT: ¿hice la **traza** completa hasta aceptar?
+- En bombeo: ¿la palabra elegida **realmente se rompe** y cerré con la cota?
 
 ---
 
@@ -418,6 +430,7 @@ Vista del curso: [TLA.base](Categories/TLA.base)
 - [TLA -Formas Normales y Lema de Bombeo CFL](TLA%20-Formas%20Normales%20y%20Lema%20de%20Bombeo%20CFL.md) — FNG y lema de bombeo
 - [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — autómatas de pila
 - [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — LL(1)
-- [ejercicios-parcial-ii](ejercicios-parcial-ii.md) — checklist de ejercicios
+- [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) — definición de MT y configuraciones que usan las secciones 5, 6 y 9
+- [TLA -Análisis Ascendente](TLA%20-Análisis%20Ascendente.md) — LR(0), SLR y conflictos
 
 <!-- notas-relacionadas:fin -->

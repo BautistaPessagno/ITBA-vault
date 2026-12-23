@@ -535,9 +535,13 @@ Un **generador de analizadores sintácticos** es un programa que, dada la especi
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Qué tiene que cumplir una gramática para ser LL(1)? | No ambigua, sin recursividad a izquierda y factorizada a izquierda. Para $X\to\alpha_i\mid\alpha_j$: PRIMEROS disjuntos y, si $X\Rightarrow^*\lambda$, SIGUIENTES$(X)\cap$ PRIMEROS$(X)=\emptyset$ |
+| ¿Qué son PRIMEROS y SIGUIENTES? | PRIMEROS$(\alpha)=\{t:\alpha\Rightarrow^*t\beta\}\cup\{\lambda:\alpha\Rightarrow^*\lambda\}$. SIGUIENTES$(A)=\{t:S\Rightarrow^*\alpha At\beta\}\cup\{\$:S\Rightarrow^*\alpha A\}$ |
+| LL(1) es un análisis descendente con backtracking | **F**: es **sin** backtracking |
 
 ---
 
@@ -551,6 +555,7 @@ Un **generador de analizadores sintácticos** es un programa que, dada la especi
 - [TLA -Análisis Ascendente](TLA%20-Análisis%20Ascendente.md) — tema siguiente
 - [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — el modelo detrás del parser
 - [frontend](frontend.md) — implementación real con Flex/Bison
+- [Práctica de TLA](TLA%20-Práctica%20%28gramáticas,%20AP,%20MT%20y%20análisis%20sintáctico%29.md) — transformar a LL(1), calcular PRIMEROS y SIGUIENTES y armar la tabla
 
 **Otras materias**
 

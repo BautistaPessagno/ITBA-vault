@@ -340,6 +340,23 @@ Se transforma $D$ en un AFND-$\lambda$ añadiendo:
 
 Como las transiciones no cambian, toda palabra aceptada en el AFD es aceptada en el AFND-$\lambda$.
 
+Con más detalle, por inducción en $|\omega|$ se prueba $\hat{\delta}_E(q_0,\omega)=\{\hat{\delta}_D(q_0,\omega)\}$:
+
+- **Base** ($\omega=\lambda$): $\hat{\delta}_E(q_0,\lambda)=claus_\lambda(q_0)=\{q_0\}=\{\hat{\delta}_D(q_0,\lambda)\}$, porque no hay transiciones $\lambda$.
+- **Paso** ($\omega=xa$): $\hat{\delta}_E(q_0,xa)=\delta_E(\hat{\delta}_D(q_0,x),a)=\{\delta_D(\hat{\delta}_D(q_0,x),a)\}=\{\hat{\delta}_D(q_0,xa)\}$.
+
+Entonces $\omega\in L(E)\iff\hat{\delta}_E(q_0,\omega)\cap F\neq\emptyset\iff\hat{\delta}_D(q_0,\omega)\in F\iff\omega\in L(D)$. $\blacksquare$
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Cómo se define recursivamente $claus_\lambda(q)$? | Base: $q\in claus_\lambda(q)$. Paso: si $p\in claus_\lambda(q)$ y $r\in\delta(p,\lambda)$, entonces $r\in claus_\lambda(q)$ |
+| ¿Qué lenguaje acepta un AFND? | $\{\omega:\hat{\delta}(q_0,\omega)\cap F\neq\emptyset\}$: alcanza con **un** camino que acepte |
+| Un AFND-$\lambda$ reconoce más lenguajes que un AFD | **F**: los tres modelos reconocen exactamente los regulares |
+
 ---
 
 <!-- notas-relacionadas:inicio -->

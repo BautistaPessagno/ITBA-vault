@@ -200,9 +200,12 @@ La jerarquía completa que relaciona cada tipo de lenguaje con su autómata y gr
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Por qué se llaman recursivamente enumerables? | Porque existe una MT que los acepta. Si además **siempre se detiene**, el lenguaje es recursivo (decidible) |
+| ¿Decidible es lo mismo que tratable? | No. Decidible: hay una MT que siempre se detiene con la respuesta. Tratable: además se resuelve en tiempo **polinomial** |
 
 ---
 
@@ -213,7 +216,6 @@ La jerarquía completa que relaciona cada tipo de lenguaje con su autómata y gr
 **Misma materia (TLA)**
 
 - [TLA -Máquina de Turing](TLA%20-Máquina%20de%20Turing.md) — parte 1
-- [TLA -Guía Repaso Final (poco tiempo)](TLA%20-Guía%20Repaso%20Final%20%28poco%20tiempo%29.md) — repaso final
 
 **Otras materias**
 

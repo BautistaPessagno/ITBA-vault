@@ -348,8 +348,20 @@ $$pE_{n+1}q \iff \forall a \in \Sigma: \delta(p, a) E_n \delta(q, a)$$
 
 2. **Minimalidad (por absurdo):** Suponer que existe $A'' = (Q'', \Sigma, \delta'', q_0'', F'')$ equivalente con menos estados. Entonces existen $\alpha, \beta$ tales que $\hat{\delta}(q_0', \alpha) = p$ y $\hat{\delta}(q_0', \beta) = q$ en $A'$, pero $\hat{\delta}''(q_0'', \alpha) = \hat{\delta}''(q_0'', \beta) = r$ en $A''$. Como $A'$ fue obtenido por el algoritmo, $p$ y $q$ son distinguibles, pero en $A''$ llevan al mismo estado, lo cual es una contradicción.
 
+**Detalle de la minimalidad.** Como los estados de $A'$ son distinguibles de a pares, existe $\omega$ tal que $\hat{\delta}'(p,\omega)\in F'$ y $\hat{\delta}'(q,\omega)\notin F'$ (o al revés). Entonces exactamente una de las palabras $\alpha\omega$ y $\beta\omega$ está en $L$. Que en $A''$ haya dos palabras $\alpha,\beta$ que caen en el mismo estado $r$ sale por **palomar**: $|Q''| < |Q'|$. Pero desde $r$, $A''$ acepta $\alpha\omega$ si y sólo si acepta $\beta\omega$: no reconoce $L$. Absurdo. $\blacksquare$
+
 > [!info] Unicidad
 > El AFD mínimo es **único**, salvo renombramiento de estados.
+
+---
+
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Cómo se define $\hat{\delta}$ para un AFD? | $\hat{\delta}:Q\times\Sigma^*\to Q$. Base: $\hat{\delta}(p,\lambda)=p$. Paso: $\hat{\delta}(p,\omega a)=\delta(\hat{\delta}(p,\omega),a)$ |
+| El estado trampa no se tiene en cuenta en el conjunto cociente | **F**: también va en su clase |
+| ¿Cuándo $p\,E_{k+1}\,q$? | Cuando están en la misma clase de $E_k$ y $\forall a:\ \delta(p,a)\,E_k\,\delta(q,a)$ |
 
 ---
 

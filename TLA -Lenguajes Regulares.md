@@ -10,7 +10,6 @@ temas:
   - Lema de Bombeo
   - Propiedades de clausura
 ---
-
 # TLA - Lenguajes Regulares (Resumen)
 
 Resumen de la clase 5 — *Autómatas, Teoría de Lenguajes y Compiladores* (Lic. Ana María Arias Roig).
@@ -184,6 +183,20 @@ Si $L$ y $M$ son lenguajes regulares:
 
 ---
 
+### Complemento de un lenguaje regular
+
+**Teorema:** $L$ (reconocido por el AFD $A=\langle Q,\Sigma,\delta,q_0,F\rangle$) es regular $\iff$ $L^c$ es reconocido por $A'=\langle Q,\Sigma,\delta,q_0,\,Q-F\rangle$.
+
+> [!warning] Requisito: $A$ debe ser un **AFD total** (con $\delta$ definida para todo estado y símbolo, usando estado trampa si hace falta). Sólo así $A'$ acepta exactamente lo que $A$ rechaza.
+
+**($\Rightarrow$)** Sabemos $L^c=\Sigma^*-L$ y que $\omega\in L\iff\hat{\delta}(q_0,\omega)\in F$. Tomando $A'$:
+$$\omega\in L(A') \iff \hat{\delta}(q_0,\omega)\in Q-F \iff \hat{\delta}(q_0,\omega)\notin F \iff \omega\notin L \iff \omega\in L^c$$
+$\therefore L(A')=L^c$, y como $A'$ es un AFD, $L^c$ es regular.
+
+**($\Leftarrow$)** Si $L(A')=L^c$, con el mismo razonamiento las palabras que **no** están en $L(A')$ son $\Sigma^*-L(A')=\{\omega:\hat{\delta}(q_0,\omega)\in F\}=L$. $\therefore L(A)=(L^c)^c=L$. $\blacksquare$
+
+---
+
 ### Intersección de Lenguajes Regulares
 
 > [!info] Teorema
@@ -211,11 +224,23 @@ $$\forall \omega \in \Sigma^*: \omega \in L(A) \iff \hat{\delta}((q_L, q_M), \om
 
 $$\hat{\delta}((q_L, q_M), \omega) = (\hat{\delta}_L(q_L, \omega), \hat{\delta}_M(q_M, \omega)) \in F_L \times F_M$$
 
+La segunda igualdad se prueba por inducción en $\omega$:
+
+- **Base** ($\omega=\lambda$): los dos lados valen $(q_L,q_M)$.
+- **Paso** ($\omega=xa$): $\hat{\delta}((q_L,q_M),xa)=\delta((\hat{\delta}_L(q_L,x),\hat{\delta}_M(q_M,x)),a)=(\hat{\delta}_L(q_L,xa),\hat{\delta}_M(q_M,xa))$.
+
 Esto ocurre si $\hat{\delta}_L(q_L, \omega) \in F_L \wedge \hat{\delta}_M(q_M, \omega) \in F_M$, es decir $\omega \in L \wedge \omega \in M \iff \omega \in L \cap M$.
 
 ---
 
-## Preguntas
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| La intersección de dos lenguajes regulares puede no ser regular | **F**: los regulares son cerrados bajo intersección |
+| ¿Con qué se demuestra el lema de bombeo para regulares? | Con un AFD de $N$ estados y una cadena de $L$ con $\lvert\omega\rvert\ge N$: por palomar se repite un estado y aparece un ciclo |
+| ¿Cuáles son las condiciones exactas del lema? | $\omega=xyz$, $\lvert xy\rvert\le N$, $\lvert y\rvert\ge1$ y $\forall i\ge0:\ xy^iz\in L$ |
+| Si un lenguaje cumple el lema, es regular | **F**: el lema es condición necesaria, no suficiente. Sirve para probar que **no** es regular |
 
 ---
 

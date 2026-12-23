@@ -514,9 +514,14 @@ y los lookaheads $c/d$ y $\$$ se combinan como $c/d/\$$.
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Qué forma tiene un ítem LR(1)? | $[A\to\alpha_1\cdot\alpha_2,\,t]$ con $\alpha_1,\alpha_2\in(N\cup\Sigma)^*$ y $t\in\Sigma\cup\{\$\}$. El punto puede ir al principio |
+| ¿Qué hace desplazar? ¿Y reducir $A\to\beta$? | Desplazar mete el símbolo en la pila **y lo consume**. Reducir saca $\lvert\beta\rvert$ símbolos y apila el estado $\text{ir\_A}[t,A]$, sin consumir entrada |
+| El problema de cuándo reducir es del análisis descendente | **F**: es el problema central del **ascendente** |
+| ¿Qué es un conflicto desplazamiento-reducción? | Conociendo la pila y el siguiente símbolo, el analizador no puede decidir si desplazar o reducir |
 
 ---
 
@@ -530,5 +535,6 @@ y los lookaheads $c/d$ y $\$$ se combinan como $c/d/\$$.
 - [TLA -Análisis Semántico](TLA%20-Análisis%20Semántico.md) — tema siguiente
 - [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — Retoma la pila como memoria auxiliar del analizador por desplazamiento y reducción.
 - [frontend](frontend.md) — Bison genera un parser LALR
+- [Práctica de TLA](TLA%20-Práctica%20%28gramáticas,%20AP,%20MT%20y%20análisis%20sintáctico%29.md) — armar el grafo LR(0), resolver conflictos con SLR y hacer el seguimiento
 
 <!-- notas-relacionadas:fin -->

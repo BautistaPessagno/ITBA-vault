@@ -223,9 +223,12 @@ La MT puede verse como un **computador de funciones** $\mathbb{N} \to \mathbb{N}
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Qué es un autómata acotado linealmente? | Una MT **no determinística** con cinta finita, de longitud función lineal de la entrada. Reconoce los sensibles al contexto (tipo 1) |
+| Si la MT no se detiene, ¿la palabra se acepta? | No: $\omega\notin L(M)$ |
 
 ---
 
@@ -238,5 +241,6 @@ La MT puede verse como un **computador de funciones** $\mathbb{N} \to \mathbb{N}
 - [TLA -Análisis Semántico](TLA%20-Análisis%20Semántico.md) — tema anterior
 - [TLA -Máquina de Turing (Parte 2)](TLA%20-Máquina%20de%20Turing%20%28Parte%202%29.md) — continuación
 - [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — jerarquía de Chomsky
+- [Práctica de TLA](TLA%20-Práctica%20%28gramáticas,%20AP,%20MT%20y%20análisis%20sintáctico%29.md) — diseñar MT reconocedoras y calculadoras
 
 <!-- notas-relacionadas:fin -->

@@ -314,9 +314,14 @@ Como $G$ no tiene producciones unitarias (ni $\lambda$-producciones tras la simp
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Cuáles son las condiciones exactas del lema de bombeo para LLC? | $\alpha=rxyzs$ con $\lvert xyz\rvert\le P$, $\lvert xz\rvert\ge1$ y $\forall i\ge0:\ rx^iyz^is\in L$. Es $\lvert xz\rvert$, no $\lvert xyz\rvert$; es $i\ge0$, no $i>0$ |
+| ¿Con qué se demuestra? | Con una gramática en **FNC** que genere $L-\{\lambda\}$: por la altura del árbol se repite un no terminal en un camino |
+| ¿Qué producciones admite la FNC? ¿Y la FNG? | FNC: $A\to BC$ o $A\to t$, sin $\lambda$. FNG: $A\to t\beta$ con $t\in\Sigma$ y $\beta\in N^*$ |
+| Para toda GLC en forma normal existe un AP que reconoce el mismo lenguaje | **V** |
 
 ---
 
@@ -329,6 +334,6 @@ Como $G$ no tiene producciones unitarias (ni $\lambda$-producciones tras la simp
 - [TLA -Autómatas de Pila](TLA%20-Autómatas%20de%20Pila.md) — tema anterior
 - [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — tema siguiente
 - [TLA -Lenguajes Regulares](TLA%20-Lenguajes%20Regulares.md) — lema de bombeo para regulares
-- [TLA -Guía Parcial 2 (paso a paso)](TLA%20-Guía%20Parcial%202%20%28paso%20a%20paso%29.md) — resolución paso a paso
+- [Práctica de TLA](TLA%20-Práctica%20%28gramáticas,%20AP,%20MT%20y%20análisis%20sintáctico%29.md) — pasar a Greibach y demostrar que un lenguaje no es libre de contexto
 
 <!-- notas-relacionadas:fin -->

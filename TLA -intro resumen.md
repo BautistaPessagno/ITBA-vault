@@ -205,6 +205,16 @@ Las gramáticas se clasifican según el formato de sus producciones. Si un lengu
 
 ---
 
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Cómo se define recursivamente una forma sentencial? | Base: $S$. Paso: si $\alpha\beta\gamma$ es forma sentencial y $\beta\to\delta\in P$, entonces $\alpha\delta\gamma$ también |
+| ¿Qué diferencia hay entre $\Sigma^*$ y $\Sigma^+$? | $\Sigma^+$ no incluye $\lambda$ |
+| ¿Qué máquina reconoce cada tipo de Chomsky? | 0: Máquina de Turing. 1: autómata acotado linealmente. 2: autómata de pila. 3: autómata finito |
+
+---
+
 <!-- notas-relacionadas:inicio -->
 
 ## Notas relacionadas
@@ -213,6 +223,5 @@ Las gramáticas se clasifican según el formato de sus producciones. Si un lengu
 
 - [Alfabeto](Alfabeto.md) — alfabetos y cadenas
 - [TLA -Lenguajes Regulares](TLA%20-Lenguajes%20Regulares.md) — tema siguiente
-- [TLA -Mega Resumen Final](TLA%20-Mega%20Resumen%20Final.md) — resumen integrador
 
 <!-- notas-relacionadas:fin -->

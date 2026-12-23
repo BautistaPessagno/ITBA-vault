@@ -406,7 +406,14 @@ El autómata de $R_1$ sirve directamente, ya que $L((R_1)) = L(R_1)$.
 
 ---
 
-## Preguntas
+## Preguntas de repaso
+
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| $\emptyset^*=\emptyset$ | **F**: $\emptyset^*=\{\lambda\}$ |
+| $\alpha+\emptyset=\emptyset$ | **F**: $\alpha+\emptyset=\alpha$. El que da $\emptyset$ es el producto $\alpha\cdot\emptyset$ |
+| $E=a+bE+aE+b$ tiene solución $E=(a+b)^*(a+b)$ | **V**: $E=(a+b)E+(a+b)$ y se aplica Arden con $\alpha=a+b$, $\lambda\notin L(\alpha)$ |
+| ¿Qué condición pide el lema de Arden? | $X=\alpha X+\beta\iff X=\alpha^*\beta$ siempre que $\lambda\notin L(\alpha)$ |
 
 ---
 

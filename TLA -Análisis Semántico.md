@@ -314,9 +314,13 @@ Hay tres métodos principales:
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| ¿Qué diferencia hay entre un atributo sintetizado y uno heredado? | El sintetizado se calcula desde los **hijos** hacia el padre. El heredado, desde el **padre o los hermanos** hacia el hijo |
+| ¿Qué es una DDS? | Una GLC que asocia atributos a cada símbolo y reglas semánticas a cada producción |
+| Relacionar S-atribuida, esquema postfijo y reducción | Si la DDS es S-atribuida, se puede armar un esquema de traducción **postfijo**: cada acción va al final de la producción y se ejecuta al hacer la **reducción** en el análisis LR |
 
 ---
 

@@ -158,6 +158,12 @@ Los dos AP **no son necesariamente iguales**: dado uno, se construye el otro med
 
 **Idea:** el marcador $T$ queda siempre debajo de la pila original, de modo que sólo queda expuesto cuando $P_v$ habría vaciado la pila. En ese momento $P_f$ acepta pasando a $p_f$.
 
+**Demostración.** Si $\omega\in L_{pv}(P_v)$, entonces $[q_0,\omega,z_0]\vdash^*[p,\lambda,\lambda]$ en $P_v$ para algún $p\in Q$. Con $T$ debajo, $P_f$ hace
+
+$$[p_0,\omega,T]\vdash[q_0,\omega,z_0T]\vdash^*[p,\lambda,T]\vdash[p_f,\lambda,\lambda]$$
+
+y acepta por estado final. Al revés, a $p_f$ sólo se llega viendo $T$ en el tope, es decir, cuando $P_v$ vació su pila; y como desde $p_f$ no hay transiciones, la entrada tiene que estar consumida. Por lo tanto $L_{pf}(P_f)=L_{pv}(P_v)$. $\blacksquare$
+
 ### Conversión: estado final → pila vacía
 
 > [!info] Construcción
@@ -173,6 +179,12 @@ Los dos AP **no son necesariamente iguales**: dado uno, se construye el otro med
 > 4. $\forall Y \in \Gamma \cup \{T\}: \; \delta_v(p, \lambda, Y) = \{(p, \lambda)\}$ — en $p$ se vacía la pila por completo.
 
 **Idea:** el marcador $T$ impide que $P_v$ "acepte por error" cuando $P_f$ vacía su pila sin haber llegado a un estado final. Sólo tras alcanzar un estado final se pasa a $p$, que vacía toda la pila (incluyendo $T$).
+
+**Demostración.** Si $\omega\in L_{pf}(P_f)$, entonces $[q_0,\omega,z_0]\vdash^*[q_f,\lambda,\alpha]$ con $q_f\in F$, y $P_v$ hace
+
+$$[p_0,\omega,T]\vdash[q_0,\omega,z_0T]\vdash^*[q_f,\lambda,\alpha T]\vdash^*[p,\lambda,\lambda]$$
+
+y acepta por pila vacía. Al revés, $T$ sólo se puede sacar desde un estado final o desde $p$, y a $p$ sólo se llega desde un estado de $F$. Como en $p$ no se lee entrada, $\omega$ ya estaba consumida al llegar a ese estado final. Por lo tanto $L_{pv}(P_v)=L_{pf}(P_f)$. $\blacksquare$
 
 ---
 
@@ -348,9 +360,14 @@ La versión izquierda marca **precedencia** (`*` sobre `+`) pero no resuelve la 
 
 ---
 
-## Preguntas
+## Preguntas de repaso
 
--
+| Afirmación o pregunta | Respuesta |
+|---|---|
+| Aceptar por pila vacía y por estado final son equivalentes | **V** para los AP no determinísticos: dado uno se construye el otro |
+| ¿Cuándo una gramática es ambigua? | Cuando **existe alguna** cadena con dos árboles de derivación distintos; no hace falta que pase con todas |
+| Si una gramática no es ambigua, hay un AP determinístico que la reconoce | **F**: $\{\omega\omega^R\}$ tiene gramática no ambigua y ningún APD lo reconoce |
+| Los AP determinísticos y no determinísticos reconocen los mismos lenguajes | **F**: a diferencia de los AF, $L_{APD}\subsetneq L_{AP}$ |
 
 ---
 
@@ -363,6 +380,7 @@ La versión izquierda marca **precedencia** (`*` sobre `+`) pero no resuelve la 
 - [TLA -Autómatas Finitos No Determinísticos](TLA%20-Autómatas%20Finitos%20No%20Determinísticos.md) — tema anterior
 - [TLA -Formas Normales y Lema de Bombeo CFL](TLA%20-Formas%20Normales%20y%20Lema%20de%20Bombeo%20CFL.md) — tema siguiente
 - [TLA -Análisis Sintáctico](TLA%20-Análisis%20Sintáctico.md) — el parser como autómata de pila
+- [Práctica de TLA](TLA%20-Práctica%20%28gramáticas,%20AP,%20MT%20y%20análisis%20sintáctico%29.md) — diseñar, corregir y trazar autómatas de pila
 
 **Otras materias**
 
