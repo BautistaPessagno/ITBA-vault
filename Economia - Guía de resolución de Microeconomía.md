@@ -782,7 +782,7 @@ Procedimiento:
 
 El segmento menos elástico paga el precio más alto.
 
-## 13. Errores que cuestan puntos
+## 13. Errores frecuentes
 
 - Usar la pendiente como si fuera la elasticidad. Falta multiplicar por $X/Q$.
 - Sumar precios en vez de cantidades al construir una curva de mercado.
@@ -794,6 +794,116 @@ El segmento menos elástico paga el precio más alto.
 - Cerrar una empresa competitiva sólo porque tiene pérdidas. El cierre de corto plazo depende de $CVMe$.
 - Agregar un impuesto unitario al costo fijo. Se agrega a $CV$, $CVMe$, $CTMe$ y $CMg$.
 - Calcular áreas antes de ordenar bien los precios y cantidades relevantes.
+
+## 14. Ejercicios resueltos
+
+### Receta corta por situación
+
+| Situación | Condición | Qué sale |
+| --- | --- | --- |
+| Competencia perfecta | P = CMg, con P ≥ mín CVMe (cierre) | Oferta individual q(P); oferta de mercado = N · q(P) |
+| Equilibrio de mercado | N · q(P) = QD(P) | P\*, Q\*, q\* = Q\*/N; N = QD(P)/q si te dan P |
+| Beneficio | π = IT − CT = (P − CTMe) · q | Si te dan CTMe, CT = CTMe · q |
+| Impuesto t por unidad al productor | Pc = CMg + t (el productor recibe Pp = Pc − t) | Carga del consumidor = (Pc − P0)/t; recaudación = t · Q |
+| Subsidio s por unidad | El productor recibe P + s: P + s = CMg | Costo fiscal = s · Q |
+| Monopolio | IMg = CMg; con P = a − bq, IMg = a − 2bq | El precio sale de la demanda, no del CMg |
+| Máximo ingreso | IMg = 0 | Es el punto de elasticidad unitaria |
+| Regulación eficiente | P = CMg | Si CMg < CMe, hay pérdida igual al CF: necesita subsidio |
+| Regulación sin subsidio | P = CMe (π = 0) | Queda una PIE chica. Alternativa: tarifa en dos partes (P = CMg + cargo fijo = CF) con PIE = 0 |
+| Discriminación de 3.er grado | IMg₁ = IMg₂ = CMg | Cada segmento con su precio. Más beneficio que el monopolio simple |
+
+Excedentes con demanda y oferta lineales: EC = ½ · Q · (P máx − P), EP = ½ · Q · (P − P mín de oferta), o (P − CMg) · Q si el CMg es constante. La PIE es el triángulo entre la cantidad eficiente (P = CMg) y la cantidad del caso. Con un subsidio: PIE = costo fiscal − ΔEC − ΔEP.
+
+Trampas que aparecen:
+
+- La oferta individual se escribe como función de P y con la condición de cierre: q = (P − 5)/2 para P ≥ 5, no solo "CMg = 2q + 5".
+- Con CT cúbico, CMg puede ser un cuadrado perfecto (jul 2024: CMg = (Q + 20)²/100). Despejás Q = 10√P − 20 y en el equilibrio usás t = √P.
+- En monopolio, el EP con CMg constante es (P − CMg) · q, un rectángulo, y no incluye el CF.
+
+### Resultados verificados
+
+Todas las cuentas se rehicieron (python/sympy). ✔: la resolución que circula está bien; ✘: tiene un error.
+
+| Parcial · ej. | Datos | Resultado verificado | PDF |
+|---|---|---|---|
+| 2C-2024 · 2 (puente) | $Q = 11.000 - 1.000P$, $CF = 7.800$, $CMg = 0$ | a) $P = 2{,}5$: $IT = 21.250$, $E = -0{,}294$ → subir el precio. b) $P = 5{,}5$, $Q = 5.500$, $\pi = 22.450$, $E = -1$ (maximizar $\pi$ = maximizar IT porque $CMg = 0$). c) $P = 0$, $Q = 11.000$, subsidio 7.800. d) PIE 15.125; $W$ 37.575 vs 52.700 | ✔ |
+| 2C-2024 · 3 (Econolandia) | $P = 100 - Q$, $C = 10q^2 + 50q + 40$, 20 empresas | $P = 75$, $Q = 25$, $q = 1{,}25$, $\pi = -24{,}375$ (pero $P > CVMe = 62{,}5$ → **sigue produciendo**). LP: $q = 2$, $P = 90$ → $Q = 10$ y quedan **5 empresas** | ✔ (no pide lo último) |
+| 1C-2023 · 2 (monopolio) | $C = 30 + 10Q$, $Q = 60 - 3p$ | $Q = 15$, $P = 15$, $E = -3$, $\pi = 45$, **CMe = 12**, PIE = 37,5. Con $t = 3$: $Q = 10{,}5$, $P = 16{,}5$, $\pi = 6{,}75$. Óptimo social $Q = 30$ → hace falta un **subsidio de 10** | ✘ CMe |
+| 1C-2023 · 3 (impuesto) | $Q_d = 100 - 2p$, $Q_s = 60 + 3p$, $t = 4$ | $P^* = 8$, $Q^* = 84$ → $P_c = 10{,}4$, $P_v = 6{,}4$, $Q = 79{,}2$; consumidor paga 2,4 (60 %), productor 1,6; recaudación 316,8; PIE 9,6 | ✔ |
+| 1C-2022 · 2 (Cobb-Douglas) | $Q = K^{1/4}L^{3/4}$, $K = 650$, $Q = 400 - 40p$ | $CT = 650 + Q^{4/3}/8{,}66$; $Q \approx 182{,}5$, $P \approx 5{,}44$, $CTMe \approx 4{,}22$. Discriminando: $Q_A \approx 60{,}6$ ($P_A \approx 6{,}94$), $Q_B \approx 121{,}9$ ($P_B \approx 4{,}94$) | ✘ conclusión |
+| 1C-2022 · 3 (asfalto) | 100 × $q = 471 - 40p$, $Q_s = 200p - 225$, $t = 1$ | $P^* = 11{,}268$, $Q^* = 2.028{,}6$, **EP = 10.288** (es excedente del **productor**). Con $t$: $P_v = 10{,}315$, $P_c = 11{,}315$, **$Q = 1.838$**, recaudación **1.838** | ✘ redondeo |
+| 2C-2019 · 2 (Tom) | Datos de costos por puntos | $P = 100$ → $Q = 2.500$, $IT = 250.000$, $CT = 200.000$, $\pi = 50.000$; cierre si $P < 60$ | ✔ |
+| 2C-2019 · 3 (farmacéutica) | $CMg_1 = 20 + 2Q_1$, $CMg_2 = 10 + 5Q_2$, $P = 20 - 3Q$ | **Planta 1 no produce**; $Q_2 = 10/11$, $P \approx 17{,}27$, $EC \approx 1{,}24$, $EP \approx 4{,}55$ (miles de USD) | ✘ sin terminar |
+| 2C-2018 · 2 (Cabernero) | $CT_B = 0{,}04Q^3 - 0{,}8Q^2 + 10Q$; $CMe_T = 0{,}04Q^2 - 0{,}8Q + 20$ | Blanco: oferta si $P \ge 6$; tinto: si $P \ge 16$ (mín. CMe en $Q = 10$). A $P = 13{,}6$ solo blanco: $Q = 15{,}29$, $\pi = 99{,}09$ | ✔ |
+| 2C-2018 · 3 (BMW) | $CMg = 15$, $CF = 20.000$ | Europa $Q = 6.000$, $P = 30$, $E = -2$; EEUU $Q = 2.000$, $P = 35$, $E = -1{,}75$; $\pi = 110.000$. Precio único $P = 31$, $Q = 8.000$, $\pi = 108.000$ | ✔ (el "9000" de Europa es 90.000) |
+| 2C-2011 · 2 (industria) | $C = 43.200 + 3q^2$, $Q = 19.200 - 20p$, 24 empresas | $P = 800$, $Q = 3.200$, $q = 133{,}3$, $\pi = 10.133$; LP: $q = 120$, $P = 720$, $Q = 4.800$, **40 empresas** | ✔ |
+| 2C-2011 · 3 (dos mercados) | $Q_1 = 24 - p$, $Q_2 = 24 - 2p$, $CMg = 6$ | Discriminando: $p_1 = 15$, $p_2 = 9$, $\pi = 99$. **Precio único: $p = 15$, solo compra el grupo 1, $\pi = 81$** | ✘ óptimo local |
+
+> [!bug] 2C-2011 · 3b — precio único: el óptimo es $p = 15$, no $p = 11$
+> La demanda agregada $Q = 48 - 3p$ vale solo para $p \le 12$ (arriba de 12 el grupo 2 no compra y $Q = 24 - p$).
+> En ese tramo sale $p = 11$ con $\pi = 75$, pero en el otro tramo $p = 15$ da $\pi = 81$. Con el óptimo
+> correcto, la PIE de precio único es $40{,}5 + 36 = 76{,}5$ (el mercado 2 se pierde entero) y la
+> discriminación la **baja** a 49,5: acá discriminar **mejora** el bienestar porque abre un mercado.
+
+> [!bug] 1C-2022 · 2c — "discriminar aumenta el excedente social": falso en este caso
+> La $Q$ total es la misma con y sin discriminación (183 en los dos: con demandas lineales la suma horizontal
+> de los IM coincide con el IM agregado). Recalculado: $\pi$ sube de 223 a 253, pero el $EC$ cae de 476 a 431
+> y el **bienestar total baja de 699 a 684**. Reasignar las mismas unidades hacia el grupo que paga más no
+> agrega valor: lo **reparte peor**.
+
+Correcciones a las cuentas de esas resoluciones:
+
+- **1C-2023 · 2b**: $CMe(15) = (30 + 10\cdot 15)/15 = 12$ (la resolución usó $Q = 30$ y puso 11). El CMe
+  tampoco es una recta horizontal: es $10 + 30/Q$, decreciente.
+- **1C-2022 · 3**: lo que se pide y se calcula es el excedente del **productor** (el PDF lo rotula EC). Con
+  $t = 1$ la cantidad es 1.838 (redondear $P_c$ a 11,32 la llevó a 1.820).
+- **2C-2019 · 3**: el sistema da $Q_2 < 0$ porque la planta 1 no produce (solución de esquina).
+- **2C-2019 · 2a**: en el punto de cierre no es "$P < CVMe < CTMe$" sino $P = \min CVMe = CMg = 60$
+  (en $Q = 1.500$), con $CVMe < CTMe$.
+- **1C-2023 · 2c**: la línea del beneficio suma el costo en vez de restarlo (el 6,75 igual está bien).
+  La PIE con $t = 3$ (no calculada en el PDF) es $\tfrac12(30 - 10{,}5)(16{,}5 - 10) = 63{,}4$.
+
+### Problemas completos
+
+**Jul 2025: competencia perfecta con subsidio.** QD = 450 − 10P, C(q) = 50 + 5q + q², P = 15.
+
+1. CMg = 2q + 5, CVMe = 5 + q (mínimo 5). Oferta individual: q = (P − 5)/2 para P ≥ 5.
+2. Con P = 15: q = 5, Q = 450 − 150 = 300, N = 300/5 = 60 empresas.
+3. Subsidio de 5: el productor recibe P + 5, así que q = P/2 y la oferta de mercado es 30P. Con 30P = 450 − 10P: P = 11,25, q = 5,625, Q = 337,5.
+4. Costo fiscal = 5 · 337,5 = 1.687,5.
+5. EC: de 4.500 a 5.695,31 (Δ = +1.195,31). EP: de 1.500 a 1.898,44 (Δ = +398,44, con el productor cobrando 16,25). PIE = 1.687,5 − 1.195,31 − 398,44 = 93,75 = ½ · 5 · 37,5.
+
+**2024: monopolio natural regulado.** q = 50 − p, CT = 10q + 100.
+
+| Caso | q | p | π | EC | EP | PIE |
+| --- | --- | --- | --- | --- | --- | --- |
+| a) Máx. beneficio (IMg = CMg: 50 − 2q = 10) | 20 | 30 | 300 | 200 | 400 | 200 |
+| b) Máx. ingreso (IMg = 0) | 25 | 25 | 275 | 312,5 | 375 | 112,5 |
+| c) P = CMg | 40 | 10 | −100 (necesita subsidio de 100) | 800 | 0 | 0 |
+| d) P = CMe (q² − 40q + 100 = 0) | 37,32 | 12,68 | 0 | 696,4 | 100 | 3,59 |
+
+Las diferencias: el monopolio restringe la cantidad para subir el precio (PIE 200). Con P = CMg la PIE desaparece pero la empresa pierde el CF. P = CMe es la regulación sin subsidio: casi eficiente, con π = 0.
+
+**Jul 2024: competencia perfecta con CT cúbico.** 100 empresas, C = Q³/300 + 0,2Q² + 4Q + 10, demanda Q = −200P + 8.000.
+
+1. CMg = Q²/100 + 0,4Q + 4 = (Q + 20)²/100. CVMe mínimo = 4 (en Q = 0). Oferta: Q = 10√P − 20 para P ≥ 4.
+2. Mercado: Q = 1.000√P − 2.000.
+3. Con t = √P: 1.000t − 2.000 = −200t² + 8.000, o sea t² + 5t − 50 = 0, t = 5. P = 25, Q = 3.000, q = 30 por empresa.
+
+**Dic 2023 (2.ª): monopolio, impuesto y discriminación.** P = 100 − Q, C = 6Q, T = 4Q, segmentos P₁ = 80 − 2Q₁ y P₂ = 120 − 2Q₂.
+
+1. Sin impuesto: 100 − 2q = 6, q = 47, P = 53, π = 2.209, PIE = ½ · (94 − 47) · 47 = 1.104,5.
+2. Con impuesto: CMg = 10, q = 45, P = 55. PIE = ½ · (94 − 45) · (55 − 6) = 1.200,5 (la recaudación de 180 no es pérdida).
+3. Discriminación: 80 − 4q₁ = 6, q₁ = 18,5, P₁ = 43; 120 − 4q₂ = 6, q₂ = 28,5, P₂ = 63. π = 684,5 + 1.624,5 = 2.309.
+4. Comparación: la discriminación sube π de 2.209 a 2.309 y la PIE de 1.104,5 a 1.154,5 (342,25 + 812,25).
+
+**Dic 2023 (1.ª): competencia perfecta con impuesto.** 20 empresas, CTMe = 2Q + 5, Qd = 200 − 2P, t = 3.
+
+1. CT = 2Q² + 5Q, CMg = 4Q + 5, oferta de mercado 5P − 25. Equilibrio: P = 225/7 = 32,14, Q = 135,71, q = 6,79, π = (32,14 − 18,57) · 6,79 = 92,09.
+2. Con t = 3: la oferta en precio al consumidor es 5Pc − 40. Pc = 240/7 = 34,29, Pp = 31,29, Q = 131,43, q = 6,57.
+3. Empresa: IT = 31,29 · 6,57 = 205,59, CT = 119,22, π = 86,37.
+4. Carga: consumidor 2,14/3 = 71%, productor 0,86/3 = 29%. Recaudación 394,29. PIE = ½ · 3 · 4,29 = 6,43.
+5. Discusión: el impuesto sube el precio al consumidor, baja el del productor y la cantidad, y genera una PIE chica (6,43) porque el impuesto es chico frente al precio y la cantidad cae solo 4,29.
 
 ## Fuentes trabajadas
 

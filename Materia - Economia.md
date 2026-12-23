@@ -11,23 +11,97 @@ temas:
   - política fiscal y multiplicadores
   - oferta y demanda agregadas y sector externo
   - información contable y financiación de la empresa
+  - costos y punto de equilibrio
+  - cálculo financiero
+  - evaluación de proyectos de inversión
 ---
 # Materia - Economia
 
-Microeconomía: oferta y demanda, producción, costos y estructuras de mercado. Macroeconomía: dinero, política monetaria, oferta y demanda agregadas y sector externo.
-Información contable: balances, resultados, flujo de fondos y financiación de la empresa.
+[Materias.base](Categories/Materias.base) · [Todas las notas de la materia](Categories/Economia.base)
 
-[Materias.base](Categories/Materias.base)
+Cómo se decide con recursos escasos, en tres escalas: consumidores y empresas en un mercado (micro), un país entero (macro) y una empresa concreta que lleva cuentas, se financia y evalúa inversiones (empresa).
 
-[Economía](Categories/Economia.base)
+**Ir a:** [Resumen](#Resumen%20por%20tema) · [Índice de clases](#Índice%20de%20clases) · [Práctica y fórmulas](#Práctica%20y%20fórmulas) · [Qué usar según el problema](#Qué%20usar%20según%20el%20problema) · [Material](#Material%20archivado)
 
-## Apuntes de clase
+## Resumen por tema
 
-Revisión al **19 de octubre de 2026**. La [grabación compartida de Wispr Flow](https://notes.wisprflow.ai/shared/TZp3NQYIsCsw7L2L0Jyvhr1VKUL81m6R2aol_7egJSM) corresponde al **6 de octubre**, sobre información contable. La modificación del enlace el 12 de octubre no es una nueva fecha de clase.
+### 1. Introducción ([clase 1](Economia%20Intro.md))
 
-Los números de las notas siguientes corresponden a los PDF. El [cronograma de cursada](%5FMaterial/economia/Crono%202%202026.pdf) agrupa algunos temas de otra manera, especialmente macro, por lo que no debe equipararse automáticamente un archivo con una fecha de dictado.
+- Escasez, **costo de oportunidad** (lo que se deja de obtener por elegir) y decisión marginal: conviene si el beneficio marginal supera al costo marginal.
+- La **FPP** separa lo eficiente, lo ocioso y lo inalcanzable. Es cóncava porque el costo de oportunidad crece.
 
-| Bloque y PDF | Apunte | Qué estudiar |
+### 2. Oferta, demanda y elasticidad ([clase 2](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md))
+
+- El precio del propio bien mueve **sobre** la curva; todo lo demás la **desplaza**. Para sumar consumidores se suman **cantidades** a cada precio.
+- $E = \dfrac{dQ}{dP}\dfrac{P}{Q}$. Con demanda elástica, bajar el precio sube el ingreso total; con inelástica, lo baja.
+- Un precio máximo sólo afecta si está debajo del equilibrio; uno mínimo, si está arriba. La parte menos elástica soporta más carga de un impuesto.
+
+### 3. Producción y costos ([clase 3](Economia%20-%20Micro%20Clase%203%20-%20Producción%20y%20costos.md))
+
+- **Rendimientos marginales decrecientes** (corto plazo, un factor fijo) no es lo mismo que **rendimientos a escala** (largo plazo, varían todos).
+- $CMg$ corta a $CVMe$ y $CTMe$ en sus mínimos. Con $w$ fijo, $CMg = w/PMg_L$.
+- Toda empresa maximiza donde $IM = CMg$, con $CMg$ creciente.
+
+### 4. Estructuras de mercado ([clase 4](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md), [clase 5](Economia%20-%20Micro%20Clase%205%20-%20Competencia%20imperfecta.md))
+
+| | Competencia perfecta | Competencia monopolística | Oligopolio | Monopolio |
+|---|---|---|---|---|
+| Empresas | Muchas, producto homogéneo | Muchas, producto diferenciado | Pocas, interdependientes | Una |
+| Regla | $P = IM = CMg$ | $IM = CMg$, $P > CMg$ | Equilibrio de Nash, cárteles | $IM = CMg$, $P > CMg$ |
+| Largo plazo | $\pi = 0$, $P = \min CMe$ | $\pi = 0$, exceso de capacidad | Según barreras | Puede haber $\pi > 0$ |
+
+- **Cierre** a corto plazo: si $P < \min CVMe$. Con pérdida pero $P$ por encima del $CVMe$, se sigue produciendo.
+- El monopolio deja pérdida irrecuperable. Regulado a $P = CMg$ es eficiente, pero un **monopolio natural** pierde plata: por eso se usa $P = CMe$.
+
+### 5. Cuentas nacionales ([macro 1](Economia%20-%20Macro%20Clase%201%20-%20Introducción%20y%20cuentas%20nacionales.md))
+
+- **PBI**: valor de los bienes y servicios **finales** producidos en el país en un período. Da lo mismo por producción, gasto ($C + I + G + X - M$) o ingreso.
+- El **nominal** usa precios corrientes; el **real**, precios de un año base. Deflactor $= \dfrac{nominal}{real} \times 100$.
+
+### 6. Precios, empleo y política fiscal ([macro 2](Economia%20-%20Macro%20Clase%202%20-%20Inflación,%20empleo%20y%20política%20fiscal.md))
+
+- Inflación es suba **del nivel** de precios; que baje la inflación no significa que bajen los precios.
+- Desocupación $=$ desocupados / **PEA**. Puede bajar porque la gente deja de buscar.
+- Multiplicador del gasto $\dfrac{1}{1 - c(1-t)}$; el de transferencias e impuestos es menor.
+
+### 7. Dinero y política monetaria ([macro 3](Economia%20-%20Macro%20Clase%203%20-%20Política%20Monetaria.md))
+
+- El precio de un bono y su tasa se mueven **al revés**. Tasa real exacta: $1 + r = \dfrac{1+i}{1+\pi}$.
+- $M = m \cdot B$: la base se expande por los bancos. Comprar bonos inyecta dinero y baja la tasa.
+- A largo plazo el dinero es **neutral**: mueve precios, no producto.
+
+### 8. Oferta y demanda agregadas y sector externo ([macro 4](Economia%20-%20Macro%20Clase%204%20-%20Oferta%20y%20Demanda%20Agregada%20y%20Sector%20Externo.md))
+
+- Un shock de demanda mueve $P$ e $Y$ en el mismo sentido y se puede estabilizar; uno de **oferta** los mueve en sentidos opuestos (estanflación) y deja un dilema.
+- El comercio aumenta el excedente total aunque haya perdedores; un arancel genera pérdida irrecuperable.
+- Tipo de cambio real $= e \, P^* / P$. Paridad de tasas: la tasa local compensa devaluación esperada y riesgo país.
+
+### 9. Información contable ([parte 1](Economia%20-%20La%20empresa%20y%20la%20información%20contable.md), [parte 2](Economia%20-%20Información%20contable%202%20-%20Registración%20y%20guía%205.md), [índices](Economia%20-%20Análisis%20financiero%20e%20índices.md))
+
+- Activo = Pasivo + PN. **Devengado** no es percibido: una empresa puede ganar plata y no tener caja.
+- Liquidez, rotación, endeudamiento y rentabilidad. **Du Pont**: ROE = margen × rotación × apalancamiento.
+- La deuda sube el ROE sólo si el activo rinde más que lo que ella cuesta.
+
+### 10. Costos para decidir ([capital de trabajo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md))
+
+- Capital de trabajo operativo = créditos + inventario − proveedores. Crecer lo aumenta y consume caja.
+- Punto de equilibrio $Q^* = \dfrac{CF}{p - c_v}$. Un producto que cubre sus fijos propios no se discontinúa aunque no cubra los comunes.
+- Si se produce más de lo que se vende, el costeo por **absorción** muestra más utilidad que el directo.
+
+### 11. Cálculo financiero ([teoría](Economia%20-%20Cálculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md), [práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md))
+
+- Para comparar tasas se pasa todo a **TEA**. Para comparar alternativas de pago, todo a **valor presente** con la misma tasa.
+- Francés: cuota constante. Alemán: amortización constante. Bullet: capital al final.
+
+### 12. Proyectos de inversión ([teoría](Economia%20-%20Evaluación%20de%20proyectos%20de%20inversión.md), [práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md))
+
+- Se descuenta el **flujo de caja libre**, no la utilidad. Los intereses no entran: ya están en la tasa.
+- No van los costos hundidos ni los fijos que se pagan igual. Sí van el costo de oportunidad, la canibalización y el capital de trabajo.
+- Se acepta si **VAN > 0**. La TIR falla con flujos que cambian de signo varias veces y entre proyectos de distinta escala. Con vidas distintas, **VAE**.
+
+## Índice de clases
+
+| Clase o PDF | Nota | Temas |
 |---|---|---|
 | Micro 001 | [Introducción](Economia%20Intro.md) | Escasez, FPP, costo de oportunidad y flujo circular |
 | Micro 002 | [Oferta, demanda y mercado](Economia%20-%20Oferta%2C%20Demanda%20y%20Mercado.md) | Equilibrio, excedentes y elasticidades |
@@ -38,49 +112,44 @@ Los números de las notas siguientes corresponden a los PDF. El [cronograma de c
 | Macro 2 | [Inflación, empleo y política fiscal](Economia%20-%20Macro%20Clase%202%20-%20Inflaci%C3%B3n%2C%20empleo%20y%20pol%C3%ADtica%20fiscal.md) | IPC, tasas laborales, distribución, multiplicadores y deuda |
 | Macro 3 | [Política monetaria](Economia%20-%20Macro%20Clase%203%20-%20Pol%C3%ADtica%20Monetaria.md) | Dinero, sistema financiero, tasas y banco central |
 | Macro 4 | [Oferta y demanda agregadas y sector externo](Economia%20-%20Macro%20Clase%204%20-%20Oferta%20y%20Demanda%20Agregada%20y%20Sector%20Externo.md) | Brechas, estabilización, comercio y tipo de cambio |
-| Empresa, clase grabada del 6/10 | [La empresa y la información contable](Economia%20-%20La%20empresa%20y%20la%20informaci%C3%B3n%20contable.md) | Caso Patricia, estados contables, partida doble y comienzo de guía 5 |
-| Empresa, 13/10 (sin grabación) | [Información contable 2: registración y guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) | Resto del PDF (EBITDA, flujo de caja, cuentas) y guía 5 resuelta completa |
-| Empresa, grabación del 19/10 | [Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) | KT operativo, costos de fabricación, absorción vs directo, ABC y punto de equilibrio |
-| Empresa, material sin fecha propia | [Análisis financiero e índices](Economia%20-%20An%C3%A1lisis%20financiero%20e%20%C3%ADndices.md) | Liquidez, operativos, deuda, rentabilidad, mercado y Du Pont con el caso ALUAR |
-| Empresa, 20/10 (nota previa a la clase) | [Cálculo financiero y valor tiempo del dinero](Economia%20-%20C%C3%A1lculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) | Tasas, TEA, Fisher, VAN, sistemas de amortización y CFT |
-| Empresa, 27/10 y 3/11 (sin grabación) | [Evaluación de proyectos de inversión](Economia%20-%20Evaluaci%C3%B3n%20de%20proyectos%20de%20inversi%C3%B3n.md) | Flujo de caja libre, TREMA y WACC, VAN, TIR, TIRM, IR, recupero, CAE y TCR |
+| Empresa (6/10) | [La empresa y la información contable](Economia%20-%20La%20empresa%20y%20la%20informaci%C3%B3n%20contable.md) | Caso Patricia, estados contables, partida doble y comienzo de guía 5 |
+| Empresa (13/10) | [Información contable 2: registración y guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) | Resto del PDF (EBITDA, flujo de caja, cuentas) y guía 5 resuelta completa |
+| Empresa (19/10) | [Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) | KT operativo, costos de fabricación, absorción vs directo, ABC y punto de equilibrio |
+| Empresa | [Análisis financiero e índices](Economia%20-%20An%C3%A1lisis%20financiero%20e%20%C3%ADndices.md) | Liquidez, operativos, deuda, rentabilidad, mercado y Du Pont con el caso ALUAR |
+| Empresa (20/10) | [Cálculo financiero y valor tiempo del dinero](Economia%20-%20C%C3%A1lculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) | Tasas, TEA, Fisher, VAN, sistemas de amortización y CFT |
+| Empresa (27/10 y 3/11) | [Evaluación de proyectos de inversión](Economia%20-%20Evaluaci%C3%B3n%20de%20proyectos%20de%20inversi%C3%B3n.md) | Flujo de caja libre, TREMA y WACC, VAN, TIR, TIRM, IR, recupero, CAE y TCR |
 
-Las nuevas notas de micro 3–5 y macro 1–2 desarrollan por separado temas que antes estaban en los resúmenes. Contienen fuentes, fórmulas, ejemplos y diferencias detectadas en las diapositivas. Los ejercicios añadidos para estudiar están identificados como tales.
+## Práctica y fórmulas
 
-## Continuación del bloque de empresa
+| Nota | Para qué |
+|---|---|
+| [Formulario](Economia%20-%20Formulario.md) | Todas las fórmulas de la materia y las funciones de Excel |
+| [Guía de resolución de Microeconomía](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md) | Procedimientos de micro y ejercicios resueltos |
+| [Práctica de cálculo financiero y proyectos](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md) | Problemas por tipo, resueltos con sus planillas |
+| [Todas las fórmulas.xlsx](Attachments/Economia%20-%202P%20-%20Todas%20las%20f%C3%B3rmulas.xlsx) | Fórmulas vivas de Excel |
+| [Plantillas Excel.xlsx](Attachments/Economia%20-%202P%20-%20Plantillas%20Excel.xlsx) | Tasas, francés, alemán, comparación por VP y VAN de proyecto |
+| [La cadena de distribución dejó de funcionar](Economia%20-%20La%20cadena%20de%20distribución%20dejó%20de%20funcionar.md) | Artículo sobre crédito en Argentina |
 
-> [!note] Revisión del 19 de octubre de 2026
-> No hay grabación de Wispr Flow de la clase del 13/10 a la vista: la nota de esa fecha se armó con el PDF y la guía 5. La nota de cálculo financiero se armó con la presentación *VTD C2 2026*, subida el 19/10, antes de la clase del 20/10. El resto de esta sección es la revisión anterior, del 12/10.
+Cada nota de clase termina con preguntas de repaso y verdaderos o falsos de su tema.
 
-La grabación termina al iniciar el movimiento 5 del ejercicio 1 de la guía 5. La nota distingue los movimientos resueltos por el profesor de la completación de estudio. El cronograma prevé continuar información contable el **13 de octubre**, cálculo financiero el **20 de octubre** y proyectos de inversión el **27 de octubre y 3 de noviembre**. Son fechas programadas, posteriores a la grabación.
+## Qué usar según el problema
 
-Material disponible para consultar, sin atribuirlo a clases ya registradas:
+| Si te piden… | Está en |
+|---|---|
+| Equilibrio, precio máximo o mínimo, impuesto, excedentes | [Guía de Micro](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md), secciones 2 a 7 |
+| Reconstruir una demanda desde la elasticidad | [Guía de Micro](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md), sección 3 |
+| Completar una tabla de costos | [Guía de Micro](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md), sección 9 |
+| Si una empresa cierra, cuántas empresas quedan a largo plazo | [Micro 4](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md) |
+| Monopolio, discriminación, varias plantas, regulación | [Micro 5](Economia%20-%20Micro%20Clase%205%20-%20Competencia%20imperfecta.md) y [Guía de Micro](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md), sección 12 |
+| PBI por los tres métodos, deflactor | [Macro 1](Economia%20-%20Macro%20Clase%201%20-%20Introducción%20y%20cuentas%20nacionales.md) |
+| Tasa de desempleo, multiplicadores, dinámica de la deuda | [Macro 2](Economia%20-%20Macro%20Clase%202%20-%20Inflación,%20empleo%20y%20política%20fiscal.md) |
+| Valuar un bono, multiplicador monetario | [Macro 3](Economia%20-%20Macro%20Clase%203%20-%20Política%20Monetaria.md) |
+| Efecto de un shock, arancel, balanza de pagos | [Macro 4](Economia%20-%20Macro%20Clase%204%20-%20Oferta%20y%20Demanda%20Agregada%20y%20Sector%20Externo.md) |
+| Asientos, balance y flujo de caja | [Información contable 2](Economia%20-%20Información%20contable%202%20-%20Registración%20y%20guía%205.md) |
+| Punto de equilibrio, ABC, discontinuar un producto | [Capital de trabajo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) |
+| Cuota, saldo, refinanciar, comparar financiaciones | [Práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md), secciones 1 y 3 |
+| VAN de un proyecto, reemplazo de máquina | [Práctica](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md), secciones 2 y 4 |
 
-- [Apunte de Economía para Ingenieros](%5FMaterial/economia/teoricas/contabilidad/13-03-06%20APUNTE%20EPI.pdf) — texto de 82 páginas con contabilidad, costos, valor del dinero en el tiempo y proyectos de inversión.
-- [Costos](%5FMaterial/economia/teoricas/contabilidad/epi09_costos_09.pdf) — material de 23 páginas sobre clasificación, sistemas de costeo y punto de equilibrio; no tiene fecha de dictado confirmada por el enlace compartido.
-- [Análisis financiero](%5FMaterial/economia/teoricas/contabilidad/4_An%C3%A1lisis%20Financiero_IF%202025.pdf) — material de 50 páginas sobre análisis de estados y razones financieras; no equivale al bloque de cálculo del valor del dinero en el tiempo y no figura como clase independiente en el cronograma.
+## Material archivado
 
-## Segundo parcial (17/11, antes 10/11)
-
-Preparación armada el 27/10/2026 con los 6 segundos parciales del drive (2C2010 a 1C2025), el compilado de V/F y la guía práctica:
-
-- [Guía de estudio y parciales](Economia%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) — formato del parcial, los 6 parciales con resultados verificados, banco de V/F corregido, ejercicios recomendados en orden y respuestas de la guía.
-- [Formulario y Excel](Economia%20-%202P%20-%20Formulario%20y%20Excel.md) — fórmulas de contabilidad, costos, cálculo financiero y proyectos, funciones de Excel y qué hacer a mano.
-- [Plantillas Excel](Attachments/Economia%20-%202P%20-%20Plantillas%20Excel.xlsx) — tasas, francés, alemán, VP de alternativas y VAN de proyecto, cargadas con parciales viejos.
-
----
-
-<!-- notas-relacionadas:inicio -->
-
-## Notas relacionadas
-
-**Misma materia (Economía)**
-
-- [Resumen del primer parcial](Economia%20-%20Resumen%20Primer%20Parcial.md) — integra los temas de microeconomía y macroeconomía del primer tramo.
-- [La empresa y la información contable](Economia%20-%20La%20empresa%20y%20la%20informaci%C3%B3n%20contable.md) — resume la clase del 6 de octubre, el caso Patricia y el inicio de la guía 5.
-- [Información contable 2: registración y guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) — completa la guía 5 que quedó a mitad en la clase del 6 de octubre.
-- [Cálculo financiero y valor tiempo del dinero](Economia%20-%20C%C3%A1lculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) — clase del 20 de octubre según el cronograma.
-- [Guía de estudio del segundo parcial](Economia%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) — parciales verificados, V/F corregidos y ejercicios recomendados.
-
-<!-- notas-relacionadas:fin -->
-
+Los PDF de teóricas, las guías, los libros, los parciales y finales viejos y los apuntes originales que se integraron en estas notas están en el Kingston: `ITBA/Pasados/A4C1/Economia/`. La clase del 6 de octubre tiene [grabación en Wispr Flow](https://notes.wisprflow.ai/shared/TZp3NQYIsCsw7L2L0Jyvhr1VKUL81m6R2aol_7egJSM).

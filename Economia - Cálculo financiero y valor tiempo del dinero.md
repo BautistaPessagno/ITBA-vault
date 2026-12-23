@@ -36,7 +36,7 @@ temas:
 [Economía](Categories/Economia.base)
 
 > [!info] Fuente y fecha
-> Clase del **20 de octubre de 2026** según el [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) ("Cálculo financiero"). Nota armada **antes de la clase** con la [presentación de la cátedra](%5FMaterial/economia/teoricas/contabilidad/VTD%20C2%202026.pdf) (39 páginas, subida el 19/10). Todas las cuentas de las diapositivas se recalcularon con Python. Si la clase se graba, falta sumar lo que se diga en el aula.
+> Clase del **20 de octubre de 2026** según el cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) ("Cálculo financiero"). Nota armada **antes de la clase** con la presentación de la cátedra (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/VTD C2 2026.pdf`) (39 páginas, subida el 19/10). Todas las cuentas de las diapositivas se recalcularon con Python. Si la clase se graba, falta sumar lo que se diga en el aula.
 >
 > Interés simple vs compuesto, TNA/TEA y Fisher ya aparecieron en [Macro clase 3](Economia%20-%20Macro%20Clase%203%20-%20Pol%C3%ADtica%20Monetaria.md) (§1–§2). Acá se profundiza en las formas de expresar una tasa y se aplica a préstamos.
 
@@ -234,6 +234,11 @@ El BCRA recomienda mirar siempre el **CFT** y no solo la tasa publicitada. La di
 4. Si un plazo fijo paga 30% nominal y la inflación es 26%, ¿cuál es la tasa real exacta?
 5. ¿Por qué en un préstamo UVA la cuota en pesos sube aunque la tasa sea fija?
 6. ¿Qué cosas incluye el CFT que no incluye la TNA?
+
+### Verdadero o falso y conceptos
+
+> [!question]- El VP de los pagos de francés, alemán y americano es siempre el mismo.
+> **V (con condición).** Descontados a la **tasa del préstamo**, todos dan el monto prestado. A otra tasa difieren (el que paga más tarde tiene menor VP si la tasa de descuento es mayor).
 
 ---
 

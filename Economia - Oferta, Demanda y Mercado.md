@@ -352,12 +352,76 @@ $$\eta_o = \frac{\%\Delta Q_O}{\%\Delta P}$$
 - **Corto plazo:** las curvas de oferta y demanda son **inelásticas** → una reducción de la producción hace **saltar** el precio (en el gráfico, de $18 hacia valores mucho más altos).
 - **Largo plazo:** ambas curvas son **más elásticas** (los consumidores sustituyen y otros productores entran) → el efecto del mismo recorte sobre el precio es **mucho menor**.
 
+## Impuestos, subsidios e incidencia
+
+![](Attachments/Economia%20-%20Clase004%20-%20Impuesto%20sobre%20la%20producción.png)
+
+**La cuña.** $P_c$ = lo que paga el consumidor, $P_v$ = lo que recibe el vendedor:
+
+$$\text{Impuesto: } P_c - P_v = t \qquad\qquad \text{Subsidio: } P_v - P_c = s$$
+
+- **La incidencia económica no depende de a quién se le cobra** (o paga) legalmente: cobrarle $t$ al productor
+  (la oferta sube $t$) o al consumidor (la demanda baja $t$) da **el mismo** $Q'$, $P_c$ y $P_v$.
+- **Paga más el lado menos elástico.** Proporción que cae sobre el consumidor:
+
+$$\frac{\Delta P_c}{t} = \frac{E_S}{E_S + \lvert E_D\rvert} \qquad\text{(con rectas } Q_D = a - dP,\ Q_S = c + sP\text{: } \tfrac{s}{s + d}\text{)}$$
+
+| Caso extremo | Quién paga el impuesto | $Q$ |
+|---|---|---|
+| Demanda **perfectamente inelástica** (vertical) | Todo el **consumidor** ($P_c = P_v + t$ y $P_v$ no cambia) | No cambia → **sin PIE** |
+| Demanda **perfectamente elástica** (horizontal) | Todo el **productor** | Cae |
+| Oferta **perfectamente elástica** (horizontal) | Todo el **consumidor** | Cae |
+| Oferta **perfectamente inelástica** (vertical) | Todo el **productor** | No cambia |
+
+$$\text{Recaudación} = t\cdot Q' \qquad \text{PIE} = \tfrac12\, t\,(Q^* - Q') \qquad \Delta Q = -\,t\,\frac{d\cdot s}{d+s}\ \text{(rectas)}$$
+
+- Subsidio: el costo fiscal es $s\cdot Q'$ y **también genera PIE** (se producen unidades que valen menos de
+  lo que cuestan).
+- En la empresa competitiva, un impuesto **por unidad** sube $CMg$, $CVMe$ y $CTMe$ en $t$; un impuesto **fijo**
+  solo sube $CTMe$ (no cambia $q$ a corto plazo; a largo plazo hace salir empresas).
+
+> [!example] Verificado — GP2 ej. 4 (subsidio)
+> $P = 100 - Q$, $P = 10 + 9Q$, subsidio $s = 5$. Sin intervención $Q = 9$, $P = 91$. Con subsidio (al
+> productor **o** al consumidor, da igual): $Q = 9{,}5$, $P_c = 90{,}5$, $P_v = 95{,}5$. El productor se queda
+> con 4,5 de los 5: su oferta ($dQ_S/dP = 1/9$) es mucho menos sensible que la demanda ($dQ_D/dP = -1$), y
+> $\frac{1/9}{1/9 + 1} = 0{,}1$ → al consumidor le llega solo el 10 %.
+
+## Tabla de shocks
+
+| Shock | $P^*$ | $Q^*$ |
+|---|---|---|
+| ↑ Demanda | ↑ | ↑ |
+| ↑ Oferta | ↓ | ↑ |
+| ↑ Demanda y ↑ Oferta | **?** (depende de magnitudes) | ↑ |
+| ↑ Demanda y ↓ Oferta | ↑ | **?** |
+
+El precio del propio bien mueve **a lo largo** de la curva; todo lo demás la **desplaza**. Un cambio en el costo de producir X desplaza la oferta de X, no su demanda.
+
 ## Preguntas
 
 - ¿Por qué la elasticidad varía a lo largo de una demanda lineal si la pendiente es constante?
 - ¿Un precio máximo siempre genera escasez, o solo si se fija por debajo del equilibrio?
 - ¿Cómo se calcula la elasticidad **arco** (entre dos puntos) frente a la elasticidad **punto** que se usó en la tabla?
 - En el caso café/té, ¿la elasticidad cruzada es simétrica (e_café,té = e_té,café)?
+
+### Verdadero o falso y conceptos
+
+> [!question]- Si la demanda es inelástica, una suba del precio aumenta el ingreso total de los vendedores.
+> **V.** Con $\lvert E\rvert < 1$ la cantidad cae proporcionalmente menos de lo que sube el precio.
+
+> [!question]- Con demanda perfectamente inelástica, un impuesto por unidad hace que el comprador pague lo mismo que recibe el vendedor. (2C-2024)
+> **F.** Siempre $P_c = P_v + t$. Con demanda vertical $Q$ no cambia y **todo** el impuesto lo paga el
+> consumidor.
+
+> [!question]- Si la oferta es perfectamente elástica, el impuesto recae completamente sobre los productores. (2C-2011)
+> **F.** Recae sobre los **consumidores**: el precio que reciben los vendedores no puede bajar.
+
+> [!question]- Cobrarle un impuesto al consumidor en vez de al productor protege al consumidor.
+> **F.** La incidencia económica depende de las elasticidades, no de quién paga legalmente: el equilibrio
+> ($Q'$, $P_c$, $P_v$) es el mismo.
+
+> [!question]- Si X e Y son sustitutos, una baja en la oferta de X reduce el precio de X y sube el de Y. (2C-2011)
+> **F.** Cae la oferta de X → **sube** $P_X$ → sube la demanda de Y → sube $P_Y$.
 
 ---
 

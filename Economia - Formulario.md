@@ -2,14 +2,11 @@
 categories:
   - "[[ITBA.base|ITBA]]"
 Materia: "[[Economia.base|Economia]]"
-Tags:
-  - Resumen
-  - Parcial
 Created: 2026-10-27
-Cuatri: "2C"
 temas:
   - formulario
-  - Excel financiero
+  - microeconomía
+  - macroeconomía
   - información contable
   - índices financieros
   - costos y punto de equilibrio
@@ -17,27 +14,76 @@ temas:
   - sistemas de amortización
   - evaluación de proyectos
   - VAN, TIR, VAE
+  - Excel financiero
 ---
-# Segundo parcial de Economía: formulario y Excel
+# Economia - Formulario
 
-[Economía](Categories/Economia.base) · Va con [Guía de estudio y parciales](Economia%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) · Plantilla: [Attachments/Economia - 2P - Plantillas Excel.xlsx](Attachments/Economia%20-%202P%20-%20Plantillas%20Excel.xlsx)
+[Economía](Categories/Economia.base) · [Materia - Economía](Materia%20-%20Economia.md)
 
-> [!tip] Formatos de respuesta del parcial (17/11)
-> [Fórmulas clave y formatos de respuesta](Economia%20-%202P%20-%20F%C3%B3rmulas%20clave%20y%20formatos%20de%20respuesta.md): las fórmulas que más salen y cómo armar cada tabla (datos, auxiliar, cuadro de marcha, flujos, proyecto, KT, resultados) con el formato de entrega del 1C2026.
+Todas las fórmulas de la materia, con las funciones de Excel. El desarrollo está en la nota de cada clase y los ejercicios en la [práctica de cálculo financiero y proyectos](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md) y la [guía de Microeconomía](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md).
 
-> [!tip] Todas las fórmulas en Excel (15/11)
-> [Attachments/Economia - 2P - Todas las fórmulas.xlsx](Attachments/Economia%20-%202P%20-%20Todas%20las%20f%C3%B3rmulas.xlsx): las 95 fórmulas del bloque con explicación, cuándo y cómo usarlas, función de Excel, ejemplo, cuántas veces salieron en los 8 segundos parciales (1C2009 a 1C2026) y ejemplos con fórmulas vivas.
+**Ir a:** [Microeconomía](#Microeconomía) · [Macroeconomía](#Macroeconomía) · [Información contable](#1.%20Información%20contable) · [Costos](#2.%20Costos%20y%20punto%20de%20equilibrio) · [Cálculo financiero](#3.%20Cálculo%20financiero) · [Proyectos](#4.%20Evaluación%20de%20proyectos) · [Excel](#5.%20Excel)
 
-> [!info] Fuentes
-> Presentaciones de la cátedra (información contable, análisis financiero, costos, VTD C2 2026, Eval Proy C2 2026), apunte EPI (§4.2, tres enfoques de FEO y FEE) y el Excel que usó el profesor en clase (`Book1.xlsx`: `NPV`, `IRR`, `PMT`, `PV` y VAE con `PMT`). El detalle teórico está en las notas de cada clase; acá va lo que necesitás tener a mano. Las fórmulas se probaron con los parciales: los números de ejemplo están verificados.
+**Planillas:** [todas las fórmulas](Attachments/Economia%20-%202P%20-%20Todas%20las%20f%C3%B3rmulas.xlsx) (95 fórmulas con ejemplos vivos) · [plantillas](Attachments/Economia%20-%202P%20-%20Plantillas%20Excel.xlsx) (tasas, francés, alemán, VP de alternativas y proyecto).
 
-## Resumen
+## Microeconomía
 
-- **Para el ejercicio 1 (V/F):** devengado, qué mueve la caja, efecto de operaciones en el balance, KT, punto de equilibrio y ROE. Se justifica con la fórmula o el asiento (§1–§2).
-- **Para el ejercicio 2:** convertí la tasa al período del pago, armá el cuadro y descontá a la tasa que corresponde (§3).
-- **Para el ejercicio 3:** cuadro de resultados → impuesto → flujo de fondos → `VNA` + año 0 (§4).
-- **Excel:** 12 funciones alcanzan (§5). La trampa más común es `VNA`/`NPV`: el primer valor del rango lo pone en t = 1, así que el año 0 se suma afuera.
-- **A mano:** las justificaciones, el planteo (qué flujos van y qué tasa usar), las ecuaciones de valor con refuerzos y la conclusión escrita (§6).
+| Tema | Fórmula |
+|---|---|
+| Elasticidad (punto) | $E = \dfrac{dQ}{dP}\dfrac{P}{Q}$ · ingreso $E_Y = \dfrac{dQ}{dY}\dfrac{Y}{Q}$ · cruzada $E_{XY} = \dfrac{dQ_X}{dP_Y}\dfrac{P_Y}{Q_X}$ |
+| Ingreso marginal | $IM = P\,(1 + 1/E)$ · demanda lineal $P = a - bQ \Rightarrow IM = a - 2bQ$ |
+| Excedentes | $EC = \int_0^{Q}(P_D - P)\,dQ$ · $EP = \int_0^{Q}(P - P_S)\,dQ$ · empresa: $EP = IT - CV$ |
+| Impuesto / subsidio | $P_c - P_v = t$ · $P_v - P_c = s$ · recaudación $tQ'$ · PIE $\tfrac12 t\,\Delta Q$ |
+| Incidencia en el consumidor | $\dfrac{E_S}{E_S + \lvert E_D\rvert}$ |
+| Producción | $PMe = Q/L$ · $PMg = dQ/dL$ · máx. PMe donde $PMg = PMe$ |
+| Costos | $CT = CF + CV$ · $CMg = dCT/dQ$ · $CMe = CT/Q$ · mín. CMe donde $CMg = CMe$ |
+| Producción → costos | $CV = wL$ · $CF = rK$ · $CMg = w/PMg_L$ · $CVMe = w/PMe_L$ |
+| Economías de escala | $E_c = CMg/CMe$: **< 1 economías**, > 1 deseconomías |
+| Beneficio | $\pi = IT - CT = (P - CTMe)\,q$ · óptimo $IM = CMg$ con CMg creciente |
+| Competencia perfecta | $P = IM = CMg$ · cierra si $P < \min CVMe$ · LP: $P = \min CTMe$, $\pi = 0$, $n = Q/q^*$ |
+| Monopolio | $IM = CMg$ · $P = \dfrac{CMg}{1 + 1/E}$ · Lerner $\dfrac{P - CMg}{P} = \dfrac{1}{\lvert E\rvert}$ · opera con $\lvert E\rvert > 1$ |
+| Varias plantas | $IM(Q_T) = CMg_1 = CMg_2$ (esquina si $CMg_i(0) \ge IM$) |
+| Discriminación 3.er grado | $IM_1 = IM_2 = CMg$ · más caro donde $\lvert E\rvert$ es menor |
+| Comp. monopolística LP | $IM = CMg$ y $P = CMe$ (no en el mínimo) |
+| Beneficio contable / económico | $I - wL$ · $I - wL - rK$ |
+| Impuesto por unidad en la empresa | $CMg_t = CMg + t$ · $CVMe_t = CVMe + t$ |
+| Cártel | $D_{cártel} = D_T - S_{resto}$ · $IM_{cártel} = CMg_{cártel}$ |
+
+## Macroeconomía
+
+| Tema | Fórmula |
+|---|---|
+| PBI | $Y = C + I + G + (X - M)$ · $= \sum VA$ · $VA = VBP - CI$ · $= R + CKF + T_{ind} + EE$ |
+| Ahorro e inversión | $I = S + (T - G) + (M - X)$ |
+| Real, nominal, deflactor | $PBI_{nom} = \sum p_t q_t$ · $PBI_{real} = \sum p_0 q_t$ · $Def = \dfrac{PBI_{nom}}{PBI_{real}}\cdot 100$ · $(1 + g_n) = (1 + g_r)(1 + \pi)$ |
+| IPC e inflación | $IPC = \dfrac{\sum p_t q_0}{\sum p_0 q_0}\cdot 100$ · $\pi = \dfrac{IPC_t - IPC_{t-1}}{IPC_{t-1}}$ · $X_a = X_b\,\dfrac{IPC_a}{IPC_b}$ |
+| Trabajo | actividad $PEA/Pob$ · empleo $O/Pob$ · desocupación $D/PEA$ · subocupación $O_{sub}/PEA$ |
+| Desempleo | natural = friccional + estructural · efectivo = natural + cíclico |
+| Multiplicadores fiscales | $\dfrac{1}{1 - PMC}$ (G) · $\dfrac{PMC}{1 - PMC}$ (TR, $-$T) · $\dfrac{1}{1 - PMC(1 - t)}$ (impuesto proporcional) |
+| Resultado fiscal y deuda | $RF = T - G - TR$ · superávit primario necesario $(r - \gamma)\,b$ |
+| Dinero | $BM = E + R$ · $M = E + D$ · $m = \dfrac{e + 1}{e + r}$ · $M = m\cdot BM$ |
+| Tasa real | $1 + r = \dfrac{1 + i}{1 + \pi}$ ($\approx i - \pi$ solo con tasas bajas) |
+| Bonos y acciones | $P_B = \sum \dfrac{CF_t}{(1 + TIR)^t}$ · perpetuidad $P = D/i$ |
+| Tipo de cambio real | $TCR = TC\cdot\dfrac{P^*}{P}$ · $\%\Delta TCR \approx \%\Delta TC + \pi^* - \pi$ |
+| Paridad de tasas | $i = i^* + \Delta TC^e + RP$ |
+| Balanza de pagos | $CC + CF = 0$ (ventas netas) · $CC + CK = CF$ (FMI) |
+| Gini | $A/(A + B)$ |
+| Teoría cuantitativa | $M\cdot V = P\cdot Y$ |
+| Consumo y ahorro | $C = C_0 + c\,(Y - T)$ · $S = Y_d - C$ · $k = \dfrac{1}{1-c} = \dfrac{1}{PMA}$ |
+
+## Errores frecuentes en las fórmulas
+
+| Versión errónea | Correcta | Por qué |
+|---|---|---|
+| $CMg = \dfrac{W}{PMg\cdot L}$ | $CMg = \dfrac{W}{PMg}$ | $\Delta CV = W\,\Delta L$ y $\Delta L = \Delta Q/PMg$. Con la $L$ de más, las unidades no cierran |
+| "$E_c > 1$ → economías de escala; $E_c < 1$ → deseconomías" | **Al revés** | $E_c = CMg/CMe < 1$ ⇔ $CMg < CMe$ ⇔ el CMe baja |
+| Monopolio: "Máx B ⇒ $IMg < CMg$" | $IMg = CMg$ | Lo que vale es $IMg < IMe = P$ (y $P > CMg$) |
+| "$VA = C + I + G$" | $\sum VA = PBI = C + I + G + (X - M)$ | Falta $X - M$; y es el VA **de toda la economía**, no de un sector |
+| "$NX$: importaciones netas" | **Exportaciones** netas $= X - M$ | — |
+| "$TCR = TCN\cdot\dfrac{\text{infl. USA}}{\text{infl. ARS}}$" | $TCR = TCN\cdot\dfrac{P_{USA}}{P_{ARS}}$ (**niveles** de precios o índices) | Con **tasas** de inflación vale solo en variaciones: $\%\Delta TCR \approx \%\Delta TCN + \pi^* - \pi$ |
+
+*(Además, "VA = salarios + beneficios" es la versión simplificada del ejemplo de clase: en general también
+entran alquileres, intereses, la depreciación y los impuestos indirectos netos.)*
 
 ## 1. Información contable
 
@@ -63,7 +109,7 @@ Activo por **liquidez**, pasivo por **exigibilidad**. Corriente = se realiza o v
 
 **Devengado:** ingresos y gastos se registran cuando ocurre el hecho, no cuando se cobra o se paga. **Percibido** = caja.
 
-### Cómo afecta cada operación (lo que más preguntan)
+### Cómo afecta cada operación
 
 | Operación | Activo | Pasivo / PN | Resultado | Caja | Liquidez corriente |
 |---|---|---|---|---|---|
@@ -323,22 +369,6 @@ Recupero (acumulado):    =celda_anterior + flujo_del_año
 | VP_alternativas | Contado con descuento vs cuotas con refuerzos vs alemán, a la tasa de oportunidad | 2C2024: A 26.229.902, B 28.790.189, C 29.729.705 |
 | Proyecto | Cuadro de resultados + flujo hasta 10 años, VAN, TIR, VAE, IR, recuperos, sensibilidad | 1C2025: VAN 3.923,29. Probada también con 1C2018 (15.042,09) y 2C2024 (3.293,78) |
 
-> [!tip] Usala para practicar, no para copiar
-> Primero armá cada parcial en una hoja en blanco. Después comparalo con la plantilla. En el parcial vas a tener que escribirlo vos, y lo que más tiempo lleva es decidir qué flujos van.
-
-## 6. Qué hacer a mano (o escrito en una celda)
-
-| Qué | Por qué no alcanza con Excel |
-|---|---|
-| **Justificar cada V/F** | Sin justificación se anula. Una línea con fórmula o asiento |
-| **Decidir qué flujos van** (hundidos, oportunidad, incrementales, prorrateados) | Es donde está el puntaje del ejercicio 3. Escribí al lado del dato "hundido: no va" |
-| **Línea de tiempo** de pagos (t = 0 o vencida, refuerzos, cuándo se recupera el KT) | La mayoría de los errores son de período |
-| **Elegir la tasa** (préstamo vs oportunidad vs TREMA) y convertirla | Excel no sabe cuál corresponde |
-| **Ecuación de valor con refuerzos** | Planteala escrita antes de calcular (la resolución de 2C2024 pegó la fórmula como imagen) |
-| **Conclusión** ("Se acepta porque VAN = 3.923 > 0", "conviene A porque su VP de pagos es el menor", "el VA positivo significa que la operación le dejó $2.049 a favor") | Lo piden casi siempre |
-| **Sensibilidad con la fórmula cerrada** | Sirve de control de Buscar objetivo; la resolución de 1C2025 lo hizo "a mano" |
-| Interpretar el significado del VAN y de un VA | Pregunta típica de cierre |
-
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -347,10 +377,10 @@ Recupero (acumulado):    =celda_anterior + flujo_del_año
 
 **Misma materia (Economía)**
 
-- [Guía de estudio y parciales](Economia%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) — parciales resueltos y verificados, banco de V/F corregido, ejercicios recomendados y respuestas de la guía.
-- [Información contable 2: registración y guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) — índices y guía 5 resuelta.
-- [Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) — NOF, sistemas de costeo, pseudoequilibrio.
-- [Cálculo financiero y valor tiempo del dinero](Economia%20-%20C%C3%A1lculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) — teoría de tasas y préstamos, CFT.
-- [Materia - Economía](Materia%20-%20Economia.md)
+- [Economia - Práctica de cálculo financiero y proyectos](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md) — usa estas fórmulas en problemas de tasas, préstamos y proyectos resueltos
+- [Economia - Guía de resolución de Microeconomía](Economia%20-%20Guía%20de%20resolución%20de%20Microeconomía.md) — procedimientos de micro paso a paso
+- [Economia - Cálculo financiero y valor tiempo del dinero](Economia%20-%20Cálculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) — teoría de tasas y préstamos, CFT
+- [Economia - Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) — NOF, sistemas de costeo y pseudoequilibrio
+- [Economia - Información contable 2 - Registración y guía 5](Economia%20-%20Información%20contable%202%20-%20Registración%20y%20guía%205.md) — índices aplicados en la guía 5
 
 <!-- notas-relacionadas:fin -->

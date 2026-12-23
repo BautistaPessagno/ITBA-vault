@@ -40,9 +40,9 @@ temas:
 [Economía](Categories/Economia.base)
 
 > [!info] Fuente y fecha
-> Clases del **27/10 y 3/11/2026** según el [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) ("Evaluación de proyectos"). Nota armada el **5/11/2026** solo con la [presentación de la cátedra](%5FMaterial/economia/teoricas/contabilidad/9_Eval%20Proy%20-%20C2%202026.pdf) (79 diapositivas). No hay grabación de estas clases en el vault. **Todas las cuentas de las diapositivas se recalcularon en Python** y coinciden, salvo lo marcado con `[!bug]`.
+> Clases del **27/10 y 3/11/2026** según el cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) ("Evaluación de proyectos"). Nota armada el **5/11/2026** solo con la presentación de la cátedra (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/9_Eval Proy - C2 2026.pdf`) (79 diapositivas). No hay grabación de estas clases en el vault. **Todas las cuentas de las diapositivas se recalcularon en Python** y coinciden, salvo lo marcado con `[!bug]`.
 >
-> Para el parcial, lo práctico (qué entra en el flujo, esquema del Excel, funciones) está en [Formulario y Excel](Economia%20-%202P%20-%20Formulario%20y%20Excel.md#4.%20Evaluaci%C3%B3n%20de%20proyectos). Esta nota es la teoría de la clase.
+> Lo práctico (qué entra en el flujo, esquema del Excel, funciones) está en [Formulario](Economia%20-%20Formulario.md#4.%20Evaluaci%C3%B3n%20de%20proyectos). Esta nota es la teoría de la clase.
 
 ## Resumen
 
@@ -396,6 +396,41 @@ Se usa para que una inversión no baje la utilidad contable (o para cobrar un bo
 | **VAE / CAE** | VAN como renta anual | Mayor VAE / menor CAE | Supone que el proyecto se repite |
 | **TCR** | Utilidad contable / inversión | Mayor es mejor | Base contable, sin valor tiempo |
 
+## 11. Ejemplo completo: sucursal de una heladería
+
+Miles de \$, IG 30%, TREMA 15%.
+
+Datos: ventas 1.500/año; variables 600; fijos propios 300; local propio que hoy se alquila en 60/año; la sucursal vieja pierde 90/año; gastos centrales prorrateados 80 (no van); estudio de mercado 50 ya pagado (no va). Equipos 1.000, se amortizan en 4 años, horizonte 5, se venden en 200 al final. KT 200, se recupera el 80%.
+
+EBITDA = 1.500 − 600 − 300 − 60 − 90 = **450**.
+
+| | 0 | 1 a 4 (c/u) | 5 |
+|---|---|---|---|
+| EBITDA | | 450 | 450 |
+| − Amortización | | −250 | — |
+| + Venta BU (valor libro 0) | | | +200 |
+| − Pérdida KT | | | −40 |
+| Resultado antes de IG | | 200 | 610 |
+| − Impuesto 30% | | −60 | −183 |
+| Inversión BU / KT | −1.000 / −200 | | |
+| Venta BU + recupero KT | | | +200 +160 |
+| **Flujo** | **−1.200** | **390** | **627** |
+
+- VP de los flujos: 339,13 · 294,90 · 256,43 · 222,98 · 311,73.
+- **VAN = 225,17 > 0 → se acepta.** TIR = **22,16%** > 15%.
+- Si se restara el estudio hundido, el VAN daría 175,17: error.
+- Lectura del VAN: recupera la inversión, paga el 15% y deja 225 de excedente en pesos de hoy.
+
+### Los otros criterios sobre el mismo ejemplo
+
+| Criterio | Fórmula | Resultado |
+|---|---|---|
+| TIR | tasa con VAN = 0 | 22,16% |
+| Recupero simple | acumulado −1.200, −810, −420, −30, +360 → $3 + 30/390$ | 3,08 años |
+| Recupero descontado | $4 + 86{,}56/311{,}73$ | 4,28 años |
+| VAE | $VAN / a_{\overline{5}\|15\%} = 225{,}17/3{,}3522$ | 67,17 por año |
+| IR | $1 + VAN/I$ | 1,19 |
+
 ## Ejercicios propuestos por la cátedra (resueltos)
 
 Las soluciones oficiales están en las notas del orador, que no salen en el PDF. Estas están calculadas y verificadas en Python.
@@ -425,6 +460,23 @@ Las soluciones oficiales están en las notas del orador, que no salen en el PDF.
 7. ¿Por qué la TIRM de un proyecto bueno es menor que su TIR?
 8. ¿Qué criterio usarías para comparar dos máquinas con vidas útiles de 3 y 5 años?
 
+### Verdadero o falso y conceptos
+
+> [!question]- Entre excluyentes de igual duración, elegir el de menor payback nunca falla.
+> **F.** Ignora el valor tiempo (el simple) y los flujos posteriores al recupero. Se elige por VAN.
+
+> [!question]- Para excluyentes de 7 y 13 años (repetibles) lo mejor es la TIR.
+> **F.** Usar **VAE** (o igualar vidas con el MCM).
+
+> [!question]- El payback actualizado indica la rentabilidad, como el VAN.
+> **F.** Mide en cuánto tiempo se recupera (liquidez, riesgo). Ignora lo posterior al recupero: no mide cuánto valor se crea.
+
+> [!question]- El valor de una empresa depende de sus flujos de caja futuros y no de su resultado contable. (1C2026)
+> **V.** Es el valor presente de esos flujos, el mismo criterio que el VAN. El resultado contable mira el pasado e incluye partidas que no son caja.
+
+> [!question]- Una mayor amortización reduce el flujo operativo. (1C2026)
+> **F.** No es salida de caja: $FEO = EBITDA(1-t) + tA$, así que más amortización da más ahorro de impuesto.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -434,8 +486,8 @@ Las soluciones oficiales están en las notas del orador, que no salen en el PDF.
 **Misma materia (Economía)**
 
 - [Cálculo financiero y valor tiempo del dinero](Economia%20-%20C%C3%A1lculo%20financiero%20y%20valor%20tiempo%20del%20dinero.md) — clase pasada según el cronograma (20/10); ahí se presentan valor presente, Fisher, VAN y TIR que esta clase aplica a proyectos.
-- [Formulario y Excel del 2P](Economia%20-%202P%20-%20Formulario%20y%20Excel.md) — su sección 4 resume qué entra en el flujo, los tres enfoques del apunte EPI y el esquema del Excel para el problema de proyectos.
-- [Guía de estudio y parciales del 2P](Economia%20-%202P%20-%20Gu%C3%ADa%20de%20estudio%20y%20parciales.md) — el tercer ejercicio del parcial siempre es un proyecto con VAN; tiene los 6 parciales resueltos y las trampas (costo hundido, ingresos que se pierden, KT).
+- [Formulario](Economia%20-%20Formulario.md) — su sección 4 resume qué entra en el flujo, los tres enfoques del apunte EPI y el esquema del Excel para el problema de proyectos.
+- [Práctica de cálculo financiero y proyectos](Economia%20-%20Práctica%20de%20cálculo%20financiero%20y%20proyectos.md) — problemas de años anteriores resueltos y trampas frecuentes (costo hundido, ingresos que se pierden, KT).
 - [Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) — el aumento de capital de trabajo que se resta en el flujo libre es el KT operativo de esa clase.
 
 <!-- notas-relacionadas:fin -->

@@ -430,7 +430,7 @@ Ojo: se compara **costo de oportunidad**, no productividad absoluta (eso sería 
 
 ## 8. Efectos del comercio sobre un mercado
 
-Todo este bloque es **análisis de excedentes de micro** (ver [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) y [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) §4.6–4.8) aplicado a un mercado que se abre. El supuesto clave: el país es **pequeño** y toma el **precio internacional $P_I$ como dado** — puede comprar o vender todo lo que quiera a ese precio.
+Todo este bloque es **análisis de excedentes de micro** (ver [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) y [Micro clase 4: competencia perfecta](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md) §4.6–4.8) aplicado a un mercado que se abre. El supuesto clave: el país es **pequeño** y toma el **precio internacional $P_I$ como dado** — puede comprar o vender todo lo que quiera a ese precio.
 
 ### 8.1 Importaciones ($P_I < P_A$)
 
@@ -737,6 +737,13 @@ El espectro, de menos a más flexible: unión monetaria → adopción de moneda 
 
 ---
 
+## Complemento: el caso keynesiano simple
+
+> [!note] Oferta agregada horizontal y vertical
+> En el enfoque keynesiano simple la **oferta** agregada es horizontal con desempleo y se vuelve **vertical en
+> pleno empleo** (ahí más DA solo sube precios). La **DA nunca es vertical**. Y una baja del precio de
+> materias primas mueve la **OA** (a la derecha), no la DA.
+
 ## Preguntas de repaso
 
 - ¿Por qué la SRAS tiene pendiente positiva y la LRAS es vertical? ¿Qué variable marca la diferencia entre corto y largo plazo?
@@ -753,6 +760,37 @@ El espectro, de menos a más flexible: unión monetaria → adopción de moneda 
 - Explicá el trilema pleno empleo / salario real / equilibrio externo.
 - Ubicá en el espectro de regímenes: dolarización, convertibilidad, crawling peg, flotación con intervenciones.
 
+### Verdadero o falso y conceptos
+
+> [!question]- Un shock de oferta negativo reduce los precios y la producción.
+> **F.** Sube P y baja Y (**estanflación**). Precios y producto en la misma dirección es la firma de un shock
+> de **demanda**.
+
+> [!question]- Ante un shock de oferta negativo, una política expansiva estabiliza precios y empleo a la vez.
+> **F.** Baja el desempleo pero sube más la inflación: es el **dilema** de los shocks de oferta.
+
+> [!question]- Una caída del precio de las materias primas desplaza la demanda agregada a la izquierda. (2C-2011)
+> **F.** Baja costos → la **OA de corto plazo** se desplaza a la **derecha** (shock de oferta positivo).
+
+> [!question]- La curva de oferta agregada de largo plazo tiene pendiente positiva.
+> **F.** Es **vertical** en el producto potencial: con salarios flexibles la producción no depende de P.
+
+> [!question]- Una caída del tipo de cambio real indica que los bienes domésticos son relativamente más caros. (2C-2018)
+> **V.** $TCR = TC\cdot P^*/P$: si baja, lo local se encarece frente a lo externo (apreciación real).
+
+> [!question]- Una devaluación nominal del 30 % siempre mejora la competitividad.
+> **F.** Si la inflación local supera a la externa en ~30 %, el TCR no cambia.
+
+> [!question]- Abrir un mercado a las importaciones beneficia a todos los participantes.
+> **F.** El excedente **total** sube, pero los productores locales pierden (los consumidores ganan más de lo que
+> ellos pierden).
+
+> [!question]- Un arancel no genera pérdida de eficiencia porque lo que pagan los consumidores lo recauda el Estado.
+> **F.** El Estado recauda solo C y los productores ganan A; los triángulos **B + D** se pierden.
+
+> [!question]- Un déficit de cuenta corriente tiene que financiarse con un superávit de la cuenta financiera.
+> **V.** (Con la convención de ventas netas.) Hay que vender activos, endeudarse o usar reservas.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -763,7 +801,7 @@ El espectro, de menos a más flexible: unión monetaria → adopción de moneda 
 
 - [Economia - Macro Clase 3 - Política Monetaria](Economia%20-%20Macro%20Clase%203%20-%20Política%20Monetaria.md) — clase anterior: prometía el modelo OA–DA y solo mostraba cómo la política monetaria **desplaza** la DA; acá se desarrolla el modelo completo. También comparte el riesgo país (que reaparece en la paridad de tasas), la neutralidad del dinero (mismo esquema que la autocorrección de §5) y el ancla nominal de los regímenes cambiarios
 - [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — Retoma oferta, demanda y excedentes al analizar importaciones, exportaciones y aranceles en un mercado.
-- [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — §4.6 (excedente del productor) y §4.8 (impuesto sobre la producción) son la base del análisis del arancel: un arancel es un impuesto y la pérdida $B + D$ es su pérdida irrecuperable
+- [Micro clase 4: competencia perfecta](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md) — §4.6 (excedente del productor) y §4.8 (impuesto sobre la producción) son la base del análisis del arancel: un arancel es un impuesto y la pérdida $B + D$ es su pérdida irrecuperable
 - [Economia Intro](Economia%20Intro.md) — costo de oportunidad y FPP, que son la definición misma de **ventaja comparativa** (§7)
 
 <!-- notas-relacionadas:fin -->

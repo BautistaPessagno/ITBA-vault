@@ -559,6 +559,6 @@ norma en abstracto y miran **cómo percibe el público**.
 
 **Otras materias**
 
-- **Economía** — [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — Retoma el concepto de monopolio mencionado en el caso Buquebus.
+- **Economía** — [Micro clase 5: competencia imperfecta](Economia%20-%20Micro%20Clase%205%20-%20Competencia%20imperfecta.md) — Retoma el concepto de monopolio mencionado en el caso Buquebus.
 
 <!-- notas-relacionadas:fin -->

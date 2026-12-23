@@ -37,12 +37,12 @@ El caso de la vinoteca de Patricia conecta el balance, el estado de resultados y
 ## Fuentes y alcance
 
 - [Clase en Wispr Flow](https://notes.wisprflow.ai/shared/TZp3NQYIsCsw7L2L0Jyvhr1VKUL81m6R2aol_7egJSM), titulada *Patricia's Wine Shop Startup*. Fuente del caso Patricia y de lo efectivamente explicado en clase.
-- [La empresa y la información contable](%5FMaterial/economia/teoricas/contabilidad/2_LA%20EMPRESA%20Y%20LA%20INFORMACION%20CONTABLE%20%28actualizado%29.pdf). Presentación de 56 páginas, actualizada en agosto de 2026.
-- [Guía práctica 5](%5FMaterial/economia/practicas/GP5_ePI_0209.doc). Enunciados originales de los ejercicios de información contable.
+- La empresa y la información contable (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/2_LA EMPRESA Y LA INFORMACION CONTABLE (actualizado).pdf`). Presentación de 56 páginas, actualizada en agosto de 2026.
+- Guía práctica 5 (archivado en `Pasados/A4C1/Economia/practicas/GP5_ePI_0209.doc`). Enunciados originales de los ejercicios de información contable.
 
 La transcripción termina mientras se empieza el movimiento 5 del ejercicio 1. Los movimientos 1 a 4 están explicados; la registración del 5 que aparece abajo es una **completación de estudio**, no una solución terminada en la grabación. El capital de trabajo y algunos detalles de cuentas se incorporan como complemento del PDF.
 
-Revisión del 12 de octubre de 2026: el enlace compartido sigue correspondiendo a la clase del 6 de octubre. El [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) programa la continuación de información contable para el 13 de octubre; no se atribuyen a esta grabación contenidos de esa clase futura.
+Revisión del 12 de octubre de 2026: el enlace compartido sigue correspondiendo a la clase del 6 de octubre. El cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) programa la continuación de información contable para el 13 de octubre; no se atribuyen a esta grabación contenidos de esa clase futura.
 
 ### Dónde está cada tema en la presentación
 
@@ -355,6 +355,44 @@ La guía incluye además ejercicios sobre venta de activos al liquidar una empre
 8. ¿Qué diferencia hay entre patrimonio neto, capital de trabajo y caja?
 9. ¿Qué dato falta confirmar para valuar el costo de las 100 unidades vendidas en CONTA?
 
+### Verdadero o falso y conceptos
+
+> [!question]- Los dividendos son un gasto en el estado de resultados.
+> **F.** Son distribución de utilidades: bajan el PN (resultados acumulados), no el resultado.
+
+> [!question]- La depreciación disminuye el efectivo.
+> **F.** Es un cargo contable sin salida de caja. Solo ahorra impuesto ($t \cdot A$).
+
+> [!question]- El activo total puede aumentar por comprar un BU 100% al contado.
+> **F.** Es una permuta: baja Caja, sube BU por el mismo monto.
+
+> [!question]- Se puede tener utilidad positiva y problemas de liquidez.
+> **V.** El resultado se devenga; la caja puede estar en créditos por ventas, stock o inversiones.
+
+> [!question]- En el balance, activos por liquidez y pasivos por exigibilidad.
+> **V.** Corriente = realizable o exigible dentro de 12 meses.
+
+> [!question]- Las ventas se reconocen al entregar y cumplir el contrato.
+> **V.** Devengado: cuando ocurre el hecho, no cuando se cobra.
+
+> [!question]- Una venta no cobrada todavía no es ingreso.
+> **F.** Devengado.
+
+> [!question]- Comprar mercadería a 45 días afecta el resultado al comprar.
+> **F.** Permuta: sube Bienes de cambio y Proveedores. El costo va a resultados (CMV) cuando se vende.
+
+> [!question]- Las amortizaciones acumuladas son un ahorro en efectivo.
+> **F.** Es una cuenta regularizadora del activo, no hay plata guardada.
+
+> [!question]- Comprar un BU con un aporte de capital sube la liquidez.
+> **F.** Entra caja por el aporte y sale por la compra: AC igual. Si el aporte es el bien mismo, tampoco cambia.
+
+> [!question]- El cuadro de resultados al 30/11 incluyó ventas de octubre cobradas en noviembre.
+> **F.** Si es el cuadro mensual de noviembre, esas ventas se devengaron en octubre. Aclará el supuesto: en un ejercicio anual que incluye octubre, sí estarían.
+
+> [!question]- Comprar un BU 50% contado y 50% a plazo baja el activo.
+> **F.** Baja Caja 50%, sube BU 100%: el activo **sube** 50% (sube también el pasivo).
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -366,7 +404,7 @@ La guía incluye además ejercicios sobre venta de activos al liquidar una empre
 - [Macro clase 2: inflación, empleo y política fiscal](Economia%20-%20Macro%20Clase%202%20-%20Inflaci%C3%B3n%2C%20empleo%20y%20pol%C3%ADtica%20fiscal.md) — explica por qué la inflación dificulta comparar importes nominales de diferentes fechas.
 - [Micro clase 3: producción y costos](Economia%20-%20Micro%20Clase%203%20-%20Producci%C3%B3n%20y%20costos.md) — distingue costo contable, costo económico y desembolso para interpretar el resultado de Patricia.
 - [Economía Intro](Economia%20Intro.md) — el empleo al que renuncia Patricia conecta el caso con el costo de oportunidad, que no se confunde con un gasto contable de la vinoteca.
-- [Resumen de Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — distingue costos y beneficios contables de los económicos; permite interpretar qué mide la utilidad de esta clase.
+- [Micro clase 3: producción y costos](Economia%20-%20Micro%20Clase%203%20-%20Producción%20y%20costos.md) — distingue costos y beneficios contables de los económicos; permite interpretar qué mide la utilidad de esta clase.
 - [Macro clase 3: política monetaria](Economia%20-%20Macro%20Clase%203%20-%20Pol%C3%ADtica%20Monetaria.md) — desarrolla préstamos, intereses y financiación, usados aquí para separar principal, costo financiero y caja.
 
 <!-- notas-relacionadas:fin -->

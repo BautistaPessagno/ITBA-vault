@@ -41,7 +41,7 @@ temas:
 [Economía](Categories/Economia.base)
 
 > [!info] Fuente
-> [Presentación de la cátedra](%5FMaterial/economia/teoricas/contabilidad/4_An%C3%A1lisis%20Financiero_IF%202025.pdf) (50 diapositivas), con el caso **ALUAR** (ejercicio julio 2024 – junio 2025) y un anexo de contexto económico a junio de 2026. En el cronograma no figura como clase aparte: es material del bloque de información contable (6 y 13/10), y la [nota de la guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) ya usa sus definiciones. Nota armada el 5/11/2026. **Todos los índices del caso se recalcularon en Python**; los que no coinciden están marcados con `[!bug]`.
+> Presentación de la cátedra (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/4_Análisis Financiero_IF 2025.pdf`) (50 diapositivas), con el caso **ALUAR** (ejercicio julio 2024 – junio 2025) y un anexo de contexto económico a junio de 2026. En el cronograma no figura como clase aparte: es material del bloque de información contable (6 y 13/10), y la [nota de la guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) ya usa sus definiciones. Nota armada el 5/11/2026. **Todos los índices del caso se recalcularon en Python**; los que no coinciden están marcados con `[!bug]`.
 
 ## Resumen
 
@@ -158,7 +158,7 @@ La corriente es una medida cruda; la ácida es más correcta porque saca el rubr
 | **Cobertura de intereses (TIE)** | EBIT / intereses | **2,73** | 3,77 |
 
 > [!bug] Cobertura de intereses: dos definiciones
-> La diapositiva de definiciones usa **EBITDA / intereses**; la del caso calcula **EBIT / intereses**, y además usa los resultados financieros netos (48.313) como "intereses". La guía 5 y el [formulario del 2P](Economia%20-%202P%20-%20Formulario%20y%20Excel.md) usan EBIT. En un parcial, aclarar cuál se usa. (Deuda financiera / PN de FY2024: la diapositiva dice 0,49; da 0,505.)
+> La diapositiva de definiciones usa **EBITDA / intereses**; la del caso calcula **EBIT / intereses**, y además usa los resultados financieros netos (48.313) como "intereses". La guía 5 y el [Formulario](Economia%20-%20Formulario.md) usan EBIT. En un parcial, aclarar cuál se usa. (Deuda financiera / PN de FY2024: la diapositiva dice 0,49; da 0,505.)
 
 ## 4. Rentabilidad: ¿gana lo suficiente?
 
@@ -216,7 +216,7 @@ $$ROE = \frac{EBIT}{Ventas} \times \frac{Ventas}{Activos} \times \frac{Activos}{
 
 $$ROE = RO + (RO - i)\,\frac{Pasivo}{PN}$$
 
-Endeudarse sube el ROE solo si la rentabilidad operativa supera el costo de la deuda $i$ (en términos después de impuestos, como en el [formulario](Economia%20-%202P%20-%20Formulario%20y%20Excel.md)).
+Endeudarse sube el ROE solo si la rentabilidad operativa supera el costo de la deuda $i$ (en términos después de impuestos, como en el [Formulario](Economia%20-%20Formulario.md)).
 
 **ALUAR FY2025** (verificado): $0{,}481\% \times 0{,}555 \times 1{,}775 = 0{,}474\%$. Rotación y multiplicador (1,737 → 1,775) casi no cambiaron: **el problema es el margen**.
 
@@ -234,6 +234,38 @@ La presentación cierra con datos al 24/6/2026 y qué implican para el análisis
 4. ¿Por qué el P/E de 372x no significa que la acción esté carísima?
 5. ¿Qué diferencia hay entre ROA y BEP?
 
+### Verdadero o falso y conceptos
+
+> [!question]- Un endeudamiento bajo siempre es positivo.
+> **F.** Si el rendimiento de los activos supera el costo de la deuda después de impuestos, endeudarse sube el ROE. Poca deuda puede desaprovechar ese efecto y el escudo fiscal.
+
+> [!question]- Comprar un BU con deuda a 5 años bajó la liquidez.
+> **F (con matiz).** El BU es no corriente y la deuda es no corriente: AC y PC no cambian. **Matiz que conviene escribir**: si la deuda se paga en cuotas, la porción que vence en los próximos 12 meses es PC y la liquidez sí baja.
+
+> [!question]- Terreno con hipoteca a 5 años y primera cuota a 365 días sube la liquidez corriente.
+> **F.** El terreno es no corriente: el AC no cambia. La primera cuota vence dentro de los 12 meses, así que es PC: la liquidez **baja** o, si se toma todo como no corriente, queda igual. Nunca sube.
+
+> [!question]- A está mejor que B si tiene mayor margen sobre ventas.
+> **F.** $ROA = \text{margen} \times \text{rotación de activos}$.
+
+> [!question]- RO 11% después de impuestos, crédito al 16%, IG 30%: sube el ROE.
+> **F.** Costo de la deuda después de impuestos: $16\% \times 0{,}7 = 11{,}2\% > 11\%$. $ROE = RO + (RO - k_d)\frac{D}{PN}$ baja.
+
+> [!question]- Una empresa puede ser ilíquida aunque solvente.
+> **V.** Puede tener activos > pasivos pero poco activo corriente para lo que vence ya.
+
+> [!question]- Más endeudamiento aumenta el riesgo y la variabilidad del ROE. (1C2026)
+> **V.** Hay más intereses fijos: en $ROE = RO + (RO - k_d)\frac{D}{PN}$ se amplifican subas y bajas del RO, y sube el riesgo de no poder pagar.
+
+> [!question]- Si aumenta la rotación de activos, el ROA siempre sube. (1C2026)
+> **F.** $ROA = \text{margen} \times \text{rotación}$: si el margen baja más de lo que sube la rotación (por ejemplo, por bajar precios), el ROA cae.
+
+> [!question]- El ROE puede subir aunque el RO baje un poco. (1C2026)
+> **V.** Si el RO sigue arriba del costo de la deuda después de impuestos y sube $D/PN$, el efecto del apalancamiento puede compensar.
+
+> [!question]- Tomar deuda de largo plazo para cancelar deuda de corto mejora la liquidez corriente. (1C2026)
+> **V.** La caja entra y sale: el AC queda igual y el PC baja.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -243,7 +275,7 @@ La presentación cierra con datos al 24/6/2026 y qué implican para el análisis
 **Misma materia (Economía)**
 
 - [Información contable 2: registración y guía 5](Economia%20-%20Informaci%C3%B3n%20contable%202%20-%20Registraci%C3%B3n%20y%20gu%C3%ADa%205.md) — usa las definiciones de índices de esta presentación en los ejercicios 5 y 6 de la guía 5, con la misma discrepancia de cobertura marcada.
-- [Formulario y Excel del 2P](Economia%20-%202P%20-%20Formulario%20y%20Excel.md) — tabla de índices y fórmula de apalancamiento para el parcial.
+- [Formulario](Economia%20-%20Formulario.md) — tabla de índices y fórmula de apalancamiento.
 - [Capital de trabajo operativo y costos](Economia%20-%20Capital%20de%20trabajo%20operativo%20y%20costos.md) — desarrolla el ciclo de caja y el capital de trabajo operativo que acá aparecen como índices.
 - [La empresa y la información contable](Economia%20-%20La%20empresa%20y%20la%20informaci%C3%B3n%20contable.md) — arma el balance y el estado de resultados que son la materia prima de este análisis.
 

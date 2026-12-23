@@ -23,138 +23,282 @@ temas:
 
 La función de producción relaciona factores e insumos con cantidades producidas. Al valorar esos recursos aparecen los costos. La empresa compara el ingreso y el costo de producir una unidad adicional para elegir cuánto producir.
 
-Apunte elaborado a partir de [Clase003.pdf](%5FMaterial/economia/teoricas/mirco/Clase003.pdf), 46 páginas. El [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) ubica estos temas el **11 de agosto de 2026**. Esa es la fecha programada; no hay una grabación de esa clase entre las fuentes usadas aquí. La numeración del título corresponde al PDF.
+Apunte elaborado a partir de Clase003.pdf (archivado en `Pasados/A4C1/Economia/teoricas/mirco/Clase003.pdf`), 46 páginas. El cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) ubica estos temas el **11 de agosto de 2026**. Esa es la fecha programada; no hay una grabación de esa clase entre las fuentes usadas aquí. La numeración del título corresponde al PDF.
 
-## 1. Producción y horizonte de decisión
+## 1. Producción y función de producción
 
-Producir es transformar insumos y servicios de los factores en bienes o servicios que crean utilidad presente o futura. Con capital $K$, trabajo $L$ y una tecnología dada:
+**Producción**: cualquier actividad que crea **utilidad** actual o futura; el proceso que **transforma
+insumos y factores** en productos.
 
-$$Q=F(K,L)$$
+- **Insumos**: elementos que se **transforman** para lograr el producto.
+- **Factores de producción**: elementos que **participan** en la producción.
+  - **Capital**: físico, natural (→ tierra y otros) y financiero.
+  - **Trabajo** → capital humano.
 
-En el corto plazo hay al menos un factor fijo. En el largo plazo pueden ajustarse todos. No son cantidades universales de meses o años: dependen de cuánto tarda cada actividad en modificar sus instalaciones y recursos.
+**Función de producción**: relación que indica la cantidad de factores e insumos necesarios para obtener
+un cierto nivel de producto **en una unidad de tiempo**, con una **tecnología dada**. Entran servicios de
+factores e insumos (o productos intermedios) y salen servicios o productos finales; lo que el proceso
+agrega es el **valor agregado**. Con dos factores:
 
-Con capital fijo, $Q=F(\bar K,L)$. Contratar trabajadores mueve a la empresa sobre esa función; mejorar la tecnología cambia la función.
+$$Q = F(K, L)$$
+
+| Plazo | Definición de la cátedra | En la práctica |
+|---|---|---|
+| **Corto plazo** | El lapso **más largo** durante el cual **no** es posible alterar **al menos uno** de los factores | Hay un factor fijo (normalmente K) |
+| **Largo plazo** | El lapso **más corto** necesario para alterar **todos** los factores | Todo es variable, incluida la escala de planta |
+
+> [!tip] No es calendario
+> Corto y largo plazo no son "6 meses" y "5 años": se definen por **qué factores se pueden variar**.
 
 ## 2. Producto total, medio y marginal
 
-El producto total es $Q$. El producto medio mide cuánto produce cada unidad de trabajo en promedio; el marginal, cuánto agrega una unidad adicional.
+Con un factor fijo (tierra/capital, $K = 10$) y uno variable (trabajo):
 
-$$PMe_L=\frac{Q}{L}\qquad PMg_L=\frac{\Delta Q}{\Delta L}$$
+$$PMe_L = \frac{Q}{L} \qquad\qquad PMg_L = \frac{\Delta Q}{\Delta L}\ \left(=\frac{dQ}{dL}\right)$$
 
-Si la función es continua, $PMg_L=\partial Q/\partial L$. En un gráfico de $Q$ contra $L$, el producto medio es la pendiente de la recta desde el origen y el marginal es la pendiente de la tangente.
-
-Ejemplo del PDF, página 6, con $K=10$:
-
-| Trabajo $L$ | Producto $Q$ | $PMe_L$ | $PMg_L$ |
-|---:|---:|---:|---:|
-| 0 | 0 | No definido | No definido |
+| L | Q | PMe | PMg |
+|---|---|---|---|
+| 0 | 0 | — | — |
 | 1 | 10 | 10 | 10 |
 | 2 | 30 | 15 | 20 |
-| 3 | 60 | 20 | 30 |
-| 4 | 80 | 20 | 20 |
+| 3 | 60 | 20 | **30** ← máx. PMg |
+| 4 | 80 | **20** ← máx. PMe (empata con L = 3) | 20 |
 | 5 | 95 | 19 | 15 |
 | 6 | 108 | 18 | 13 |
 | 7 | 112 | 16 | 4 |
-| 8 | 112 | 14 | 0 |
+| 8 | 112 | 14 | **0** ← máx. PT |
 | 9 | 108 | 12 | −4 |
 | 10 | 100 | 10 | −8 |
 
-- Si $PMg>PMe$, la unidad nueva eleva el promedio.
-- Si $PMg<PMe$, lo reduce.
-- En el máximo interior del producto medio, $PMg=PMe$.
-- Cuando $PMg=0$, el producto total deja de crecer; si pasa a ser negativo, el total cae.
+**Lectura geométrica sobre la curva de producto total:**
 
-### Las tres etapas
+- **PMe** = pendiente del **rayo desde el origen** hasta el punto de la curva.
+- **PMg** = pendiente de la **tangente** a la curva en ese punto.
+- A (L = 2): tangente con pendiente 20 = PMg. B (L = 3): rayo con pendiente 20 = PMe.
+  **C (L = 4): el rayo es tangente → PMg = PMe.** D (L = 8): PT máximo (112), PMg = 0.
 
-| Etapa | Límite y comportamiento | Interpretación |
+**Relación PMg–PMe** (el punto E del gráfico):
+
+- A la izquierda de E: **PMg > PMe** y el PMe **crece**.
+- A la derecha de E: **PMg < PMe** y el PMe **cae**.
+- En E: **PMg = PMe** y el PMe es **máximo**.
+
+> [!tip] La regla del promedio
+> Es la misma lógica que un promedio de notas: si la nota que agregás (marginal) es mayor que tu promedio,
+> el promedio sube; si es menor, baja. Por eso el marginal corta al medio **en su máximo**. Vuelve a
+> aparecer idéntica con los costos (§6), pero en el **mínimo**.
+
+## 3. Etapas de la producción
+
+![](Attachments/Economia%20-%20Clase003%20-%20Etapas%20de%20la%20producción.png)
+
+| Etapa | En el ejemplo | Qué pasa | ¿Conviene? |
+|---|---|---|---|
+| **I** | L de 0 a 4 | El **PMe crece** hasta su máximo (E). Con rendimientos constantes a escala, el **PMg del factor fijo es < 0** | No: sobra capital → conviene **aumentar la relación trabajo/capital** |
+| **II** | L de 4 a 8 | El PMe cae, el **PMg es positivo pero decreciente**; el PT sube hasta que **PMg = 0** | **Sí: acá opera el productor racional** |
+| **III** | L > 8 | **PMg < 0**: el PT cae | No: sobra trabajo → conviene **usar menos trabajo por unidad de capital** |
+
+> [!bug] Slide 10: dónde termina la Etapa I
+> El texto dice que en la Etapa I "el PMe es creciente hasta que el PMg comienza a descender". Pero el PMg
+> empieza a caer en **L = 3** (su máximo, 30) y el PMe recién llega a su máximo en **E**, en **L = 4**
+> (gráfico de la slide 8). El límite de la Etapa I —y el que dibuja la slide 9— es el **máximo del PMe**,
+> donde **PMg = PMe**.
+
+## 4. Rendimientos marginales decrecientes y tecnología
+
+**Ley de los rendimientos marginales decrecientes**: en el corto plazo, con un factor fijo y uno
+variable, a medida que se agregan unidades del factor variable, el aumento del producto de **cada unidad
+adicional es menor**, a partir de cierta cantidad límite. Pasa porque el factor fijo se **"satura"**: la
+concentración de factor variable aumenta los costos de **sincronización y uso**.
+
+**Mejora tecnológica**: la curva de producto se desplaza hacia arriba ($O_1 \to O_2 \to O_3$; en el
+gráfico, de ≈ 50 en A a ≈ 80 en B y ≈ 120 en C). La productividad del trabajo puede **crecer aunque cada
+proceso tenga rendimientos decrecientes**.
+
+**Malthus y la crisis alimentaria** (ejemplo del Pindyck): Malthus usó los rendimientos decrecientes para
+predecir hambre masiva — más bocas y productividad del trabajo en caída. **Se equivocó** (aunque los
+rendimientos decrecientes eran ciertos): la tecnología cambió la producción de alimentos. El índice mundial
+de producción de alimentos **per cápita** pasó de **100 (1961–64) a 151 (2013)**, los rindes de cereales
+subieron, y el precio mundial de los alimentos tuvo un pico a principios de los 70 y después bajó. El
+hambre que persiste se explica en parte por **baja productividad del trabajo** en esas zonas.
+
+## 5. Costos: qué costos importan
+
+**Costos** = valoración de las cantidades de factores e insumos usados. Incluyen los **explícitos** (se
+muestran de manera directa) y los **de oportunidad** (surgen por comparación con otras alternativas).
+Ejemplo financiero: el interés de la deuda es explícito; el interés que el accionista deja de ganar por
+invertir en la empresa y no en su mejor alternativa es de oportunidad.
+
+| Costo | Qué es | Para decidir |
 |---|---|---|
-| I | Hasta el máximo del producto medio | Aumenta el aprovechamiento del factor fijo por unidad de trabajo |
-| II | Desde ese máximo hasta $PMg=0$ | El producto total crece, con producto marginal positivo y decreciente en el esquema de la clase |
-| III | $PMg<0$ | Agregar trabajo reduce el producto total |
+| **Contable** | Gastos reales + depreciación del equipo | Lo que muestra la contabilidad |
+| **Económico** | Costo de usar los recursos, **incluido el costo de oportunidad** | **El relevante** |
+| **Irrecuperable** (*sunk*) | Gasto que no puede recuperarse una vez hecho | **No debe influir** en las decisiones |
 
-El planteo de la cátedra sitúa la operación racional en la etapa II. El punto elegido dentro de ella depende también de los precios del producto y de los factores.
+**Ejemplo — fijos, variables e irrecuperables:**
 
-**Corrección del PDF, página 10.** La etapa I no termina cuando el marginal empieza a bajar, sino cuando el medio alcanza su máximo. En la tabla, el marginal alcanza 30 con $L=3$ y luego baja; la igualdad $PMg=PMe=20$ aparece en $L=4$. Por ser datos discretos, el promedio máximo también se alcanza en $L=3$.
+- **Computadoras**: producto muy parecido, competencia intensa → la rentabilidad depende de bajar costos;
+  pesan los **componentes y el trabajo** (variables).
+- **Software**: gran gasto de **desarrollo** (irrecuperable); se recupera vendiendo la mayor cantidad de
+  copias posible.
+- **Pizzería**: irrecuperables **bajos** (el equipo se revende); variables bajos (ingredientes, algún
+  salario).
+- **El propio libro de texto**: casi todo **irrecuperable** (tiempo de los autores, edición); como con el
+  software, el costo tiene poca relación con el precio que pagás.
 
-### Rendimientos marginales decrecientes
+## 6. Costos de corto plazo
 
-Con tecnología y algún factor fijos, a partir de cierto punto cada unidad adicional del factor variable aporta menos producción que la anterior. Esto no exige que el producto total caiga: mientras el marginal sea positivo, el total sigue aumentando.
+| Costo | Total | Medio | Marginal |
+|---|---|---|---|
+| **Fijo** (no varía con la producción de corto plazo) | $CF$ | $CFMe = CF/Q$ | — |
+| **Variable** (varía con la producción) | $CV$ | $CVMe = CV/Q$ | $CMg = \Delta CV/\Delta Q$ |
+| **Total** = fijo + variable | $CT = CF + CV$ | $CTMe = CT/Q = CFMe + CVMe$ | $CMg = \Delta CT/\Delta Q$ |
 
-Una mejora tecnológica puede elevar la producción para cada $L$, aunque dentro de cada tecnología sigan existiendo rendimientos marginales decrecientes. Ese es el argumento de las páginas 12 a 14 frente a la predicción de escasez alimentaria de Malthus.
+El CMg es el mismo calculado con CT o con CV, porque el CF no cambia al producir una unidad más.
 
-## 3. Qué costos importan
+| Q | CF | CV | CT | CMg | CFMe | CVMe | CTMe |
+|---|---|---|---|---|---|---|---|
+| 0 | 50 | 0 | 50 | — | — | — | — |
+| 1 | 50 | 50 | 100 | 50 | 50 | 50 | 100 |
+| 2 | 50 | 78 | 128 | 28 | 25 | 39 | 64 |
+| 3 | 50 | 98 | 148 | 20 | 16,7 | 32,7 | 49,3 |
+| 4 | 50 | 112 | 162 | **14** ← mín. CMg | 12,5 | 28 | 40,5 |
+| 5 | 50 | 130 | 180 | 18 | 10 | 26 | 36 |
+| 6 | 50 | 150 | 200 | 20 | 8,3 | 25 | 33,3 |
+| 7 | 50 | 175 | 225 | 25 | 7,1 | **25** ← mín. CVMe (empata con Q = 6) | 32,1 |
+| 8 | 50 | 204 | 254 | 29 | 6,3 | 25,5 | **31,8** ← mín. CTMe |
+| 9 | 50 | 242 | 292 | 38 | 5,6 | 26,9 | 32,4 |
+| 10 | 50 | 300 | 350 | 58 | 5 | 30 | 35 |
+| 11 | 50 | 385 | 435 | 85 | 4,5 | 35 | 39,5 |
 
-| Concepto | Qué representa | Ejemplo |
+![](Attachments/Economia%20-%20Clase003%20-%20Curvas%20de%20costo%20de%20corto%20plazo.png)
+
+- El **CT es la suma vertical** de CF (horizontal en 50) y CV.
+- El **CMg corta al CVMe y al CTMe en sus mínimos** (CVMe en Q ≈ 7, CTMe en Q ≈ 8): la regla del promedio
+  otra vez.
+- El **CFMe siempre baja** (el mismo CF repartido entre más unidades), así que la distancia entre CTMe y
+  CVMe se achica.
+- Por qué la forma de U: con **rendimientos crecientes** la producción crece más que el costo variable y el
+  costo por unidad cae; con **rendimientos decrecientes**, al revés.
+
+**Del producto al costo marginal.** Si el salario $w$ es fijo y el trabajo es el único factor variable:
+
+$$CV = wL \;\Rightarrow\; \Delta CV = w\,\Delta L \;\Rightarrow\; CMg = \frac{w\,\Delta L}{\Delta Q} = \frac{w}{PMg_L}$$
+
+porque para una unidad adicional de producto hacen falta $\Delta L = 1/PMg_L$ unidades de trabajo.
+**Cuando el PMg es bajo, el CMg es alto, y viceversa**: los rendimientos marginales decrecientes de §4
+son lo que hace subir el CMg.
+
+### De la función de producción a la de costos
+
+Con $K$ fijo en $\bar K$, se despeja $L(Q)$ de $Q = F(\bar K, L)$ y queda $CT(Q) = r\bar K + w\,L(Q)$. Ejemplo (GP2 ej. 10): $Q = 2\sqrt{KL}$ con $\bar K = 100$ da $L = Q^2/400$ y, con $r = 1$ y $w = 4$, $CT = 100 + Q^2/100$.
+
+De la misma forma, $CVMe = wL/Q = w/PMe_L$: el mínimo del CVMe corresponde al máximo del producto medio.
+
+> [!warning] Fijo no es lo mismo que hundido
+> Una máquina puede ser un costo fijo a corto plazo y tener valor de reventa. Para decidir se comparan los ingresos y costos que **cambian** entre alternativas, sin contar dos veces un mismo costo de oportunidad.
+
+### Rendimientos marginales y rendimientos a escala
+
+| | **Rendimientos marginales decrecientes** | **Rendimientos a escala** |
 |---|---|---|
-| Contable | Gastos reconocidos contablemente, incluida depreciación | Sueldos, intereses y amortización |
-| Económico | Costo de los recursos, incluidas las alternativas sacrificadas | Rendimiento al que renuncia el dueño por aportar su capital |
-| Hundido o irrecuperable | Desembolso pasado que ya no cambia entre las alternativas actuales | Desarrollo de un programa que no puede revenderse |
-| Fijo | No cambia con $Q$ en el horizonte analizado | Alquiler comprometido de la planta |
-| Variable | Cambia con la producción | Materias primas consumidas |
+| Plazo | **Corto** (un factor fijo) | **Largo** (todos los factores) |
+| Pregunta | ¿Qué pasa si agrego **una** unidad de L con K fijo? | ¿Qué pasa si **multiplico todos** los factores por $\lambda$? |
+| Causa | Saturación del factor fijo | Especialización, indivisibilidades / coordinación |
 
-Un costo fijo no es necesariamente hundido. Una máquina puede ser fija en el corto plazo y tener un valor de reventa. Para decidir se comparan ingresos y costos que cambian entre alternativas, evitando sumar dos veces un mismo costo de oportunidad.
+- Duplicar todos los factores: la producción se duplica → **constantes**; más que se duplica →
+  **crecientes**; menos → **decrecientes**. (Aerolínea que duplica aviones y personal y duplica plazas →
+  **constantes**, V/F 2C-2024.)
+- Con $Q = A\,K^{\alpha}L^{\beta}$: $\alpha + \beta > 1$ crecientes, $= 1$ constantes, $< 1$ decrecientes
+  *(complemento: no está en las slides, pero lo usan los ejercicios con Cobb-Douglas)*.
 
-## 4. Costos de corto plazo
+## 7. Costos de largo plazo
 
-$$CT(Q)=CF+CV(Q)$$
-$$CFMe=\frac{CF}{Q}\qquad CVMe=\frac{CV}{Q}\qquad CTMe=\frac{CT}{Q}=CFMe+CVMe$$
-$$CMg=\frac{\Delta CT}{\Delta Q}=\frac{\Delta CV}{\Delta Q}$$
+- No hay factores fijos: la empresa elige **cualquier escala** de planta.
+- Para cada escala hay una curva de **costo medio de corto plazo** ($CMe_{CP}$).
+- La curva de **costo medio de largo plazo** ($CMe_{LP}$) es la **envolvente**: tangente a todas las de corto
+  plazo. El **costo marginal de largo plazo** la corta en su **mínimo** (punto A).
 
-El costo fijo desaparece de la variación marginal porque no cambia al producir una unidad más. En $Q=0$ no se calculan costos medios, porque implicaría dividir por cero.
+**Ejemplo con 4 tamaños de planta** (CMe según Q; en negrita, el mínimo de cada planta):
 
-Ejemplo de la página 18: para $Q=5$, $CF=50$, $CV=130$ y $CT=180$. Entonces $CFMe=10$, $CVMe=26$ y $CTMe=36$. Pasar de cuatro a cinco unidades cuesta $180-162=18$: ese es el costo marginal de la quinta unidad, no su costo medio.
+| Planta | Q → CMe |
+|---|---|
+| 1 | 1→20 · 2→17 · 3→15,5 · **4→15** · 5→16 · 6→18 |
+| 2 | 3→16 · 4→13 · 5→12,2 · **6→12** · 7→13 · 8→15 |
+| 3 | 5→13 · 6→11,5 · 7→10,5 · **8→10** · 9→10,5 · 10→11 · 11→12 |
+| 4 | 9→12 · **10→11,5** · 11→11,7 · 12→12 · 13→13,5 |
 
-![Curvas de costo de corto plazo](Attachments/Economia%20-%20Clase003%20-%20Curvas%20de%20costo%20de%20corto%20plazo.png)
+![](Attachments/Economia%20-%20Clase003%20-%20Tamaño%20de%20planta%20y%20EEM.png)
 
-*Gráfico del PDF ya incorporado al vault. El costo marginal cruza a los costos medios variable y total en sus respectivos mínimos, en el caso continuo usual.*
+- En **A** la empresa produce 2 unidades con la planta 1 (CMe 17).
+- Si quiere producir 4, en el **corto plazo** tiene que ir a **A'** (CMe 15, misma planta).
+- Para sostener 4 en el **largo plazo** conviene ampliar a la planta 2 y producir en **B** (CMe 13).
+- Pero su óptimo de largo plazo es **E\*** con la planta 3: **Q = 8, CMe = 10**, el mínimo de toda la
+  envolvente.
 
-Cuando $CMg<CMe$, producir otra unidad baja el promedio. Cuando $CMg>CMe$, lo sube. El costo fijo medio siempre cae al aumentar $Q$ si $CF>0$.
+**Escala eficiente mínima (EEM)**: el nivel de producción necesario para que el $CMe_{LP}$ sea mínimo (E\*
+en el ejemplo). La forma del $CMe_{LP}$ y la EEM determinan la **estructura de la industria**: cuán
+concentrada está y cuánta competencia hay.
 
-### De productividad a costos
+**Rendimientos de escala:**
 
-Si el trabajo es el único factor variable y el salario unitario $w$ es constante:
-
-$$CV=wL\qquad CMg=w\frac{dL}{dQ}=\frac{w}{PMg_L}$$
-$$CVMe=\frac{wL}{Q}=\frac{w}{PMe_L}$$
-
-Menor producto marginal significa que hace falta más trabajo para producir otra unidad y, por lo tanto, mayor costo marginal. Estas relaciones suponen productividad positiva en el tramo considerado.
-
-## 5. Largo plazo y escala
-
-Al poder elegir todos los factores, la empresa puede cambiar el tamaño de planta. El costo medio de largo plazo es la envolvente inferior de los costos medios de corto plazo: para cada cantidad se elige la planta que permite producirla al menor costo. No se obtiene uniendo sin más los mínimos de cada curva de corto plazo.
-
-| Al multiplicar todos los factores por $a>1$ | Rendimientos a escala | Costos medios con precios de factores constantes |
+| Si se duplican todos los factores… | Rendimientos | $CMe_{LP}$ |
 |---|---|---|
-| El producto aumenta más que $a$ veces | Crecientes | Decrecientes |
-| Aumenta exactamente $a$ veces | Constantes | Constantes |
-| Aumenta menos que $a$ veces | Decrecientes | Crecientes |
+| La producción **se duplica** | Constantes | Constante |
+| La producción **más que se duplica** | Crecientes | **Decreciente** |
+| La producción crece **menos que el doble** | Decrecientes | **Creciente** |
 
-**Errata de la página 33.** En rendimientos crecientes debe decir que duplicar los factores produce **más del doble**, no exactamente el doble. Los rendimientos a escala cambian todos los factores; los rendimientos marginales mantienen alguno fijo.
+A largo plazo las empresas pasan primero por rendimientos crecientes y después por decrecientes → el
+$CMe_{LP}$ tiene forma de **U**.
 
-La elasticidad del costo respecto del producto es:
+> [!bug] Slide 33: rendimientos crecientes
+> Para rendimientos **crecientes** la slide dice "una duplicación de los factores provoca una
+> **duplicación** de la producción" — la misma frase que para constantes. Tiene que decir **más que una
+> duplicación**; si no, el costo medio no podría bajar.
 
-$$E_C=\frac{dCT}{dQ}\frac{Q}{CT}=\frac{CMg}{CMe}$$
+**Medición de las economías de escala:**
 
-$E_C<1$ indica economías de escala; $E_C=1$, costo medio constante; $E_C>1$, deseconomías.
+$$E_c = \frac{\Delta C / C}{\Delta Q / Q} = \frac{\Delta C/\Delta Q}{C/Q} = \frac{CMg}{CMe}$$
 
-La escala eficiente mínima es la menor cantidad que permite alcanzar el mínimo costo medio de largo plazo. Comparada con el tamaño del mercado, ayuda a entender su estructura: una escala eficiente grande limita el número de empresas viables; una pequeña permite que operen muchas. Si el costo medio sigue cayendo en todo el rango relevante de demanda, aparece el caso de monopolio natural.
+La slide da solo la fórmula. La lectura sale de la regla del promedio: $E_c < 1$ (CMg < CMe, el CMe baja)
+→ **economías de escala**; $E_c = 1$ → ni una ni otra; $E_c > 1$ → **deseconomías**.
 
-## 6. Maximización del beneficio
+**Estructura de la industria según el $CMe_{LP}$:**
 
-$$\pi(Q)=IT(Q)-CT(Q)=P(Q)Q-CT(Q)$$
-$$\frac{d\pi}{dQ}=IMg-CMg$$
+| Forma del $CMe_{LP}$ | Resultado | Por qué |
+|---|---|---|
+| **Decreciente** en todo el rango | Una sola empresa → **monopolio natural** | La que más crece tiene cada vez menores costos; cualquier rival está en desventaja |
+| En U con **EEM alta** (porción importante del mercado) | **Pocas empresas → oligopolio** | Las chicas no sobreviven (salvo nichos), pero como los rendimientos caen a escalas muy grandes no hay incentivo a ser monopolio |
+| En U con **EEM baja**, horizontal, o que sube pasando un umbral bajo | **Muchas empresas** | Una escala pequeña es compatible con la supervivencia |
 
-Si $IMg>CMg$, aumentar la producción mejora el beneficio. Si $IMg<CMg$, conviene reducirla. Un óptimo interior cumple:
+## 8. Maximización del beneficio
 
-$$IMg(Q^*)=CMg(Q^*)$$
+Supuesto central: las empresas buscan maximizar el **beneficio económico** = ingresos totales − costos
+totales, con costos **explícitos** (contabilidad) e **implícitos** (de oportunidad). No significa que todas
+lo hagan siempre: suponer que actúan *como si* lo hicieran es una herramienta explicativa.
 
-Hay que comprobar que es un máximo y comparar con las alternativas factibles, incluida no producir. La igualdad sola también puede señalar un mínimo. Tampoco implica beneficio cero: el beneficio compara ingresos y costos **totales**.
+$$\pi(q) = I(q) - C(q) \qquad I(q) = P(q)\,q$$
 
-![Maximización del beneficio](Attachments/Economia%20-%20Clase003%20-%20Maximizaci%C3%B3n%20del%20beneficio.png)
+- **Ingreso marginal** $IM = dI/dq$: pendiente del ingreso total; lo que entra por una unidad más.
+- **Costo marginal** $CM = dC/dq$: pendiente del costo total; lo que cuesta una unidad más.
+- $C(0) > 0$ porque aunque no produzca paga los **costos fijos**.
 
-*Páginas 41 a 45: en el óptimo la distancia vertical entre ingreso total y costo total es máxima; sus pendientes coinciden.*
+![](Attachments/Economia%20-%20Clase003%20-%20Maximización%20del%20beneficio.png)
 
-El PDF termina con métodos para estimar costos: experiencia previa, instalaciones comparables, opinión de expertos, índices y regresión. La fórmula que se use debe representar la tecnología y el rango de producción estudiados.
+- Entre 0 y $q_0$: $C(q) > I(q)$ (CF + CV > I) → beneficio negativo, pero **IM > CM**: producir más
+  aumenta el beneficio.
+- En $q^*$ las tangentes a $I(q)$ y $C(q)$ son **paralelas** (A y B): la distancia entre las curvas es
+  máxima.
+
+$$\frac{d\pi}{dq} = \frac{dI}{dq} - \frac{dC}{dq} = 0 \quad\Longrightarrow\quad \boxed{IM(q) = CM(q)}$$
+
+> [!warning] Máximo, no mínimo
+> $IM = CM$ también se cumple donde el CM todavía **baja** (el $q_0$ del gráfico de la Clase 004). Ahí el
+> beneficio es **mínimo**. El óptimo es donde el CM **corta al IM desde abajo**.
+
+**Estimación de costos** (cómo se consiguen los números en la práctica): opinión de expertos,
+comparación con instalaciones conocidas, experiencia pasada en el campo, índices de costos, análisis de
+regresión, y combinaciones de los anteriores.
 
 ## Preguntas de repaso
 
@@ -162,6 +306,32 @@ El PDF termina con métodos para estimar costos: experiencia previa, instalacion
 2. ¿Por qué el costo marginal no incluye el costo fijo? Porque el fijo no cambia con la unidad adicional.
 3. ¿Una empresa con beneficio contable positivo puede tener beneficio económico negativo? Sí, si no cubre los costos de oportunidad.
 4. ¿Es lo mismo el mínimo costo medio que el máximo beneficio? No. El segundo depende también del ingreso marginal.
+
+> [!question]- ¿En qué etapa de la producción opera un productor racional y por qué?
+> En la **Etapa II** (entre el máximo del PMe y PMg = 0). En la I le sobra capital (conviene más trabajo por
+> unidad de capital); en la III le sobra trabajo, que tiene PMg negativo (§3).
+
+> [!question]- ¿Por qué el costo marginal termina subiendo?
+> Porque $CMg = w/PMg_L$ y, por los **rendimientos marginales decrecientes**, el PMg del trabajo cae a
+> medida que se agrega trabajo a un factor fijo (§4 y §6).
+
+> [!question]- ¿Qué es la escala eficiente mínima y qué tiene que ver con cuántas empresas hay?
+> Es la producción a la que el $CMe_{LP}$ llega a su mínimo. Si el $CMe_{LP}$ baja siempre → monopolio
+> natural; si la EEM es una porción grande del mercado → oligopolio; si es chica → muchas empresas (§7).
+
+> [!question]- Si la PMg decrece, necesariamente el PMe también decrece. (2C-2024)
+> **F.** El PMe baja solo cuando $PMg < PMe$. Entre el máximo del PMg y el máximo del PMe, el PMg cae y el PMe
+> todavía sube.
+
+> [!question]- Los rendimientos marginales decrecientes implican rendimientos decrecientes a escala.
+> **F.** Uno es de corto plazo (un factor fijo); el otro de largo plazo (todos los factores cambian en la misma
+> proporción). Una Cobb-Douglas $K^{1/2}L^{1/2}$ tiene PMg decreciente y rendimientos **constantes** a escala.
+
+> [!question]- Una empresa con economías de escala tiene un costo marginal mayor que su costo medio.
+> **F.** Economías de escala ⇔ $E_c = CMg/CMe < 1$ ⇔ $CMg < CMe$ (por eso el CMe baja).
+
+> [!question]- Una aerolínea que duplica aviones y personal para duplicar sus plazas tiene rendimientos crecientes a escala. (2C-2024)
+> **F.** Duplicar factores y duplicar producción = rendimientos **constantes**.
 
 ---
 
@@ -173,7 +343,6 @@ El PDF termina con métodos para estimar costos: experiencia previa, instalacion
 
 - [Oferta, demanda y mercado](Economia%20-%20Oferta%2C%20Demanda%20y%20Mercado.md) — la tecnología y los costos explican las decisiones que hay detrás de la oferta.
 - [Micro clase 4: competencia perfecta](Economia%20-%20Micro%20Clase%204%20-%20Competencia%20perfecta.md) — aplica el costo marginal y los costos medios a producir, cerrar o salir.
-- [Resumen de Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — reúne producción, costos y estructuras de mercado para el repaso.
 - [La empresa y la información contable](Economia%20-%20La%20empresa%20y%20la%20informaci%C3%B3n%20contable.md) — permite distinguir amortización, desembolso y costo de oportunidad en el caso Patricia.
 
 <!-- notas-relacionadas:fin -->

@@ -25,7 +25,7 @@ temas:
 
 La macroeconomía estudia el comportamiento agregado de la producción, el empleo y los precios. Para medir la actividad usa las cuentas nacionales: la misma producción puede calcularse por el valor agregado, el gasto final o los ingresos que genera.
 
-Fuente: [Macro, Clase 1.pdf](%5FMaterial/economia/teoricas/macro/Clase%201.pdf), 83 páginas, segundo cuatrimestre de 2026. El [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) inicia macro el 1 de septiembre; agrupa los temas de manera distinta de los cuatro PDF, por lo que esta nota sigue el archivo y no presupone que todo se haya dado en una sola fecha. Las cifras históricas de sus gráficos son ejemplos del material, no indicadores actuales.
+Fuente: Macro, Clase 1.pdf (archivado en `Pasados/A4C1/Economia/teoricas/macro/Clase 1.pdf`), 83 páginas, segundo cuatrimestre de 2026. El cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) inicia macro el 1 de septiembre; agrupa los temas de manera distinta de los cuatro PDF, por lo que esta nota sigue el archivo y no presupone que todo se haya dado en una sola fecha. Las cifras históricas de sus gráficos son ejemplos del material, no indicadores actuales.
 
 ## 1. Qué agrega la mirada macroeconómica
 
@@ -177,12 +177,96 @@ El PBI per cápita divide el producto por la población. Sirve para comparar pro
 
 El PDF señala problemas de año base, fuentes estadísticas, informalidad y comparabilidad. El PBI tampoco resume ocio, desigualdad, calidad ambiental ni toda actividad no remunerada. Un aumento del producto es información sobre producción; no alcanza por sí solo para afirmar que todas las personas están mejor.
 
+## 8. Qué cuenta y qué no, en detalle
+
+- **Inversión** en sentido económico = aumento del **stock físico de capital** (maquinaria, construcción,
+  existencias). **Comprar bonos o acciones no es inversión** (es un activo financiero).
+- **G** = compras de bienes y servicios del Estado. Las **transferencias** (jubilaciones, subsidios, **intereses
+  de la deuda pública**) **no** entran en G ni en el PBI.
+- **No entran en el PBI**: bienes intermedios, bienes **usados** / de segunda mano (un Picasso, una casa vieja:
+  no son producción del período; sí entra la **comisión** del intermediario), transacciones financieras,
+  transferencias, trabajo doméstico no remunerado. **Sí entran los servicios** (una factura por un servicio
+  prestado sí está en el PBI).
+- **Matriz insumo-producto**: las compras y ventas de insumos **entre sectores** (no dentro de uno solo); de ahí
+  sale el VA de cada sector.
+
+## 9. Escuelas y objetivos
+
+- **Clásicos**: la economía se autorregula. **Keynes** (1936): la Gran Depresión es insuficiencia de demanda y hay que estimular la DA. En los 70, la **estanflación** trae las críticas de Friedman (no hay trade-off entre inflación y desempleo a largo plazo) y Lucas (expectativas racionales).
+- **Objetivos**: pleno empleo, inflación baja y estable, cuentas externas sostenibles, crecimiento.
+- **Instrumentos**: política fiscal (Ministerio de Economía); monetaria, cambiaria y regulación financiera (Banco Central); de ingresos y sectoriales.
+
 ## Preguntas de repaso
 
 1. ¿Por qué el ejemplo de pan no tiene un PBI de $31.000$? Ese importe suma ventas intermedias que ya están incorporadas al pan.
 2. ¿Qué aumenta si una fábrica produce y deja mercadería sin vender? La variación de existencias, dentro de la inversión.
 3. ¿Puede subir el nominal y caer el real? Sí, si el aumento de precios supera la caída de cantidades.
 4. ¿Un déficit público requiere necesariamente ahorro externo? No. También puede financiarlo el ahorro privado; la identidad exige mirar los tres saldos.
+
+### Verdadero o falso y conceptos
+
+> [!question]- Para los economistas, inversión es la compra de bonos y acciones. (2C-2024)
+> **F.** Inversión = gasto en **capital físico** (maquinaria, construcción, existencias). Los bonos y acciones
+> son activos financieros: cambian de manos, no se produce nada.
+
+> [!question]- La compra de un cuadro de Picasso por inversores argentinos hace subir el PBI. (2C-2019)
+> **F.** No es producción del período (bien usado). Solo la comisión del intermediario, si hay, es un servicio
+> que sí entra.
+
+> [!question]- Los pagos de intereses sobre la deuda del gobierno están incluidos en G. (1C-2023)
+> **F.** Son **transferencias**: no son compras de bienes y servicios.
+
+> [!question]- El PBI real aumenta siempre que aumentan los precios. (2C-2019)
+> **F.** El PBI real se mide a precios **constantes**: solo cambia con las cantidades.
+
+> [!question]- Multiplicando el PBI a precios constantes por el IPC se obtiene el PBI nominal. (2C-2024, 2C-2018)
+> **F.** Se usa el **deflactor** del PBI (canasta de todo lo producido), no el IPC (canasta fija de consumo).
+
+> [!question]- Si el PBI nominal crece 15 % y el deflactor 10 %, el PBI real crece exactamente 5 %.
+> **F.** $1{,}15/1{,}10 - 1 = 4{,}55\,\%$. El 5 % es la aproximación.
+
+> [!question]- El PBI a precios de mercado se obtiene sumando excedente de explotación e impuestos indirectos menos depreciaciones, o sumando C, I, G, X y M. (1C-2023, 1C-2022, 2C-2018)
+> **F.** Por ingreso faltan las **remuneraciones** y la depreciación se **suma** (si el EE es neto); por gasto las
+> importaciones se **restan**: $C + I + G + X - M$.
+
+> [!question]- La matriz insumo-producto muestra las compras de insumos dentro de un mismo sector. (1C-2023, 1C-2022, 2C-2018)
+> **F.** Muestra las compras y ventas **entre** sectores. El VA de cada sector = producción − consumo intermedio.
+
+> [!question]- Un aumento del PBI no implica necesariamente una mejora en la calidad de vida. (1C-2023, 1C-2022, 2C-2018)
+> **V.** El PBI no mide distribución, ocio, informalidad ni bienestar.
+
+> [!question]- Un aumento en la intención de ahorrar de los hogares aumenta la producción. (1C-2023, 1C-2022)
+> **F.** Cae el consumo → cae la DA → cae la producción (**paradoja de la frugalidad**).
+
+> [!question]- Fiat produce 1.000 autos más para existencias: sube el PBI.
+> **V.** La variación de existencias es inversión (I).
+
+> [!question]- Nominal 167,6 y real 97,9: el IPC fue 190.
+> **F.** Con esos datos sale el deflactor, 167,6/97,9 · 100 = 171,2, no el IPC.
+
+> [!question]- El método del ingreso a precios de mercado excluye los impuestos directos.
+> **F (ambigua).** PBIpm = R + CKF + (imp. ind. − subs.) + EE. Los directos no se suman aparte porque ya están dentro de R y EE, que se toman brutos. La fórmula es lo que decide.
+
+> [!question]- VA = facturación − materias primas + intereses − salarios.
+> **F.** VA = valor de producción − consumo intermedio. Salarios e intereses son parte del VA.
+
+> [!question]- La poda del vecino es una actividad imputada que no se incluye en el PBI.
+> **F.** Las actividades imputadas (alquiler de la vivienda propia, autoconsumo) sí se incluyen. La poda gratis es una actividad fuera del mercado y por eso no se computa.
+
+> [!question]- Un sector sin valor agregado no contribuye al producto.
+> **V.** PBI = Σ VA.
+
+> [!question]- El PBI nominal está ajustado por inflación.
+> **F.** El nominal va a precios corrientes. El ajustado es el real.
+
+> [!question]- En la DA se restan las importaciones por los aranceles.
+> **F.** Se restan porque son producción de otro país incluida en C, I y G.
+
+> [!question]- Las clases particulares no entran en el PBI por lo mismo que la limpieza del ama de casa.
+> **F.** Las clases son un servicio remunerado y entran. Lo del ama de casa no se paga y no entra.
+
+> [!question]- El deflactor transforma PNI a costo de factores en PNB a precios de mercado.
+> **F.** El deflactor pasa de nominal a real. Esos pasos se hacen con amortizaciones, ingresos netos del exterior e impuestos indirectos netos.
 
 ---
 

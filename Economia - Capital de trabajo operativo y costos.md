@@ -32,8 +32,8 @@ temas:
 
 > [!info] Fuente y alcance
 > Grabación de Wispr Flow [*Operating Working Capital and Cost Accounting*](https://notes.wisprflow.ai/shared/z-5nh2rj6nJKHim9NdN5Q-jkKYcPJI44itVLjrmR9yw), del **19 de octubre de 2026**. La nota usa la transcripción de la clase (pegada en el hilo) y el material de la cátedra:
-> - [Presentación de costos](%5FMaterial/economia/teoricas/contabilidad/epi09_costos_09.pdf) (23 páginas),
-> - [Apunte de Economía para Ingenieros](%5FMaterial/economia/teoricas/contabilidad/13-03-06%20APUNTE%20EPI.pdf), capítulo 2 (costos, ABC, punto de equilibrio y análisis marginal).
+> - Presentación de costos (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/epi09_costos_09.pdf`) (23 páginas),
+> - Apunte de Economía para Ingenieros (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/13-03-06 APUNTE EPI.pdf`), capítulo 2 (costos, ABC, punto de equilibrio y análisis marginal).
 >
 > La grabación sigue después del "gracias" del profesor con conversaciones que no son de la clase. **Quedaron afuera.** Los ejemplos numéricos de ABC y de punto de equilibrio no se desarrollaron en clase: el profesor pidió leerlos en el apunte, y acá están resueltos desde ahí.
 
@@ -64,7 +64,7 @@ En clase también se lo llama **necesidades operativas de fondos**. Estas cuenta
 Es exactamente el ejercicio 7 de la guía 5: más ventas exigían $420 más de créditos y stock, la deuda comercial cubría $220 y faltaban **$200** de financiación.
 
 > [!tip] Cómo reaparece en proyectos de inversión
-> En la evaluación de proyectos (clases del 27/10 y 3/11 según el [cronograma](%5FMaterial/economia/Crono%202%202026.pdf)), el aumento del $KT_{op}$ se carga como **inversión** en el flujo de fondos. En palabras del profesor: en un proyecto no solo se invierte en máquinas, equipos y rodados, sino también, "muchas veces y de manera significativa", en capital de trabajo operativo.
+> En la evaluación de proyectos (clases del 27/10 y 3/11 según el cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`)), el aumento del $KT_{op}$ se carga como **inversión** en el flujo de fondos. En palabras del profesor: en un proyecto no solo se invierte en máquinas, equipos y rodados, sino también, "muchas veces y de manera significativa", en capital de trabajo operativo.
 
 ## 2. Costos de fabricación
 
@@ -141,7 +141,7 @@ En clase: con $100.000 por mes de GGF fijos, en costeo directo los $100.000 van 
 > Con absorción se puede "mejorar" el resultado de un período **produciendo de más**: el stock esconde gastos fijos. Por eso para decisiones internas se prefiere el costeo directo y el análisis marginal.
 
 > [!warning] Precisión sobre "solo los costos directos"
-> En clase se dijo que en el costeo directo "solo los costos directos forman parte del producto". Según la [presentación](%5FMaterial/economia/teoricas/contabilidad/epi09_costos_09.pdf) (pág. 15) y el apunte (§2.3.2), el costo del producto incluye MP, MOD **y los GGF variables**, que son indirectos. Por eso también se lo llama **costeo variable**: la línea divisoria es fijo o variable, no directo o indirecto.
+> En clase se dijo que en el costeo directo "solo los costos directos forman parte del producto". Según la presentación (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/epi09_costos_09.pdf`) (pág. 15) y el apunte (§2.3.2), el costo del producto incluye MP, MOD **y los GGF variables**, que son indirectos. Por eso también se lo llama **costeo variable**: la línea divisoria es fijo o variable, no directo o indirecto.
 
 ### Costeo estándar
 
@@ -249,6 +249,68 @@ $$\frac{dCT}{dv} = 0{,}06\,n\,v^{1/2} - \frac{300.000\,n}{v^2} = 0 \;\Rightarrow
 4. ¿Por qué ABC le asigna más costo indirecto al producto de lujo de Citrus?
 5. Un producto está entre su pseudoequilibrio y su equilibrio. ¿Conviene discontinuarlo? ¿Por qué no pueden estar todos los productos ahí?
 6. ¿Por qué un costo hundido no entra en una decisión y un costo de oportunidad sí?
+
+### Verdadero o falso y conceptos
+
+> [!question]- Un aumento del ciclo de caja indica mejor eficiencia.
+> **F.** Ciclo de caja = días de inventario + días de cobro − días de pago. Más días = la plata queda más tiempo inmovilizada: peor liquidez y más necesidad de financiar KT.
+
+> [!question]- Reducir el costo variable unitario baja el MC y sube el PE.
+> **F.** $MC = p - c_v$: si baja $c_v$, el MC **sube** y $Q^* = CF/MC$ **baja**.
+
+> [!question]- Si sube el plazo promedio de cobranza, sube el ciclo de caja.
+> **V.** Los días de cobro suman en el ciclo.
+
+> [!question]- Bajar los costos fijos baja el PE.
+> **V.** $Q^* = CF/(p - c_v)$.
+
+> [!question]- Compra a crédito y vende al contado; ante una **contracción** sostenida de ventas la caja **disminuye**.
+> **V.** Cobra menos al contado mientras sigue pagando proveedores por compras anteriores, que eran más altas.
+
+> [!question]- El KT (fondo de maniobra) es la parte del activo corriente financiada con recursos de largo plazo.
+> **V.** $KT = AC - PC = (PN + PNC) - ANC$.
+
+> [!question]- Vende a crédito y compra al contado; ante una **expansión** la caja aumenta en el corto plazo.
+> **F.** La caja **baja**: paga ya las compras para vender más y cobra después.
+
+> [!question]- Eliminar un producto depende de los fijos de estructura prorrateados.
+> **F.** Se pagan igual. Se decide con el **pseudoequilibrio**: si la contribución cubre los fijos **propios**.
+
+> [!question]- El KT operativo varía con el crédito a clientes.
+> **V.** Los **créditos por ventas son activo** corriente operativo.
+
+> [!question]- El KT operativo varía con los créditos a clientes, los stocks y las deudas comerciales.
+> **V.** $KT_{op}$ = créditos + bienes de cambio + caja mínima − proveedores − otras deudas operativas.
+
+> [!question]- El KT operativo (NOF) es la parte del activo no financiada con pasivos espontáneos.
+> **V.** Activo corriente operativo menos proveedores, sueldos e impuestos a pagar; el resto se financia con fondos onerosos.
+
+> [!question]- Costos hundidos = máximo ingreso de usar el bien en otro fin.
+> **F.** Eso es el **costo de oportunidad**. Hundido = ya incurrido e irrecuperable.
+
+> [!question]- Si la producción sube 50% y pide 50% más de superficie, el alquiler del galpón es fijo.
+> **V (discutible).** Es un costo **fijo escalonado**: no varía por unidad dentro del rango relevante; salta de nivel cuando se amplía la capacidad.
+
+> [!question]- Las NOF pueden ser mayores que el fondo de maniobra.
+> **V.** Si hay deuda bancaria de corto plazo, sube el PC y baja el FM, pero las NOF no cambian.
+
+> [!question]- Mayor rotación de inventario = mejor ciclo operativo.
+> **V.** Días de inventario = 360 / rotación.
+
+> [!question]- Todos los costos de fabricación son pagos en efectivo.
+> **F.** La depreciación fabril es costo de fabricación y no es caja.
+
+> [!question]- ABC asigna los indirectos con una base de volumen (horas-hombre, horas-máquina, $ de material).
+> **F.** Eso es el costeo **tradicional**. ABC asigna por **actividades** con un *cost driver* para cada una (órdenes, tests, preparaciones).
+
+> [!question]- Entre pseudoequilibrio y equilibrio el producto cubre variables y fijos propios y aporta a los generales.
+> **V.** Zona B: mantenerlo a corto plazo.
+
+> [!question]- Las NOF pueden ser negativas sin que sea un problema. (1C2026)
+> **V.** Si se cobra al contado y se paga a plazo (supermercados), proveedores > créditos + stock: la operación se financia con los proveedores.
+
+> [!question]- ¿Qué empresa sufre un bache financiero cuando se expanden sus ventas? (1C2009)
+> La que vende a crédito y compra al contado: paga hoy el volumen nuevo y cobra después. Ejemplo: vende 100 a 60 días y compra 70 al contado; si pasa a vender 150, este mes paga 105 y sigue cobrando las ventas viejas de 100.
 
 ---
 

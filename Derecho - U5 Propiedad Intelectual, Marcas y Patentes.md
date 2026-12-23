@@ -621,6 +621,6 @@ con un **certificado de modelo de utilidad**.
 
 **Otras materias**
 
-- **Economía** — [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconom%C3%ADa.md) — Continúa el tema de las patentes como barrera legal de entrada al estudiar el monopolio.
+- **Economía** — [Micro clase 5: competencia imperfecta](Economia%20-%20Micro%20Clase%205%20-%20Competencia%20imperfecta.md) — Continúa el tema de las patentes como barrera legal de entrada al estudiar el monopolio.
 
 <!-- notas-relacionadas:fin -->

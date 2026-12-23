@@ -283,7 +283,7 @@ $$i = \frac{FP - P_b}{P_b} \qquad\qquad P_b = \frac{FP}{1+i}$$
 > | 80 | **23,04%** | 24,36% | 25% (aprox.) |
 > | 110 | **4,70%** | 4,76% | 5% (aprox.) |
 >
-> Los valores de 80 y 110 son ilustrativos, no exactos. Para el parcial lo que importa es la **dirección**: precio abajo ⇒ TIR arriba.
+> Los valores de 80 y 110 son ilustrativos, no exactos. Lo que importa es la **dirección**: precio abajo ⇒ TIR arriba.
 
 > [!tip] La relación que hay que tener automatizada
 > **Precio y TIR se mueven siempre en sentido opuesto.** El flujo de pagos está fijo por contrato; lo único que puede moverse es el precio, así que todo cambio de expectativas se traduce en TIR.
@@ -830,6 +830,54 @@ Si $i$ no puede bajar de 0 (nadie presta a tasa negativa teniendo la opción de 
 - ¿Por qué el zero lower bound obliga a instrumentos no convencionales? ¿Cuáles son los cuatro?
 - Si el QE multiplicó la base monetaria por 8, ¿por qué no hubo hiperinflación en EEUU?
 
+### Verdadero o falso y conceptos
+
+> [!question]- La base monetaria está compuesta por los bonos en poder de los bancos, los préstamos y las reservas. (1C-2022)
+> **F.** $BM = $ circulante (efectivo del público) + encajes/reservas bancarias.
+
+> [!question]- Una venta de títulos del Banco Central en el mercado abierto reduce la demanda de efectivo. (1C-2022)
+> **F.** Reduce la **oferta** de dinero (retira pesos) y sube la tasa.
+
+> [!question]- Cuando el BC hace política monetaria expansiva, compra bonos y la tasa de interés baja. (1C-2022)
+> **V.** Inyecta dinero ($M^S$ a la derecha) → baja $i$ → sube I y C → DA a la derecha.
+
+> [!question]- Si el público decide tener más efectivo y menos depósitos, la oferta monetaria aumenta.
+> **F.** Sube $e$ → baja $m = (e + 1)/(e + r)$ → con la misma BM, **M cae** (el efectivo no se presta).
+
+> [!question]- A largo plazo, un aumento de la cantidad de dinero baja la tasa de interés.
+> **F.** **Neutralidad**: sube el nivel de precios, la demanda de dinero sube en proporción y la tasa vuelve a su
+> nivel.
+
+> [!question]- Un bono que cotiza bajo la par rinde menos que su cupón.
+> **F.** Precio bajo ⇔ TIR **alta**: bajo la par, $TIR >$ cupón.
+
+> [!question]- Para subir la tasa, el BC hace política expansiva subiendo encaje y redescuento.
+> **F.** Subir encaje y redescuento es contractiva: baja la oferta monetaria y por eso sube la tasa.
+
+> [!question]- En auge conviene bajar las tasas.
+> **F.** La política es anticíclica: en auge, contractiva (subir tasas).
+
+> [!question]- La DA se desplaza a la derecha cuando el ministro de economía hace política monetaria expansiva.
+> **V con salvedad.** El mecanismo es V (baja la tasa, suben C e I). Aclará que la política monetaria la decide el Banco Central, no el ministro: si buscan esa trampa, es F.
+
+> [!question]- El dinero bancario no tiene valor intrínseco.
+> **V.** Es fiduciario: vale por aceptación y respaldo legal.
+
+> [!question]- Según la teoría cuantitativa, más dinero sube los precios en la misma proporción.
+> **V.** MV = PY con V e Y constantes: Δ%M = Δ%P.
+
+> [!question]- El encaje afecta la base monetaria al regular las reservas.
+> **F.** Según la cátedra, la BM se mueve con operaciones cambiarias, OMA, adelantos y redescuento. El encaje cambia m y el dinero secundario.
+
+> [!question]- El dinero secundario es mayor si sube la propensión marginal al ahorro.
+> **F.** Depende de m = (e + 1)/(e + r): encaje y preferencia por efectivo. 1/PMA es el multiplicador keynesiano del gasto.
+
+> [!question]- Si el público quiere más efectivo, sube la BM.
+> **F.** Pasa depósitos a efectivo: E sube y R baja lo mismo, la BM no cambia. Baja m y baja M.
+
+> [!question]- Los créditos de un banco = BM − depósitos.
+> **F.** Un banco presta depósitos − encajes. La BM es de toda la economía e incluye efectivo.
+
 ---
 
 <!-- notas-relacionadas:inicio -->
@@ -840,7 +888,6 @@ Si $i$ no puede bajar de 0 (nadie presta a tasa negativa teniendo la opción de 
 
 - [Economia Intro](Economia%20Intro.md) — la clase introductoria ya anticipa el bloque "Dinero y Política Monetaria" en el contenido de la materia, y define el **costo de oportunidad** y el **análisis marginal** que acá reaparecen como base de la demanda de dinero
 - [Economia - Oferta, Demanda y Mercado](Economia%20-%20Oferta,%20Demanda%20y%20Mercado.md) — Retoma la distinción entre movimiento sobre una curva y desplazamiento al analizar el mercado de dinero.
-- [Economia - Resumen Microeconomía](Economia%20-%20Resumen%20Microeconomía.md) — Retoma el costo de oportunidad para explicar la decisión de mantener dinero.
 - [Economia - La cadena de distribución dejó de funcionar](Economia%20-%20La%20cadena%20de%20distribución%20dejó%20de%20funcionar.md) — artículo sobre por qué no fluye el crédito en Argentina: es este marco teórico aplicado, con los mismos indicadores de §3.3
 
 **Otras materias**

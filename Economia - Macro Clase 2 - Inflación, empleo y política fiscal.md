@@ -26,7 +26,7 @@ temas:
 
 El IPC mide la evolución de precios de consumo; las tasas laborales distinguen ocupación, búsqueda de empleo e inactividad; los indicadores sociales describen pobreza y distribución. La política fiscal modifica gasto, impuestos y transferencias para influir sobre la demanda agregada, con efectos multiplicadores y restricciones de financiación.
 
-Fuente: [Macro, Clase 2.pdf](%5FMaterial/economia/teoricas/macro/Clase%202.pdf), 82 páginas. Indicadores en páginas 5 a 49 y política fiscal en 51 a 81. El [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) distribuye estos temas entre el 1 y el 8 de septiembre de 2026; esta nota sigue el PDF y no fija una fecha única de dictado. Los datos de coyuntura del archivo se toman como ejemplos históricos.
+Fuente: Macro, Clase 2.pdf (archivado en `Pasados/A4C1/Economia/teoricas/macro/Clase 2.pdf`), 82 páginas. Indicadores en páginas 5 a 49 y política fiscal en 51 a 81. El cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) distribuye estos temas entre el 1 y el 8 de septiembre de 2026; esta nota sigue el PDF y no fija una fecha única de dictado. Los datos de coyuntura del archivo se toman como ejemplos históricos.
 
 ## 1. Nivel de precios e inflación
 
@@ -237,6 +237,16 @@ Se necesita un **superávit primario de aproximadamente 0,6% del PBI**. El signo
 
 Las obligaciones futuras del sistema previsional son un ejemplo de compromisos que afectan las cuentas públicas aunque no estén enteramente registrados en el stock de deuda convencional. El envejecimiento de la población puede modificar esa carga.
 
+## 9. Complementos para ejercicios
+
+- **Acumular inflaciones**: $(1+\pi_{total}) = \prod(1+\pi_i)$; no se suman. Anualizar una mensual: $(1+\pi_m)^{12}-1$.
+- **Pasar a pesos de otro período**: $X_a = X_b \cdot IPC_a/IPC_b$.
+- **Salario real**: $\dfrac{1+g_w}{1+\pi}-1$. Con salario +5% y canasta +10% da **−4,5%**, no −10%.
+- **Presupuesto equilibrado** *(complemento)*: con impuestos de suma fija, $\Delta G = \Delta T$ da $\Delta Y = \Delta G$, multiplicador 1.
+- **Rezagos**: la política fiscal tarda en decidirse, aprobarse e impactar.
+- **Superávit primario para estabilizar la deuda**: $d^* = (r-\gamma)\,b$. Con $r = 6\%$, $\gamma = 5\%$ y $b = 0{,}6$ hace falta 0,6% del PBI.
+- **Pasivos implícitos**: deuda futura real, sobre todo previsional, que no figura en las estadísticas.
+
 ## Preguntas de repaso
 
 1. ¿Bajar de 10% a 5% de inflación significa que bajaron los precios? No, aumentan más lentamente.
@@ -244,6 +254,60 @@ Las obligaciones futuras del sistema previsional son un ejemplo de compromisos q
 3. ¿Por qué $k_G$ supera a $k_{TR}$ en el modelo simple? El gasto entra completo en la primera ronda y la transferencia solo en la parte consumida.
 4. ¿Un déficit mayor prueba una nueva política expansiva? No, puede resultar del funcionamiento automático del presupuesto durante una recesión.
 5. ¿Basta con que crezca el PBI para estabilizar deuda/PBI? No, importa su relación con intereses y resultado primario.
+
+### Verdadero o falso y conceptos
+
+> [!question]- Deflación es una situación en la que la tasa de inflación está cayendo. (2C-2018)
+> **F.** Eso es **desinflación**. Deflación = **baja** del nivel general de precios.
+
+> [!question]- Los índices de precios miden correctamente la variación del bienestar ante un cambio de precios. (2C-2019)
+> **F.** El IPC usa una canasta **fija**: ignora la sustitución, los bienes nuevos y los cambios de calidad.
+
+> [!question]- Si la inflación se anticipa perfectamente, los prestamistas ganan a costa de los deudores. (2C-2019)
+> **F.** Se incorpora a la tasa nominal: nadie gana. La inflación **inesperada** favorece a los deudores.
+
+> [!question]- Cuando las habilidades que piden las empresas no coinciden con las de los desempleados, hay desempleo friccional. (2C-2019)
+> **F.** Eso es **estructural**. El friccional es el tiempo de búsqueda.
+
+> [!question]- Los trabajadores desanimados aumentan la tasa de desocupación.
+> **F.** Al dejar de buscar pasan a ser **inactivos**: salen de la PEA y la tasa **baja** (subestima el problema).
+
+> [!question]- El multiplicador es más chico si aumenta la propensión marginal a ahorrar. (1C-2023)
+> **V.** $k = 1/(1 - PMC) = 1/PMS$.
+
+> [!question]- Una transferencia de \$100 a los hogares tiene el mismo efecto sobre el PBI que un aumento de G de \$100.
+> **F.** La transferencia no tiene efecto directo: $\Delta Y = 100\cdot PMC/(1 - PMC)$, menor que $100/(1 - PMC)$.
+
+> [!question]- Con impuestos proporcionales, si la inversión autónoma cae 100 y G sube 100, el ingreso no cambia y el déficit aumenta. (2C-2019)
+> **V.** El gasto autónomo neto no cambia → $\Delta Y = 0$ → la recaudación no cambia y G es 100 más alto.
+
+> [!question]- Los ciclos tienen tres fases —crecimiento, depresión y recuperación— y en todas el gobierno debe aplicar políticas expansivas. (2C-2018)
+> **F.** La política de estabilización es **contracíclica**: expansiva en la recesión, **contractiva** en el
+> auge (brecha inflacionaria).
+
+> [!question]- La renta crece más con política fiscal expansiva cuanto menor es la desocupación.
+> **F.** Crece más con desocupación alta (capacidad ociosa). Cerca del pleno empleo el impulso se va a precios.
+
+> [!question]- Vino 10% (+5%), carne 80% (+3%), naranjas 10% (0%): IPC +4%.
+> **F.** Ponderado: 0,1 · 5 + 0,8 · 3 + 0,1 · 0 = 2,9%.
+
+> [!question]- IPC y deflactor tienen distintos usos, métodos y años base.
+> **V.** IPC: canasta fija de consumo, incluye importados. Deflactor: toda la producción interna con cantidades del período.
+
+> [!question]- La función consumo no tiene en cuenta la tasa de interés.
+> **F.** La tasa afecta el costo de oportunidad y el crédito para consumir. La versión keynesiana simple C = C₀ + cYd no la incluye: mencionalo.
+
+> [!question]- Bajar impuestos estimula la DA en recesión (Keynes).
+> **V.** C = C₀ + c(Y − T): baja T, sube Yd, C y DA.
+
+> [!question]- El IPC se usa para estimar la inflación y el costo de vida.
+> **V.** Mide el precio de una canasta de consumo representativa.
+
+> [!question]- C y S son paralelas y el equilibrio es C = S.
+> **F.** Pendientes c y 1 − c (paralelas solo si c = 0,5). El equilibrio es Y = DA, o S = I.
+
+> [!question]- Con multiplicador 5, para llegar al pleno empleo hay que subir G un 100%.
+> **F.** ΔG = brecha recesiva / 5. Depende del tamaño de la brecha.
 
 ---
 

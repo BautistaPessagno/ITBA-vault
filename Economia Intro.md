@@ -175,6 +175,11 @@ Forma sencilla de visualizar las transacciones económicas entre **familias** y 
 - ¿Por qué la FPP es cóncava y no una recta? (relación con el costo de oportunidad creciente)
 - ¿En qué se diferencia el costo de oportunidad del costo contable? ¿Se retoma en el bloque de *Costos para la toma de decisiones*?
 
+### Verdadero o falso y conceptos
+
+> [!question]- Un aumento de la demanda desplaza la frontera de posibilidades de producción hacia afuera. (2C-2011)
+> **F.** La FPP depende de los **recursos y la tecnología**; la demanda solo elige un punto sobre ella.
+
 ---
 
 <!-- notas-relacionadas:inicio -->

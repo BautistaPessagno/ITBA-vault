@@ -35,10 +35,10 @@ temas:
 [Economía](Categories/Economia.base)
 
 > [!info] Qué clase es y de dónde sale esta nota
-> El [cronograma](%5FMaterial/economia/Crono%202%202026.pdf) pone una **segunda clase de información contable el 13 de octubre**, y la última diapositiva del PDF anuncia: *"Próxima clase aplicaremos la ecuación contable a casos prácticos de registración"*. **No hay grabación de esa clase**, así que esta nota no dice qué se hizo en el aula. Se arma con:
-> - la [presentación de la cátedra](%5FMaterial/economia/teoricas/contabilidad/2_LA%20EMPRESA%20Y%20LA%20INFORMACION%20CONTABLE%20%28actualizado%29.pdf), páginas 31–56 (lo que la clase del 6/10 no llegó a desarrollar),
-> - la [guía práctica 5](%5FMaterial/economia/practicas/GP5_ePI_0209.doc), **resuelta completa** (todas las cuentas verificadas con Python),
-> - las definiciones de índices del PDF de [análisis financiero](%5FMaterial/economia/teoricas/contabilidad/4_An%C3%A1lisis%20Financiero_IF%202025.pdf), que hacen falta para los ejercicios 5 y 6.
+> El cronograma (archivado en `Pasados/A4C1/Economia/Crono 2 2026.pdf`) pone una **segunda clase de información contable el 13 de octubre**, y la última diapositiva del PDF anuncia: *"Próxima clase aplicaremos la ecuación contable a casos prácticos de registración"*. **No hay grabación de esa clase**, así que esta nota no dice qué se hizo en el aula. Se arma con:
+> - la presentación de la cátedra (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/2_LA EMPRESA Y LA INFORMACION CONTABLE (actualizado).pdf`), páginas 31–56 (lo que la clase del 6/10 no llegó a desarrollar),
+> - la guía práctica 5 (archivado en `Pasados/A4C1/Economia/practicas/GP5_ePI_0209.doc`), **resuelta completa** (todas las cuentas verificadas con Python),
+> - las definiciones de índices del PDF de análisis financiero (archivado en `Pasados/A4C1/Economia/teoricas/contabilidad/4_Análisis Financiero_IF 2025.pdf`), que hacen falta para los ejercicios 5 y 6.
 >
 > Las resoluciones son **de estudio, no de la cátedra**. Donde el enunciado es ambiguo, el supuesto está escrito y se muestra cómo cambia el resultado.
 
@@ -314,6 +314,27 @@ En e) se aplica el criterio de calce de plazos: una necesidad transitoria se fin
 6. En el ejercicio 4, ¿qué cuenta muestra la empresa al 31/12/X+1?
 7. ¿Cuál es la diferencia entre la liquidez seca y la absoluta, y qué rubro excluye cada una?
 8. ¿Por qué no hay que restar los intereses en el flujo de financiación si se partió de la utilidad neta?
+
+### Verdadero o falso y conceptos
+
+> [!question]- El flujo de caja libre no tiene en cuenta KT ni inversiones.
+> **F.** FCL = FEO − inversión en BU − ΔKT.
+
+> [!question]- Un FCL negativo siempre indica problemas.
+> **F.** Puede ser una inversión fuerte en BU o en KT por crecimiento.
+
+> [!question]- Activar un gasto en lugar de imputarlo a resultados aumenta la utilidad de este año. (1C2026)
+> **V.** Va al activo y llega a resultados de a poco, por amortización. En los años siguientes la utilidad es menor.
+
+> [!question]- Ejemplos de gastos del cuadro de resultados que pueden no ser egresos de caja del período. (1C2009)
+> Amortizaciones; CMV de mercadería comprada a crédito o en otro período; gastos devengados y no pagados (sueldos, intereses, impuestos); previsiones.
+
+> [!question]- Ejemplos de egresos de caja que pueden no aparecer en el cuadro de resultados. (1C2009)
+> Compra de bienes de uso; devolución de capital de un préstamo; dividendos; mercadería que queda en stock; pago de deudas ya devengadas; anticipos a proveedores.
+
+> [!question]- «Compradora» compra un equipo por $2.000: 50% contado y el resto a 4 meses con $20 de interés mensual. A «Vendedora» le cuesta 1.200. ¿Qué asientos hace cada una? (1C2009)
+> **Compradora.** 1/1: Equipos 2.000 a Caja 1.000 y Documentos a pagar 1.000. Fin de cada mes: Intereses perdidos 20 a Caja 20. 1/5: Documentos a pagar 1.000 a Caja 1.000.
+> **Vendedora.** 1/1: Caja 1.000 y Documentos a cobrar 1.000 a Ventas 2.000; CMV 1.200 a Mercaderías 1.200. Fin de cada mes: Caja 20 a Intereses ganados 20. 1/5: Caja 1.000 a Documentos a cobrar 1.000.
 
 ---
 
